@@ -560,6 +560,14 @@ type FuncApplication struct {
 	Name     string
 	Args     []Node
 	Distinct bool
+	Over     bool
+}
+
+func withOverClause(node Node, over bool) Node {
+	if call, ok := node.(*FuncApplication); ok {
+		call.Over = over
+	}
+	return node
 }
 
 func (*FuncApplication) iNode() {}

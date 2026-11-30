@@ -14758,7 +14758,7 @@ yydefault:
 		yyDollar = yyS[yypt-4 : yypt+1]
 //line lyx/gram.y:2421
 		{
-			yyVAL.node = yyDollar[1].node
+			yyVAL.node = withOverClause(yyDollar[1].node, yyDollar[4].bool)
 			/*
 			 * The order clause for WITHIN GROUP and the one for
 			 * plain-aggregate ORDER BY share a field, so we have to
@@ -19465,18 +19465,19 @@ yydefault:
 		yyDollar = yyS[yypt-2 : yypt+1]
 //line lyx/gram.y:6061
 		{
-			yyVAL.node = yyDollar[2].node
+			yyVAL.bool = true
 		}
 	case 1929:
 		yyDollar = yyS[yypt-2 : yypt+1]
 //line lyx/gram.y:6063
 		{
+			yyVAL.bool = true
 		}
 	case 1930:
 		yyDollar = yyS[yypt-0 : yypt+1]
 //line lyx/gram.y:6066
 		{
-			yyVAL.node = nil
+			yyVAL.bool = false
 		}
 	case 1931:
 		yyDollar = yyS[yypt-6 : yypt+1]

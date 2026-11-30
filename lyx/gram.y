@@ -340,8 +340,8 @@ Operator:
 %type<node> PreparableStmt
 
 %type<str> opt_collate_clause
-
-%type<node> func_application within_group_clause filter_clause over_clause
+%type<node> func_application within_group_clause filter_clause
+%type<bool> over_clause
 %type<node> func_expr_common_subexpr
 %type<node> func_table
 %type<node> func_expr_windowless
@@ -2418,7 +2418,7 @@ AexprConst:
  * sense as functional index entries, but we ignore that consideration here.)
  */
 func_expr: func_application within_group_clause filter_clause over_clause
-				{ $$ = $1;
+				{ $$ = withOverClause($1, $4);
 					/*
 					 * The order clause for WITHIN GROUP and the one for
 					 * plain-aggregate ORDER BY share a field, so we have to
@@ -6058,12 +6058,12 @@ into_clause:
 
 
 over_clause: OVER window_specification
-				{ $$ = $2; }
+				{ $$ = true; }
 			| OVER ColId
-				{
+				{ $$ = true;
 				}
 			| /*EMPTY*/
-				{ $$ = nil; }
+				{ $$ = false; }
 		;
 
 

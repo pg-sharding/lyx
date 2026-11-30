@@ -6800,6 +6800,29 @@ func TestWindowFunc(t *testing.T) {
 				TargetList: []lyx.Node{
 					&lyx.FuncApplication{
 						Name: "row_number",
+						Over: true,
+					},
+				},
+				Where: &lyx.AExprEmpty{},
+			},
+		},
+		{
+			query: `select sum(i) OVER w from zzz;`,
+			exp: &lyx.Select{
+				FromClause: []lyx.FromClauseNode{
+					&lyx.RangeVar{
+						RelationName: "zzz",
+					},
+				},
+				TargetList: []lyx.Node{
+					&lyx.FuncApplication{
+						Name: "sum",
+						Args: []lyx.Node{
+							&lyx.ColumnRef{
+								ColName: "i",
+							},
+						},
+						Over: true,
 					},
 				},
 				Where: &lyx.AExprEmpty{},
