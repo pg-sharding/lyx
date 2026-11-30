@@ -6800,7 +6800,11 @@ func TestWindowFunc(t *testing.T) {
 				TargetList: []lyx.Node{
 					&lyx.FuncApplication{
 						Name: "row_number",
-						Over: true,
+						Over: &lyx.WindowDef{
+							PartitionClause: []lyx.Node{
+								&lyx.ColumnRef{ColName: "i"},
+							},
+						},
 					},
 				},
 				Where: &lyx.AExprEmpty{},
@@ -6822,7 +6826,9 @@ func TestWindowFunc(t *testing.T) {
 								ColName: "i",
 							},
 						},
-						Over: true,
+						Over: &lyx.WindowDef{
+							Name: "w",
+						},
 					},
 				},
 				Where: &lyx.AExprEmpty{},

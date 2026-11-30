@@ -341,7 +341,7 @@ Operator:
 
 %type<str> opt_collate_clause
 %type<node> func_application within_group_clause filter_clause
-%type<bool> over_clause
+%type<node> over_clause
 %type<node> func_expr_common_subexpr
 %type<node> func_table
 %type<node> func_expr_windowless
@@ -2418,7 +2418,11 @@ AexprConst:
  * sense as functional index entries, but we ignore that consideration here.)
  */
 func_expr: func_application within_group_clause filter_clause over_clause
-				{ $$ = withOverClause($1, $4);
+				{
+					if call, ok := $1.(*FuncApplication); ok {
+						call.Over = $4
+					}
+					$$ = $1
 					/*
 					 * The order clause for WITHIN GROUP and the one for
 					 * plain-aggregate ORDER BY share a field, so we have to
@@ -6058,18 +6062,23 @@ into_clause:
 
 
 over_clause: OVER window_specification
-				{ $$ = true; }
+				{ $$ = $2; }
 			| OVER ColId
-				{ $$ = true;
+				{ $$ = &WindowDef{Name: $2}
 				}
 			| /*EMPTY*/
-				{ $$ = false; }
+				{ $$ = nil; }
 		;
 
 
 window_specification: TOPENBR opt_existing_window_name opt_partition_clause
 						opt_sort_clause opt_frame_clause TCLOSEBR
 				{
+					$$ = &WindowDef{
+						RefName:         $2,
+						PartitionClause: $3,
+						OrderClause:     $4,
+					}
 				}
 		;
 /*
