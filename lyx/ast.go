@@ -467,6 +467,7 @@ func (*ExplainStmt) iNode()        {}
 func (*GroupBy) iNode()            {}
 func (*SelectLimit) iNode()        {}
 func (*SortBy) iNode()             {}
+func (*WindowDef) iNode()          {}
 
 type TransactionStmtType int
 
@@ -560,6 +561,14 @@ type FuncApplication struct {
 	Name     string
 	Args     []Node
 	Distinct bool
+	Over     Node
+}
+
+type WindowDef struct {
+	Name            string
+	RefName         string
+	PartitionClause []Node
+	OrderClause     []Node
 }
 
 func (*FuncApplication) iNode() {}

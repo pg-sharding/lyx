@@ -1106,7 +1106,7 @@ const yyEofCode = 1
 const yyErrCode = 2
 const yyInitialStackSize = 16
 
-//line lyx/gram.y:8061
+//line lyx/gram.y:8070
 
 //line yacctab:1
 var yyExca = [...]int16{
@@ -14758,6 +14758,9 @@ yydefault:
 		yyDollar = yyS[yypt-4 : yypt+1]
 //line lyx/gram.y:2421
 		{
+			if call, ok := yyDollar[1].node.(*FuncApplication); ok {
+				call.Over = yyDollar[4].node
+			}
 			yyVAL.node = yyDollar[1].node
 			/*
 			 * The order clause for WITHIN GROUP and the one for
@@ -14770,353 +14773,353 @@ yydefault:
 		}
 	case 1167:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2436
+//line lyx/gram.y:2440
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1168:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2441
+//line lyx/gram.y:2445
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 1169:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2445
+//line lyx/gram.y:2449
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 1172:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2455
+//line lyx/gram.y:2459
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 1173:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:2456
+//line lyx/gram.y:2460
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1174:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2460
+//line lyx/gram.y:2464
 		{
 		}
 	case 1175:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2461
+//line lyx/gram.y:2465
 		{
 		}
 	case 1176:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2465
+//line lyx/gram.y:2469
 		{
 
 		}
 	case 1177:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2473
+//line lyx/gram.y:2477
 		{
 
 		}
 	case 1178:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2481
+//line lyx/gram.y:2485
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node, yyDollar[3].node}
 		}
 	case 1179:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2490
+//line lyx/gram.y:2494
 		{
 			yyVAL.node = &AExprSConst{Value: yyDollar[1].str}
 		}
 	case 1180:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2491
+//line lyx/gram.y:2495
 		{
 			yyVAL.node = &AExprSConst{Value: "year"}
 		}
 	case 1181:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2492
+//line lyx/gram.y:2496
 		{
 			yyVAL.node = &AExprSConst{Value: "month"}
 		}
 	case 1182:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2493
+//line lyx/gram.y:2497
 		{
 			yyVAL.node = &AExprSConst{Value: "day"}
 		}
 	case 1183:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2494
+//line lyx/gram.y:2498
 		{
 			yyVAL.node = &AExprSConst{Value: "hour"}
 		}
 	case 1184:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2495
+//line lyx/gram.y:2499
 		{
 			yyVAL.node = &AExprSConst{Value: "minute"}
 		}
 	case 1185:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2496
+//line lyx/gram.y:2500
 		{
 			yyVAL.node = &AExprSConst{Value: "second"}
 		}
 	case 1186:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2497
+//line lyx/gram.y:2501
 		{
 			yyVAL.node = &AExprSConst{Value: yyDollar[1].str}
 		}
 	case 1187:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2501
+//line lyx/gram.y:2505
 		{
 		}
 	case 1188:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2502
+//line lyx/gram.y:2506
 		{
 		}
 	case 1189:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2506
+//line lyx/gram.y:2510
 		{
 		}
 	case 1190:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2509
+//line lyx/gram.y:2513
 		{
 		}
 	case 1191:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2510
+//line lyx/gram.y:2514
 		{
 		}
 	case 1192:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2511
+//line lyx/gram.y:2515
 		{
 		}
 	case 1193:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2516
+//line lyx/gram.y:2520
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1194:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2517
+//line lyx/gram.y:2521
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1195:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2520
+//line lyx/gram.y:2524
 		{
 			yyVAL.str = "+"
 		}
 	case 1196:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2521
+//line lyx/gram.y:2525
 		{
 			yyVAL.str = "-"
 		}
 	case 1197:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2522
+//line lyx/gram.y:2526
 		{
 			yyVAL.str = "*"
 		}
 	case 1198:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2523
+//line lyx/gram.y:2527
 		{
 			yyVAL.str = "/"
 		}
 	case 1199:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2524
+//line lyx/gram.y:2528
 		{
 			yyVAL.str = "%"
 		}
 	case 1200:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2526
+//line lyx/gram.y:2530
 		{
 			yyVAL.str = "<"
 		}
 	case 1201:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2527
+//line lyx/gram.y:2531
 		{
 			yyVAL.str = ">"
 		}
 	case 1202:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2528
+//line lyx/gram.y:2532
 		{
 			yyVAL.str = "="
 		}
 	case 1203:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2529
+//line lyx/gram.y:2533
 		{
 			yyVAL.str = "<="
 		}
 	case 1204:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2530
+//line lyx/gram.y:2534
 		{
 			yyVAL.str = ">="
 		}
 	case 1205:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2531
+//line lyx/gram.y:2535
 		{
 			yyVAL.str = "<>"
 		}
 	case 1206:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2535
+//line lyx/gram.y:2539
 		{
 		}
 	case 1207:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2537
+//line lyx/gram.y:2541
 		{
 			yyVAL.str = yyDollar[3].str
 		}
 	case 1208:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2542
+//line lyx/gram.y:2546
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1209:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2544
+//line lyx/gram.y:2548
 		{
 			yyVAL.str = yyDollar[3].str
 		}
 	case 1210:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2549
+//line lyx/gram.y:2553
 		{
 		}
 	case 1211:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2551
+//line lyx/gram.y:2555
 		{
 			yyVAL.str = yyDollar[3].str
 		}
 	case 1212:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2553
+//line lyx/gram.y:2557
 		{
 		}
 	case 1213:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2555
+//line lyx/gram.y:2559
 		{
 		}
 	case 1214:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2557
+//line lyx/gram.y:2561
 		{
 		}
 	case 1215:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2559
+//line lyx/gram.y:2563
 		{
 		}
 	case 1216:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2572
+//line lyx/gram.y:2576
 		{
 		}
 	case 1217:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2574
+//line lyx/gram.y:2578
 		{
 		}
 	case 1218:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2580
+//line lyx/gram.y:2584
 		{
 			yyVAL.str = yyDollar[2].str
 		}
 	case 1219:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2584
+//line lyx/gram.y:2588
 		{
 		}
 	case 1220:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2587
+//line lyx/gram.y:2591
 		{
 
 		}
 	case 1221:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2591
+//line lyx/gram.y:2595
 		{
 
 		}
 	case 1222:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2597
+//line lyx/gram.y:2601
 		{
 		}
 	case 1223:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:2598
+//line lyx/gram.y:2602
 		{
 		}
 	case 1224:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2602
+//line lyx/gram.y:2606
 		{
 			yyVAL.strlist = []string{yyDollar[1].str}
 		}
 	case 1225:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2603
+//line lyx/gram.y:2607
 		{
 			yyVAL.strlist = append(yyDollar[1].strlist, yyDollar[2].str)
 		}
 	case 1226:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:2607
+//line lyx/gram.y:2611
 		{
 		}
 	case 1227:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2608
+//line lyx/gram.y:2612
 		{
 		}
 	case 1228:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2633
+//line lyx/gram.y:2637
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node, yyDollar[3].node, yyDollar[5].node}
 		}
 	case 1229:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2637
+//line lyx/gram.y:2641
 		{
 			/* not legal per SQL, but might as well allow it */
 			yyVAL.nodeList = []Node{yyDollar[1].node, yyDollar[3].node, yyDollar[5].node}
 		}
 	case 1230:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2642
+//line lyx/gram.y:2646
 		{
 			/*
 			 * Because we aren't restricting data types here, this
@@ -15129,7 +15132,7 @@ yydefault:
 		}
 	case 1231:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2653
+//line lyx/gram.y:2657
 		{
 			/* not legal per SQL */
 
@@ -15147,31 +15150,31 @@ yydefault:
 		}
 	case 1232:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2670
+//line lyx/gram.y:2674
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node, yyDollar[3].node, yyDollar[5].node}
 		}
 	case 1233:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2675
+//line lyx/gram.y:2679
 		{
 			yyVAL.nodeList = append(yyDollar[3].nodeList, yyDollar[1].node)
 		}
 	case 1234:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2676
+//line lyx/gram.y:2680
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 1235:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2677
+//line lyx/gram.y:2681
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 1236:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2681
+//line lyx/gram.y:2685
 		{
 			/* other fields will be filled later */
 			yyVAL.node = &AExprIn{
@@ -15180,7 +15183,7 @@ yydefault:
 		}
 	case 1237:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2688
+//line lyx/gram.y:2692
 		{
 			yyVAL.node = &AExprIn{
 				SubLink: &AExprList{List: yyDollar[2].nodeList},
@@ -15188,61 +15191,61 @@ yydefault:
 		}
 	case 1238:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2704
+//line lyx/gram.y:2708
 		{
 		}
 	case 1239:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2711
+//line lyx/gram.y:2715
 		{
 		}
 	case 1240:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2712
+//line lyx/gram.y:2716
 		{
 		}
 	case 1241:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2717
+//line lyx/gram.y:2721
 		{
 		}
 	case 1242:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2722
+//line lyx/gram.y:2726
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1243:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:2723
+//line lyx/gram.y:2727
 		{
 		}
 	case 1244:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2726
+//line lyx/gram.y:2730
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1245:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:2727
+//line lyx/gram.y:2731
 		{
 		}
 	case 1246:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2742
+//line lyx/gram.y:2746
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1247:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2743
+//line lyx/gram.y:2747
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1248:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2745
+//line lyx/gram.y:2749
 		{
 			yyVAL.node = &ParamRef{
 				Number: yyDollar[1].int,
@@ -15250,25 +15253,25 @@ yydefault:
 		}
 	case 1249:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2751
+//line lyx/gram.y:2755
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1250:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2755
+//line lyx/gram.y:2759
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1251:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2757
+//line lyx/gram.y:2761
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1252:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2759
+//line lyx/gram.y:2763
 		{
 			yyVAL.node = &SubLink{
 				Type:      ExprSubLink,
@@ -15277,7 +15280,7 @@ yydefault:
 		}
 	case 1253:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2766
+//line lyx/gram.y:2770
 		{
 			/*
 			 * Because the select_with_parens nonterminal is designed
@@ -15297,7 +15300,7 @@ yydefault:
 		}
 	case 1254:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2784
+//line lyx/gram.y:2788
 		{
 			yyVAL.node = &SubLink{
 				Type:      ExistsSubLink,
@@ -15306,7 +15309,7 @@ yydefault:
 		}
 	case 1255:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2791
+//line lyx/gram.y:2795
 		{
 			yyVAL.node = &SubLink{
 				Type:      ArraySubLink,
@@ -15315,60 +15318,60 @@ yydefault:
 		}
 	case 1256:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2798
+//line lyx/gram.y:2802
 		{
 		}
 	case 1257:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2801
+//line lyx/gram.y:2805
 		{
 		}
 	case 1258:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2804
+//line lyx/gram.y:2808
 		{
 		}
 	case 1259:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2807
+//line lyx/gram.y:2811
 		{
 		}
 	case 1260:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:2811
+//line lyx/gram.y:2815
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1261:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2813
+//line lyx/gram.y:2817
 		{
 		}
 	case 1262:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2815
+//line lyx/gram.y:2819
 		{
 		}
 	case 1263:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2818
+//line lyx/gram.y:2822
 		{
 		}
 	case 1264:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2831
+//line lyx/gram.y:2835
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1265:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2833
+//line lyx/gram.y:2837
 		{
 			yyVAL.node = doNegate(yyDollar[2].node)
 		}
 	case 1266:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2835
+//line lyx/gram.y:2839
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15378,7 +15381,7 @@ yydefault:
 		}
 	case 1267:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2843
+//line lyx/gram.y:2847
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15388,7 +15391,7 @@ yydefault:
 		}
 	case 1268:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2851
+//line lyx/gram.y:2855
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15398,7 +15401,7 @@ yydefault:
 		}
 	case 1269:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2859
+//line lyx/gram.y:2863
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15408,7 +15411,7 @@ yydefault:
 		}
 	case 1270:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2867
+//line lyx/gram.y:2871
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15418,7 +15421,7 @@ yydefault:
 		}
 	case 1271:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2875
+//line lyx/gram.y:2879
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15428,7 +15431,7 @@ yydefault:
 		}
 	case 1272:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2883
+//line lyx/gram.y:2887
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15438,7 +15441,7 @@ yydefault:
 		}
 	case 1273:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2891
+//line lyx/gram.y:2895
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15448,7 +15451,7 @@ yydefault:
 		}
 	case 1274:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2899
+//line lyx/gram.y:2903
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15458,7 +15461,7 @@ yydefault:
 		}
 	case 1275:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2907
+//line lyx/gram.y:2911
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15468,7 +15471,7 @@ yydefault:
 		}
 	case 1276:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2915
+//line lyx/gram.y:2919
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15478,7 +15481,7 @@ yydefault:
 		}
 	case 1277:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2923
+//line lyx/gram.y:2927
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15488,7 +15491,7 @@ yydefault:
 		}
 	case 1278:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2932
+//line lyx/gram.y:2936
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15498,17 +15501,17 @@ yydefault:
 		}
 	case 1279:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2940
+//line lyx/gram.y:2944
 		{
 		}
 	case 1280:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2942
+//line lyx/gram.y:2946
 		{
 		}
 	case 1281:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2945
+//line lyx/gram.y:2949
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15518,7 +15521,7 @@ yydefault:
 		}
 	case 1282:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2953
+//line lyx/gram.y:2957
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15528,13 +15531,13 @@ yydefault:
 		}
 	case 1283:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:2961
+//line lyx/gram.y:2965
 		{
 			yyVAL.node = &AExprNot{Arg: yyDollar[2].node}
 		}
 	case 1284:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:2968
+//line lyx/gram.y:2972
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15544,7 +15547,7 @@ yydefault:
 		}
 	case 1285:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:2976
+//line lyx/gram.y:2980
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15554,7 +15557,7 @@ yydefault:
 		}
 	case 1286:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:2984
+//line lyx/gram.y:2988
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15564,7 +15567,7 @@ yydefault:
 		}
 	case 1287:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:2992
+//line lyx/gram.y:2996
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15574,7 +15577,7 @@ yydefault:
 		}
 	case 1288:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3000
+//line lyx/gram.y:3004
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15584,7 +15587,7 @@ yydefault:
 		}
 	case 1289:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3008
+//line lyx/gram.y:3012
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15594,7 +15597,7 @@ yydefault:
 		}
 	case 1290:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3016
+//line lyx/gram.y:3020
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15604,7 +15607,7 @@ yydefault:
 		}
 	case 1291:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:3024
+//line lyx/gram.y:3028
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15614,7 +15617,7 @@ yydefault:
 		}
 	case 1292:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3033
+//line lyx/gram.y:3037
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15624,7 +15627,7 @@ yydefault:
 		}
 	case 1293:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:3041
+//line lyx/gram.y:3045
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15634,7 +15637,7 @@ yydefault:
 		}
 	case 1294:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3049
+//line lyx/gram.y:3053
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15644,7 +15647,7 @@ yydefault:
 		}
 	case 1295:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:3057
+//line lyx/gram.y:3061
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15654,55 +15657,55 @@ yydefault:
 		}
 	case 1296:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3075
+//line lyx/gram.y:3079
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1297:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3077
+//line lyx/gram.y:3081
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1298:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3079
+//line lyx/gram.y:3083
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1299:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3081
+//line lyx/gram.y:3085
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1300:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3100
+//line lyx/gram.y:3104
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1301:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3102
+//line lyx/gram.y:3106
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1302:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3104
+//line lyx/gram.y:3108
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1303:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3106
+//line lyx/gram.y:3110
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1304:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3126
+//line lyx/gram.y:3130
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15712,7 +15715,7 @@ yydefault:
 		}
 	case 1305:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:3134
+//line lyx/gram.y:3138
 		{
 			yyVAL.node = &AExprOp{
 				Left:  yyDollar[1].node,
@@ -15722,7 +15725,7 @@ yydefault:
 		}
 	case 1306:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:3142
+//line lyx/gram.y:3146
 		{
 			yyVAL.node = &AExprOp{
 				Left: yyDollar[1].node,
@@ -15737,7 +15740,7 @@ yydefault:
 		}
 	case 1307:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3179
+//line lyx/gram.y:3183
 		{
 			yyVAL.node = yyDollar[3].node
 			yyVAL.node.(*AExprIn).Expr = yyDollar[1].node
@@ -15745,7 +15748,7 @@ yydefault:
 		}
 	case 1308:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3185
+//line lyx/gram.y:3189
 		{
 			yyVAL.node = yyDollar[4].node
 			yyVAL.node.(*AExprIn).Expr = yyDollar[1].node
@@ -15753,7 +15756,7 @@ yydefault:
 		}
 	case 1309:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3191
+//line lyx/gram.y:3195
 		{
 			yyVAL.node = &SubLink{
 				SubSelect: yyDollar[4].node,
@@ -15761,7 +15764,7 @@ yydefault:
 		}
 	case 1310:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3204
+//line lyx/gram.y:3208
 		{
 			/* Not sure how to get rid of the parentheses
 			 * but there are lots of shift/reduce errors without them.
@@ -15776,31 +15779,31 @@ yydefault:
 		}
 	case 1311:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3217
+//line lyx/gram.y:3221
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1312:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3219
+//line lyx/gram.y:3223
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1313:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3221
+//line lyx/gram.y:3225
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1314:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3225
+//line lyx/gram.y:3229
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1315:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3235
+//line lyx/gram.y:3239
 		{
 			/*
 			 * The SQL spec only allows DEFAULT in "contextually typed
@@ -15813,13 +15816,13 @@ yydefault:
 		}
 	case 1316:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3246
+//line lyx/gram.y:3250
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1317:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3251
+//line lyx/gram.y:3255
 		{
 			yyVAL.node = &ColumnRef{
 				ColName:    yyDollar[3].str,
@@ -15828,13 +15831,13 @@ yydefault:
 		}
 	case 1318:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3259
+//line lyx/gram.y:3263
 		{
 			yyVAL.node = &AExprEmpty{}
 		}
 	case 1319:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3264
+//line lyx/gram.y:3268
 		{
 			yyVAL.node = &ColumnRef{
 				ColName: yyDollar[1].str,
@@ -15842,19 +15845,19 @@ yydefault:
 		}
 	case 1320:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3268
+//line lyx/gram.y:3272
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1321:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3270
+//line lyx/gram.y:3274
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1322:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3275
+//line lyx/gram.y:3279
 		{
 			yyVAL.node = &ColumnRef{
 				TableAlias: "",
@@ -15863,7 +15866,7 @@ yydefault:
 		}
 	case 1323:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3283
+//line lyx/gram.y:3287
 		{
 			if len(yyDollar[2].strlist) > 1 {
 				yyVAL.node = &ColumnRef{
@@ -15879,145 +15882,145 @@ yydefault:
 		}
 	case 1324:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3301
+//line lyx/gram.y:3305
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1325:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3303
+//line lyx/gram.y:3307
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1326:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3305
+//line lyx/gram.y:3309
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1327:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3307
+//line lyx/gram.y:3311
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1328:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3309
+//line lyx/gram.y:3313
 		{ /* result not matter */
 		}
 	case 1329:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3311
+//line lyx/gram.y:3315
 		{ /* result not matter */
 		}
 	case 1330:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3313
+//line lyx/gram.y:3317
 		{ /* result not matter */
 		}
 	case 1331:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3315
+//line lyx/gram.y:3319
 		{ /* result not matter */
 		}
 	case 1332:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3317
+//line lyx/gram.y:3321
 		{ /* result not matter */
 		}
 	case 1333:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3319
+//line lyx/gram.y:3323
 		{ /* result not matter */
 		}
 	case 1334:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3321
+//line lyx/gram.y:3325
 		{ /* result not matter */
 		}
 	case 1335:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3323
+//line lyx/gram.y:3327
 		{ /* result not matter */
 		}
 	case 1336:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3325
+//line lyx/gram.y:3329
 		{ /* result not matter */
 		}
 	case 1337:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3327
+//line lyx/gram.y:3331
 		{ /* result not matter */
 		}
 	case 1338:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3329
+//line lyx/gram.y:3333
 		{ /* result not matter */
 		}
 	case 1339:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3331
+//line lyx/gram.y:3335
 		{ /* result not matter */
 		}
 	case 1340:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3332
+//line lyx/gram.y:3336
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1341:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3339
+//line lyx/gram.y:3343
 		{
 			yyVAL.node = &AExprEmpty{}
 		}
 	case 1342:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3343
+//line lyx/gram.y:3347
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1343:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3351
+//line lyx/gram.y:3355
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1344:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3360
+//line lyx/gram.y:3364
 		{
 			yyVAL.node = &AExprEmpty{}
 		}
 	case 1345:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3365
+//line lyx/gram.y:3369
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 1346:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3366
+//line lyx/gram.y:3370
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1347:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3370
+//line lyx/gram.y:3374
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 1348:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3371
+//line lyx/gram.y:3375
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 1349:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3375
+//line lyx/gram.y:3379
 		{
 			yyVAL.node = &ResTarget{
 				Name:  yyDollar[3].str,
@@ -16026,7 +16029,7 @@ yydefault:
 		}
 	case 1350:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3382
+//line lyx/gram.y:3386
 		{
 			yyVAL.node = &ResTarget{
 				Name:  yyDollar[2].str,
@@ -16035,209 +16038,209 @@ yydefault:
 		}
 	case 1351:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3389
+//line lyx/gram.y:3393
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1352:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3393
+//line lyx/gram.y:3397
 		{
 			yyVAL.node = &AExprEmpty{}
 		}
 	case 1353:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3399
+//line lyx/gram.y:3403
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1354:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3400
+//line lyx/gram.y:3404
 		{
 			yyVAL.str = ""
 		}
 	case 1355:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3401
+//line lyx/gram.y:3405
 		{
 			yyVAL.str = ""
 		}
 	case 1356:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3405
+//line lyx/gram.y:3409
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1357:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3406
+//line lyx/gram.y:3410
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1358:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:3425
+//line lyx/gram.y:3429
 		{
 			yyVAL.node = &CreateFunctionStmt{}
 		}
 	case 1359:
 		yyDollar = yyS[yypt-12 : yypt+1]
-//line lyx/gram.y:3430
+//line lyx/gram.y:3434
 		{
 			yyVAL.node = &CreateFunctionStmt{}
 		}
 	case 1360:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:3435
+//line lyx/gram.y:3439
 		{
 			yyVAL.node = &CreateFunctionStmt{}
 		}
 	case 1361:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:3440
+//line lyx/gram.y:3444
 		{
 			yyVAL.node = &CreateFunctionStmt{}
 		}
 	case 1362:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3446
+//line lyx/gram.y:3450
 		{
 			yyVAL.bool = true
 		}
 	case 1363:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3447
+//line lyx/gram.y:3451
 		{
 			yyVAL.bool = false
 		}
 	case 1364:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3450
+//line lyx/gram.y:3454
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 1365:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3451
+//line lyx/gram.y:3455
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1366:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3455
+//line lyx/gram.y:3459
 		{
 		}
 	case 1367:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3456
+//line lyx/gram.y:3460
 		{
 		}
 	case 1368:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3460
+//line lyx/gram.y:3464
 		{
 		}
 	case 1369:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3462
+//line lyx/gram.y:3466
 		{
 		}
 	case 1370:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3467
+//line lyx/gram.y:3471
 		{
 		}
 	case 1371:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3475
+//line lyx/gram.y:3479
 		{
 		}
 	case 1372:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3478
+//line lyx/gram.y:3482
 		{
 		}
 	case 1373:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3481
+//line lyx/gram.y:3485
 		{
 		}
 	case 1374:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3490
+//line lyx/gram.y:3494
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 1375:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3491
+//line lyx/gram.y:3495
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1376:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3495
+//line lyx/gram.y:3499
 		{
 		}
 	case 1377:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3497
+//line lyx/gram.y:3501
 		{
 		}
 	case 1378:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3512
+//line lyx/gram.y:3516
 		{
 		}
 	case 1379:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3515
+//line lyx/gram.y:3519
 		{
 		}
 	case 1380:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3518
+//line lyx/gram.y:3522
 		{
 		}
 	case 1381:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3521
+//line lyx/gram.y:3525
 		{
 		}
 	case 1382:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3524
+//line lyx/gram.y:3528
 		{
 		}
 	case 1383:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3529
+//line lyx/gram.y:3533
 		{
 		}
 	case 1384:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3530
+//line lyx/gram.y:3534
 		{
 		}
 	case 1385:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3531
+//line lyx/gram.y:3535
 		{
 		}
 	case 1386:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3532
+//line lyx/gram.y:3536
 		{
 		}
 	case 1387:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3533
+//line lyx/gram.y:3537
 		{
 		}
 	case 1389:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3544
+//line lyx/gram.y:3548
 		{
 			/* We can catch over-specified results here if we want to,
 			 * but for now better to silently swallow typmod, etc.
@@ -16247,316 +16250,316 @@ yydefault:
 		}
 	case 1390:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3558
+//line lyx/gram.y:3562
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1391:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3560
+//line lyx/gram.y:3564
 		{
 		}
 	case 1392:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3563
+//line lyx/gram.y:3567
 		{
 		}
 	case 1393:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3569
+//line lyx/gram.y:3573
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1394:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3573
+//line lyx/gram.y:3577
 		{
 		}
 	case 1395:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3576
+//line lyx/gram.y:3580
 		{
 			yyVAL.node = yyDollar[1].node
 			// $$->defexpr = $3;
 		}
 	case 1396:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3584
+//line lyx/gram.y:3588
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1397:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3619
+//line lyx/gram.y:3623
 		{
 		}
 	case 1398:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3622
+//line lyx/gram.y:3626
 		{
 		}
 	case 1399:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3625
+//line lyx/gram.y:3629
 		{
 		}
 	case 1400:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:3628
+//line lyx/gram.y:3632
 		{
 		}
 	case 1401:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3633
+//line lyx/gram.y:3637
 		{
 		}
 	case 1402:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3634
+//line lyx/gram.y:3638
 		{
 		}
 	case 1403:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3639
+//line lyx/gram.y:3643
 		{
 		}
 	case 1404:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3644
+//line lyx/gram.y:3648
 		{
 		}
 	case 1405:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3646
+//line lyx/gram.y:3650
 		{
 		}
 	case 1406:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3650
+//line lyx/gram.y:3654
 		{
 		}
 	case 1407:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3651
+//line lyx/gram.y:3655
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1408:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3656
+//line lyx/gram.y:3660
 		{
 		}
 	case 1409:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3657
+//line lyx/gram.y:3661
 		{
 		}
 	case 1410:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3665
+//line lyx/gram.y:3669
 		{
 		}
 	case 1411:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3668
+//line lyx/gram.y:3672
 		{
 		}
 	case 1412:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3671
+//line lyx/gram.y:3675
 		{
 		}
 	case 1413:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3674
+//line lyx/gram.y:3678
 		{
 		}
 	case 1414:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3677
+//line lyx/gram.y:3681
 		{
 		}
 	case 1415:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3680
+//line lyx/gram.y:3684
 		{
 		}
 	case 1416:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3683
+//line lyx/gram.y:3687
 		{
 		}
 	case 1417:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3686
+//line lyx/gram.y:3690
 		{
 		}
 	case 1418:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3689
+//line lyx/gram.y:3693
 		{
 		}
 	case 1419:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3692
+//line lyx/gram.y:3696
 		{
 		}
 	case 1420:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3695
+//line lyx/gram.y:3699
 		{
 		}
 	case 1421:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3698
+//line lyx/gram.y:3702
 		{
 		}
 	case 1422:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3701
+//line lyx/gram.y:3705
 		{
 		}
 	case 1423:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3704
+//line lyx/gram.y:3708
 		{
 		}
 	case 1424:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3707
+//line lyx/gram.y:3711
 		{
 		}
 	case 1425:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3710
+//line lyx/gram.y:3714
 		{
 		}
 	case 1426:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3713
+//line lyx/gram.y:3717
 		{
 		}
 	case 1427:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3719
+//line lyx/gram.y:3723
 		{
 		}
 	case 1428:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3722
+//line lyx/gram.y:3726
 		{
 		}
 	case 1429:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3725
+//line lyx/gram.y:3729
 		{
 		}
 	case 1430:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3728
+//line lyx/gram.y:3732
 		{
 		}
 	case 1431:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3731
+//line lyx/gram.y:3735
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1432:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3736
+//line lyx/gram.y:3740
 		{
 		}
 	case 1433:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3738
+//line lyx/gram.y:3742
 		{
 		}
 	case 1434:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3743
+//line lyx/gram.y:3747
 		{
 		}
 	case 1435:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3749
+//line lyx/gram.y:3753
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1436:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:3753
+//line lyx/gram.y:3757
 		{
 		}
 	case 1437:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3756
+//line lyx/gram.y:3760
 		{
 			yyVAL.node = nil
 		}
 	case 1438:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3763
+//line lyx/gram.y:3767
 		{
 		}
 	case 1439:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3766
+//line lyx/gram.y:3770
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1440:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3772
+//line lyx/gram.y:3776
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1441:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3773
+//line lyx/gram.y:3777
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1442:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3777
+//line lyx/gram.y:3781
 		{
 		}
 	case 1443:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3778
+//line lyx/gram.y:3782
 		{
 		}
 	case 1444:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3782
+//line lyx/gram.y:3786
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1445:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:3783
+//line lyx/gram.y:3787
 		{
 			yyVAL.node = nil
 		}
 	case 1446:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3787
+//line lyx/gram.y:3791
 		{
 		}
 	case 1447:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3793
+//line lyx/gram.y:3797
 		{
 		}
 	case 1448:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3796
+//line lyx/gram.y:3800
 		{
 		}
 	case 1449:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3813
+//line lyx/gram.y:3817
 		{
 			yyVAL.node = yyDollar[2].node
 			if yyVAL.node != nil {
@@ -16565,7 +16568,7 @@ yydefault:
 		}
 	case 1450:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3820
+//line lyx/gram.y:3824
 		{
 			yyVAL.node = yyDollar[3].node
 			if yyVAL.node != nil {
@@ -16575,7 +16578,7 @@ yydefault:
 		}
 	case 1451:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3828
+//line lyx/gram.y:3832
 		{
 			yyVAL.node = yyDollar[3].node
 
@@ -16586,7 +16589,7 @@ yydefault:
 		}
 	case 1452:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3840
+//line lyx/gram.y:3844
 		{
 			yyVAL.node = &VariableSetStmt{
 				TxMode: yyDollar[2].txModeList,
@@ -16594,7 +16597,7 @@ yydefault:
 		}
 	case 1453:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3846
+//line lyx/gram.y:3850
 		{
 			yyVAL.node = &VariableSetStmt{
 				TxMode: yyDollar[5].txModeList,
@@ -16602,13 +16605,13 @@ yydefault:
 		}
 	case 1454:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3851
+//line lyx/gram.y:3855
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1455:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3857
+//line lyx/gram.y:3861
 		{
 			yyVAL.node = &VariableSetStmt{
 				Name:  yyDollar[1].str,
@@ -16617,7 +16620,7 @@ yydefault:
 		}
 	case 1456:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3864
+//line lyx/gram.y:3868
 		{
 			yyVAL.node = &VariableSetStmt{
 				Name:  yyDollar[1].str,
@@ -16626,7 +16629,7 @@ yydefault:
 		}
 	case 1457:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3871
+//line lyx/gram.y:3875
 		{
 			yyVAL.node = &VariableSetStmt{
 				Name:    yyDollar[1].str,
@@ -16636,7 +16639,7 @@ yydefault:
 		}
 	case 1458:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3879
+//line lyx/gram.y:3883
 		{
 			yyVAL.node = &VariableSetStmt{
 				Name:    yyDollar[1].str,
@@ -16646,34 +16649,34 @@ yydefault:
 		}
 	case 1459:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3889
+//line lyx/gram.y:3893
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1460:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3892
+//line lyx/gram.y:3896
 		{
 		}
 	case 1461:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3896
+//line lyx/gram.y:3900
 		{
 		}
 	case 1462:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3899
+//line lyx/gram.y:3903
 		{
 
 		}
 	case 1463:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3903
+//line lyx/gram.y:3907
 		{
 		}
 	case 1464:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3906
+//line lyx/gram.y:3910
 		{
 			yyVAL.node = &VariableSetStmt{
 				Name: "client_encoding",
@@ -16687,166 +16690,166 @@ yydefault:
 		}
 	case 1465:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3918
+//line lyx/gram.y:3922
 		{
 		}
 	case 1466:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3921
+//line lyx/gram.y:3925
 		{
 		}
 	case 1467:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3924
+//line lyx/gram.y:3928
 		{
 		}
 	case 1468:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3931
+//line lyx/gram.y:3935
 		{
 		}
 	case 1469:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3935
+//line lyx/gram.y:3939
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1470:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3937
+//line lyx/gram.y:3941
 		{
 			yyVAL.str = yyDollar[1].str + "." + yyDollar[3].str
 		}
 	case 1471:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3940
+//line lyx/gram.y:3944
 		{
 			yyVAL.strlist = []string{yyDollar[1].str}
 		}
 	case 1472:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3941
+//line lyx/gram.y:3945
 		{
 			yyVAL.strlist = append(yyDollar[1].strlist, yyDollar[3].str)
 		}
 	case 1473:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3945
+//line lyx/gram.y:3949
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1474:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3947
+//line lyx/gram.y:3951
 		{
 			yyVAL.str = fmt.Sprintf("%d", yyDollar[1].int)
 		}
 	case 1475:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3950
+//line lyx/gram.y:3954
 		{
 		}
 	case 1476:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3951
+//line lyx/gram.y:3955
 		{
 		}
 	case 1477:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:3952
+//line lyx/gram.y:3956
 		{
 		}
 	case 1478:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3953
+//line lyx/gram.y:3957
 		{
 		}
 	case 1479:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3957
+//line lyx/gram.y:3961
 		{
 			yyVAL.str = "true"
 		}
 	case 1480:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3958
+//line lyx/gram.y:3962
 		{
 			yyVAL.str = "false"
 		}
 	case 1481:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3959
+//line lyx/gram.y:3963
 		{
 			yyVAL.str = "true"
 		}
 	case 1482:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3965
+//line lyx/gram.y:3969
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1483:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3978
+//line lyx/gram.y:3982
 		{
 		}
 	case 1484:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3981
+//line lyx/gram.y:3985
 		{
 		}
 	case 1485:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:3984
+//line lyx/gram.y:3988
 		{
 
 		}
 	case 1486:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:3988
+//line lyx/gram.y:3992
 		{
 
 		}
 	case 1487:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3992
+//line lyx/gram.y:3996
 		{
 		}
 	case 1488:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:3993
+//line lyx/gram.y:3997
 		{
 		}
 	case 1489:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4000
+//line lyx/gram.y:4004
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1490:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4004
+//line lyx/gram.y:4008
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1491:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4006
+//line lyx/gram.y:4010
 		{
 		}
 	case 1492:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4009
+//line lyx/gram.y:4013
 		{
 		}
 	case 1493:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4012
+//line lyx/gram.y:4016
 		{
 		}
 	case 1494:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4018
+//line lyx/gram.y:4022
 		{
 			yyVAL.node = &VariableSetStmt{
 				Kind: VarTypeReset,
@@ -16855,7 +16858,7 @@ yydefault:
 		}
 	case 1495:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4025
+//line lyx/gram.y:4029
 		{
 
 			yyVAL.node = &VariableSetStmt{
@@ -16865,30 +16868,30 @@ yydefault:
 		}
 	case 1496:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4036
+//line lyx/gram.y:4040
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1497:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4037
+//line lyx/gram.y:4041
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1498:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4043
+//line lyx/gram.y:4047
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1499:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4044
+//line lyx/gram.y:4048
 		{
 		}
 	case 1500:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4050
+//line lyx/gram.y:4054
 		{
 			yyVAL.node = &VariableShowStmt{
 				Name: yyDollar[2].str,
@@ -16896,7 +16899,7 @@ yydefault:
 		}
 	case 1501:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4056
+//line lyx/gram.y:4060
 		{
 			yyVAL.node = &VariableShowStmt{
 				Name: "timezone",
@@ -16904,7 +16907,7 @@ yydefault:
 		}
 	case 1502:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4062
+//line lyx/gram.y:4066
 		{
 			yyVAL.node = &VariableShowStmt{
 				Name: "transaction_isolation",
@@ -16912,7 +16915,7 @@ yydefault:
 		}
 	case 1503:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4068
+//line lyx/gram.y:4072
 		{
 			yyVAL.node = &VariableShowStmt{
 				Name: "session_authorization",
@@ -16920,7 +16923,7 @@ yydefault:
 		}
 	case 1504:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4074
+//line lyx/gram.y:4078
 		{
 			yyVAL.node = &VariableShowStmt{
 				Name: "all",
@@ -16928,7 +16931,7 @@ yydefault:
 		}
 	case 1505:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4095
+//line lyx/gram.y:4099
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_ROLLBACK,
@@ -16936,7 +16939,7 @@ yydefault:
 		}
 	case 1506:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4101
+//line lyx/gram.y:4105
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_START,
@@ -16944,7 +16947,7 @@ yydefault:
 		}
 	case 1507:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4107
+//line lyx/gram.y:4111
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_COMMIT,
@@ -16952,7 +16955,7 @@ yydefault:
 		}
 	case 1508:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4113
+//line lyx/gram.y:4117
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_ROLLBACK,
@@ -16960,7 +16963,7 @@ yydefault:
 		}
 	case 1509:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4119
+//line lyx/gram.y:4123
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_SAVEPOINT,
@@ -16968,7 +16971,7 @@ yydefault:
 		}
 	case 1510:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4125
+//line lyx/gram.y:4129
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_RELEASE,
@@ -16977,7 +16980,7 @@ yydefault:
 		}
 	case 1511:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4132
+//line lyx/gram.y:4136
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_RELEASE,
@@ -16986,7 +16989,7 @@ yydefault:
 		}
 	case 1512:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4139
+//line lyx/gram.y:4143
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind:          TRANS_STMT_ROLLBACK_TO,
@@ -16995,7 +16998,7 @@ yydefault:
 		}
 	case 1513:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4146
+//line lyx/gram.y:4150
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind:          TRANS_STMT_ROLLBACK_TO,
@@ -17004,7 +17007,7 @@ yydefault:
 		}
 	case 1514:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4153
+//line lyx/gram.y:4157
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_PREPARE,
@@ -17013,7 +17016,7 @@ yydefault:
 		}
 	case 1515:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4160
+//line lyx/gram.y:4164
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_COMMIT_PREPARED,
@@ -17022,7 +17025,7 @@ yydefault:
 		}
 	case 1516:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4167
+//line lyx/gram.y:4171
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind: TRANS_STMT_ROLLBACK_PREPARED,
@@ -17031,7 +17034,7 @@ yydefault:
 		}
 	case 1517:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4177
+//line lyx/gram.y:4181
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind:    TRANS_STMT_BEGIN,
@@ -17040,7 +17043,7 @@ yydefault:
 		}
 	case 1518:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4184
+//line lyx/gram.y:4188
 		{
 			yyVAL.node = &TransactionStmt{
 				Kind:    TRANS_STMT_COMMIT,
@@ -17049,253 +17052,253 @@ yydefault:
 		}
 	case 1519:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4192
+//line lyx/gram.y:4196
 		{
 		}
 	case 1520:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4193
+//line lyx/gram.y:4197
 		{
 		}
 	case 1521:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4194
+//line lyx/gram.y:4198
 		{
 		}
 	case 1522:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4199
+//line lyx/gram.y:4203
 		{
 			yyVAL.txMode = TransactionIsolation
 		}
 	case 1523:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4201
+//line lyx/gram.y:4205
 		{
 			yyVAL.txMode = TransactionReadOnly
 		}
 	case 1524:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4203
+//line lyx/gram.y:4207
 		{
 			yyVAL.txMode = TransactionReadWrite
 		}
 	case 1525:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4205
+//line lyx/gram.y:4209
 		{
 			yyVAL.txMode = TransactionDeferrable
 		}
 	case 1526:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4207
+//line lyx/gram.y:4211
 		{
 			yyVAL.txMode = TransactionNotDeferrable
 		}
 	case 1527:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4213
+//line lyx/gram.y:4217
 		{
 			yyVAL.txModeList = []TransactionModeItem{yyDollar[1].txMode}
 		}
 	case 1528:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4215
+//line lyx/gram.y:4219
 		{
 			yyVAL.txModeList = append(yyDollar[1].txModeList, yyDollar[3].txMode)
 		}
 	case 1529:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4217
+//line lyx/gram.y:4221
 		{
 			yyVAL.txModeList = append(yyDollar[1].txModeList, yyDollar[2].txMode)
 		}
 	case 1530:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4221
+//line lyx/gram.y:4225
 		{
 			yyVAL.txModeList = yyDollar[1].txModeList
 		}
 	case 1531:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4223
+//line lyx/gram.y:4227
 		{
 			yyVAL.txModeList = nil
 		}
 	case 1532:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4227
+//line lyx/gram.y:4231
 		{
 		}
 	case 1533:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4228
+//line lyx/gram.y:4232
 		{
 		}
 	case 1534:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4229
+//line lyx/gram.y:4233
 		{
 		}
 	case 1535:
-		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4234
-		{
-			yyVAL.node = yyDollar[1].node
-		}
-	case 1536:
-		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4236
-		{
-			yyVAL.node = yyDollar[1].node
-		}
-	case 1537:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4238
 		{
 			yyVAL.node = yyDollar[1].node
 		}
-	case 1538:
+	case 1536:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4240
 		{
 			yyVAL.node = yyDollar[1].node
 		}
-	case 1539:
+	case 1537:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4242
 		{
 			yyVAL.node = yyDollar[1].node
 		}
-	case 1540:
+	case 1538:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4244
 		{
 			yyVAL.node = yyDollar[1].node
 		}
-	case 1541:
+	case 1539:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4246
 		{
 			yyVAL.node = yyDollar[1].node
 		}
-	case 1542:
+	case 1540:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4248
 		{
 			yyVAL.node = yyDollar[1].node
 		}
-	case 1543:
+	case 1541:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4250
 		{
 			yyVAL.node = yyDollar[1].node
 		}
-	case 1544:
+	case 1542:
 		yyDollar = yyS[yypt-1 : yypt+1]
 //line lyx/gram.y:4252
 		{
 			yyVAL.node = yyDollar[1].node
 		}
+	case 1543:
+		yyDollar = yyS[yypt-1 : yypt+1]
+//line lyx/gram.y:4254
+		{
+			yyVAL.node = yyDollar[1].node
+		}
+	case 1544:
+		yyDollar = yyS[yypt-1 : yypt+1]
+//line lyx/gram.y:4256
+		{
+			yyVAL.node = yyDollar[1].node
+		}
 	case 1545:
-		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4257
-		{
-		}
-	case 1546:
-		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4258
-		{
-		}
-	case 1547:
 		yyDollar = yyS[yypt-0 : yypt+1]
 //line lyx/gram.y:4261
 		{
 		}
+	case 1546:
+		yyDollar = yyS[yypt-2 : yypt+1]
+//line lyx/gram.y:4262
+		{
+		}
+	case 1547:
+		yyDollar = yyS[yypt-0 : yypt+1]
+//line lyx/gram.y:4265
+		{
+		}
 	case 1548:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4262
+//line lyx/gram.y:4266
 		{
 		}
 	case 1549:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4266
+//line lyx/gram.y:4270
 		{
 		}
 	case 1550:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4267
+//line lyx/gram.y:4271
 		{
 		}
 	case 1551:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4272
+//line lyx/gram.y:4276
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1552:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4273
+//line lyx/gram.y:4277
 		{
 			yyVAL.node = nil
 		}
 	case 1553:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4293
+//line lyx/gram.y:4297
 		{
 
 		}
 	case 1554:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4297
+//line lyx/gram.y:4301
 		{
 
 		}
 	case 1555:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4301
+//line lyx/gram.y:4305
 		{
 
 		}
 	case 1556:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4305
+//line lyx/gram.y:4309
 		{
 
 		}
 	case 1557:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4309
+//line lyx/gram.y:4313
 		{
 
 		}
 	case 1558:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4313
+//line lyx/gram.y:4317
 		{
 
 		}
 	case 1559:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4317
+//line lyx/gram.y:4321
 		{
 
 		}
 	case 1560:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:4321
+//line lyx/gram.y:4325
 		{
 
 		}
 	case 1561:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4325
+//line lyx/gram.y:4329
 		{
 
 		}
 	case 1562:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:4332
+//line lyx/gram.y:4336
 		{
 			yyVAL.node = &TableElt{
 				ColName: yyDollar[1].str,
@@ -17304,157 +17307,157 @@ yydefault:
 		}
 	case 1563:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4341
+//line lyx/gram.y:4345
 		{
 
 		}
 	case 1564:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4345
+//line lyx/gram.y:4349
 		{
 
 		}
 	case 1565:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4351
+//line lyx/gram.y:4355
 		{
 		}
 	case 1566:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4352
+//line lyx/gram.y:4356
 		{
 		}
 	case 1567:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4356
+//line lyx/gram.y:4360
 		{
 		}
 	case 1568:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4357
+//line lyx/gram.y:4361
 		{
 		}
 	case 1569:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4361
+//line lyx/gram.y:4365
 		{
 		}
 	case 1570:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4362
+//line lyx/gram.y:4366
 		{
 		}
 	case 1571:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4366
+//line lyx/gram.y:4370
 		{
 		}
 	case 1572:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4367
+//line lyx/gram.y:4371
 		{
 		}
 	case 1573:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4376
+//line lyx/gram.y:4380
 		{
 		}
 	case 1574:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4378
+//line lyx/gram.y:4382
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1575:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4382
+//line lyx/gram.y:4386
 		{
 		}
 	case 1576:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4387
+//line lyx/gram.y:4391
 		{
 			yyVAL.bool = true
 		}
 	case 1577:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4388
+//line lyx/gram.y:4392
 		{
 			yyVAL.bool = false
 		}
 	case 1578:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4392
+//line lyx/gram.y:4396
 		{
 			yyVAL.node = nil
 		}
 	case 1579:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4393
+//line lyx/gram.y:4397
 		{
 			yyVAL.node = nil
 		}
 	case 1580:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4399
+//line lyx/gram.y:4403
 		{
 			yyVAL.node = nil
 		}
 	case 1581:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4405
+//line lyx/gram.y:4409
 		{
 		}
 	case 1582:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4407
+//line lyx/gram.y:4411
 		{
 		}
 	case 1583:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4413
+//line lyx/gram.y:4417
 		{
 
 		}
 	case 1584:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4417
+//line lyx/gram.y:4421
 		{
 		}
 	case 1585:
 		yyDollar = yyS[yypt-10 : yypt+1]
-//line lyx/gram.y:4421
+//line lyx/gram.y:4425
 		{
 
 		}
 	case 1586:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4425
+//line lyx/gram.y:4429
 		{
 		}
 	case 1587:
 		yyDollar = yyS[yypt-10 : yypt+1]
-//line lyx/gram.y:4429
+//line lyx/gram.y:4433
 		{
 		}
 	case 1588:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4432
+//line lyx/gram.y:4436
 		{
 		}
 	case 1589:
 		yyDollar = yyS[yypt-10 : yypt+1]
-//line lyx/gram.y:4437
+//line lyx/gram.y:4441
 		{
 		}
 	case 1590:
 		yyDollar = yyS[yypt-12 : yypt+1]
-//line lyx/gram.y:4441
+//line lyx/gram.y:4445
 		{
 		}
 	case 1591:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4448
+//line lyx/gram.y:4452
 		{
 			yyVAL.node = &DiscardStmt{
 				Kind: "ALL",
@@ -17462,7 +17465,7 @@ yydefault:
 		}
 	case 1592:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4454
+//line lyx/gram.y:4458
 		{
 			yyVAL.node = &DiscardStmt{
 				Kind: "TEMP",
@@ -17470,7 +17473,7 @@ yydefault:
 		}
 	case 1593:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4460
+//line lyx/gram.y:4464
 		{
 			yyVAL.node = &DiscardStmt{
 				Kind: "TEMPORARY",
@@ -17478,7 +17481,7 @@ yydefault:
 		}
 	case 1594:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4466
+//line lyx/gram.y:4470
 		{
 			yyVAL.node = &DiscardStmt{
 				Kind: "PLANS",
@@ -17486,7 +17489,7 @@ yydefault:
 		}
 	case 1595:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4472
+//line lyx/gram.y:4476
 		{
 			yyVAL.node = &DiscardStmt{
 				Kind: "SEQUENCES",
@@ -17494,376 +17497,376 @@ yydefault:
 		}
 	case 1596:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4481
+//line lyx/gram.y:4485
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 1597:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4482
+//line lyx/gram.y:4486
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1598:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4486
+//line lyx/gram.y:4490
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 1599:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4487
+//line lyx/gram.y:4491
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1600:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4492
+//line lyx/gram.y:4496
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 1601:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4496
+//line lyx/gram.y:4500
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 1602:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4503
+//line lyx/gram.y:4507
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 1603:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4507
+//line lyx/gram.y:4511
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 1604:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4513
+//line lyx/gram.y:4517
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1605:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4515
+//line lyx/gram.y:4519
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1606:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4520
+//line lyx/gram.y:4524
 		{
 			yyVAL.node = nil
 		}
 	case 1607:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4521
+//line lyx/gram.y:4525
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1608:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4526
+//line lyx/gram.y:4530
 		{
 			yyVAL.bool = true
 		}
 	case 1609:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4527
+//line lyx/gram.y:4531
 		{
 			yyVAL.bool = false
 		}
 	case 1610:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4528
+//line lyx/gram.y:4532
 		{
 			yyVAL.bool = true
 		}
 	case 1611:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4532
+//line lyx/gram.y:4536
 		{
 		}
 	case 1612:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4533
+//line lyx/gram.y:4537
 		{
 		}
 	case 1613:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4538
+//line lyx/gram.y:4542
 		{
 		}
 	case 1614:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4541
+//line lyx/gram.y:4545
 		{
 		}
 	case 1615:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4544
+//line lyx/gram.y:4548
 		{
 		}
 	case 1616:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4547
+//line lyx/gram.y:4551
 		{
 		}
 	case 1617:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4569
+//line lyx/gram.y:4573
 		{
 
 		}
 	case 1618:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4573
+//line lyx/gram.y:4577
 		{
 
 		}
 	case 1619:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4577
+//line lyx/gram.y:4581
 		{
 
 		}
 	case 1620:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4581
+//line lyx/gram.y:4585
 		{
 
 		}
 	case 1621:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4588
+//line lyx/gram.y:4592
 		{
 		}
 	case 1622:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4589
+//line lyx/gram.y:4593
 		{
 			yyVAL.node = nil
 		}
 	case 1623:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4594
+//line lyx/gram.y:4598
 		{
 
 		}
 	case 1624:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4597
+//line lyx/gram.y:4601
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1625:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4598
+//line lyx/gram.y:4602
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1626:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4600
+//line lyx/gram.y:4604
 		{
 
 		}
 	case 1627:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4606
+//line lyx/gram.y:4610
 		{
 		}
 	case 1628:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4607
+//line lyx/gram.y:4611
 		{
 		}
 	case 1629:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4611
+//line lyx/gram.y:4615
 		{
 		}
 	case 1630:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4612
+//line lyx/gram.y:4616
 		{
 			yyVAL.node = nil
 		}
 	case 1631:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4617
+//line lyx/gram.y:4621
 		{
 			yyVAL.node = yyDollar[3].node
 		}
 	case 1632:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4618
+//line lyx/gram.y:4622
 		{
 			yyVAL.node = nil
 		}
 	case 1633:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4623
+//line lyx/gram.y:4627
 		{
 		}
 	case 1634:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4628
+//line lyx/gram.y:4632
 		{
 		}
 	case 1635:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4633
+//line lyx/gram.y:4637
 		{
 		}
 	case 1636:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4639
+//line lyx/gram.y:4643
 		{
 		}
 	case 1637:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4642
+//line lyx/gram.y:4646
 		{
 		}
 	case 1638:
 		yyDollar = yyS[yypt-16 : yypt+1]
-//line lyx/gram.y:4660
+//line lyx/gram.y:4664
 		{
 			yyVAL.node = &CreateIndex{}
 		}
 	case 1639:
 		yyDollar = yyS[yypt-19 : yypt+1]
-//line lyx/gram.y:4666
+//line lyx/gram.y:4670
 		{
 			yyVAL.node = &CreateIndex{}
 		}
 	case 1640:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4672
+//line lyx/gram.y:4676
 		{
 			yyVAL.bool = true
 		}
 	case 1641:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4673
+//line lyx/gram.y:4677
 		{
 			yyVAL.bool = false
 		}
 	case 1642:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4677
+//line lyx/gram.y:4681
 		{
 		}
 	case 1643:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4678
+//line lyx/gram.y:4682
 		{
 		}
 	case 1644:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4681
+//line lyx/gram.y:4685
 		{
 		}
 	case 1645:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4682
+//line lyx/gram.y:4686
 		{
 		}
 	case 1646:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4687
+//line lyx/gram.y:4691
 		{
 		}
 	case 1647:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4690
+//line lyx/gram.y:4694
 		{
 		}
 	case 1648:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4700
+//line lyx/gram.y:4704
 		{
 		}
 	case 1649:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4703
+//line lyx/gram.y:4707
 		{
 		}
 	case 1650:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4706
+//line lyx/gram.y:4710
 		{
 		}
 	case 1651:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4711
+//line lyx/gram.y:4715
 		{
 		}
 	case 1652:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4712
+//line lyx/gram.y:4716
 		{
 		}
 	case 1653:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4715
+//line lyx/gram.y:4719
 		{
 		}
 	case 1654:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4716
+//line lyx/gram.y:4720
 		{
 		}
 	case 1655:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4719
+//line lyx/gram.y:4723
 		{
 		}
 	case 1656:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4720
+//line lyx/gram.y:4724
 		{
 		}
 	case 1657:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4724
+//line lyx/gram.y:4728
 		{
 			yyVAL.int = SORTBY_ASC
 		}
 	case 1658:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4725
+//line lyx/gram.y:4729
 		{
 			yyVAL.int = SORTBY_DESC
 		}
 	case 1659:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4726
+//line lyx/gram.y:4730
 		{
 			yyVAL.int = SORTBY_DEFAULT
 		}
 	case 1660:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4729
+//line lyx/gram.y:4733
 		{
 		}
 	case 1661:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4730
+//line lyx/gram.y:4734
 		{
 		}
 	case 1662:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4731
+//line lyx/gram.y:4735
 		{
 		}
 	case 1663:
 		yyDollar = yyS[yypt-10 : yypt+1]
-//line lyx/gram.y:4737
+//line lyx/gram.y:4741
 		{
 			yyVAL.node = &CreateTable{
 				TableRv:   yyDollar[4].from,
@@ -17872,7 +17875,7 @@ yydefault:
 		}
 	case 1664:
 		yyDollar = yyS[yypt-13 : yypt+1]
-//line lyx/gram.y:4742
+//line lyx/gram.y:4746
 		{
 			yyVAL.node = &CreateTable{
 				IfNotExists: true,
@@ -17882,7 +17885,7 @@ yydefault:
 		}
 	case 1665:
 		yyDollar = yyS[yypt-11 : yypt+1]
-//line lyx/gram.y:4749
+//line lyx/gram.y:4753
 		{
 			yyVAL.node = &CreateTable{
 				TableRv:     yyDollar[4].from,
@@ -17891,73 +17894,73 @@ yydefault:
 		}
 	case 1666:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4754
+//line lyx/gram.y:4758
 		{
 			yyVAL.node = &CreateRole{}
 		}
 	case 1667:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4758
+//line lyx/gram.y:4762
 		{
 			yyVAL.node = &CreateDatabase{}
 		}
 	case 1669:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4769
+//line lyx/gram.y:4773
 		{
 		}
 	case 1670:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4772
+//line lyx/gram.y:4776
 		{
 		}
 	case 1671:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4775
+//line lyx/gram.y:4779
 		{
 		}
 	case 1672:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4778
+//line lyx/gram.y:4782
 		{
 		}
 	case 1673:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4785
+//line lyx/gram.y:4789
 		{
 		}
 	case 1674:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4787
+//line lyx/gram.y:4791
 		{
 		}
 	case 1675:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:4798
+//line lyx/gram.y:4802
 		{
 			yyVAL.node = &CreateSchema{}
 		}
 	case 1676:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4804
+//line lyx/gram.y:4808
 		{
 			yyVAL.node = &CreateSchema{}
 		}
 	case 1677:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:4810
+//line lyx/gram.y:4814
 		{
 			yyVAL.node = &CreateSchema{}
 		}
 	case 1678:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:4816
+//line lyx/gram.y:4820
 		{
 			yyVAL.node = &CreateSchema{}
 		}
 	case 1679:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:4834
+//line lyx/gram.y:4838
 		{
 			yyVAL.node = &VacuumStmt{
 				IsVacuumcmd: true,
@@ -17965,7 +17968,7 @@ yydefault:
 		}
 	case 1680:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4840
+//line lyx/gram.y:4844
 		{
 			yyVAL.node = &VacuumStmt{
 				IsVacuumcmd: true,
@@ -17973,109 +17976,109 @@ yydefault:
 		}
 	case 1681:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4848
+//line lyx/gram.y:4852
 		{
 			yyVAL.node = &VacuumStmt{}
 		}
 	case 1682:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4852
+//line lyx/gram.y:4856
 		{
 			yyVAL.node = &VacuumStmt{}
 		}
 	case 1683:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4858
+//line lyx/gram.y:4862
 		{
 		}
 	case 1684:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4859
+//line lyx/gram.y:4863
 		{
 		}
 	case 1685:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4863
+//line lyx/gram.y:4867
 		{
 		}
 	case 1686:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4864
+//line lyx/gram.y:4868
 		{
 		}
 	case 1687:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4868
+//line lyx/gram.y:4872
 		{
 		}
 	case 1688:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4869
+//line lyx/gram.y:4873
 		{
 		}
 	case 1689:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4872
+//line lyx/gram.y:4876
 		{
 		}
 	case 1690:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4873
+//line lyx/gram.y:4877
 		{
 		}
 	case 1691:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4876
+//line lyx/gram.y:4880
 		{
 		}
 	case 1692:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4877
+//line lyx/gram.y:4881
 		{
 		}
 	case 1693:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4881
+//line lyx/gram.y:4885
 		{
 			yyVAL.strlist = yyDollar[2].strlist
 		}
 	case 1694:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4882
+//line lyx/gram.y:4886
 		{
 			yyVAL.strlist = nil
 		}
 	case 1695:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4887
+//line lyx/gram.y:4891
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1696:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4894
+//line lyx/gram.y:4898
 		{
 		}
 	case 1697:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4896
+//line lyx/gram.y:4900
 		{
 		}
 	case 1698:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4900
+//line lyx/gram.y:4904
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 1699:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:4901
+//line lyx/gram.y:4905
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1700:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4915
+//line lyx/gram.y:4919
 		{
 			yyVAL.node = &ExplainStmt{
 				Query: yyDollar[2].node,
@@ -18083,7 +18086,7 @@ yydefault:
 		}
 	case 1701:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4921
+//line lyx/gram.y:4925
 		{
 			yyVAL.node = &ExplainStmt{
 				Query: yyDollar[4].node,
@@ -18091,7 +18094,7 @@ yydefault:
 		}
 	case 1702:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:4927
+//line lyx/gram.y:4931
 		{
 			yyVAL.node = &ExplainStmt{
 				Query: yyDollar[3].node,
@@ -18099,7 +18102,7 @@ yydefault:
 		}
 	case 1703:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:4933
+//line lyx/gram.y:4937
 		{
 			yyVAL.node = &ExplainStmt{
 				Query: yyDollar[5].node,
@@ -18107,49 +18110,49 @@ yydefault:
 		}
 	case 1704:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4941
+//line lyx/gram.y:4945
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1705:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4942
+//line lyx/gram.y:4946
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1706:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4943
+//line lyx/gram.y:4947
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1707:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4944
+//line lyx/gram.y:4948
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1708:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:4950
+//line lyx/gram.y:4954
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1709:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4954
+//line lyx/gram.y:4958
 		{
 			yyVAL.node = &Cluster{}
 		}
 	case 1710:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:4961
+//line lyx/gram.y:4965
 		{
 			yyVAL.node = &Alter{}
 		}
 	case 1711:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4968
+//line lyx/gram.y:4972
 		{
 			yyVAL.node = &DropTable{
 				TableRv:   yyDollar[3].from_list,
@@ -18158,7 +18161,7 @@ yydefault:
 		}
 	case 1712:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:4974
+//line lyx/gram.y:4978
 		{
 			yyVAL.node = &DropTable{
 				TableRv:   yyDollar[5].from_list,
@@ -18167,7 +18170,7 @@ yydefault:
 		}
 	case 1713:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:4983
+//line lyx/gram.y:4987
 		{
 			yyVAL.node = &Drop{
 				RemoveType: yyDollar[2].str,
@@ -18177,7 +18180,7 @@ yydefault:
 		}
 	case 1714:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:4991
+//line lyx/gram.y:4995
 		{
 			yyVAL.node = &Drop{
 				RemoveType: yyDollar[2].str,
@@ -18187,489 +18190,489 @@ yydefault:
 		}
 	case 1715:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:4999
+//line lyx/gram.y:5003
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1716:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5003
+//line lyx/gram.y:5007
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1717:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5007
+//line lyx/gram.y:5011
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1718:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:5011
+//line lyx/gram.y:5015
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1719:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5015
+//line lyx/gram.y:5019
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1720:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5019
+//line lyx/gram.y:5023
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1721:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5023
+//line lyx/gram.y:5027
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1722:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5027
+//line lyx/gram.y:5031
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1723:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5031
+//line lyx/gram.y:5035
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1724:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:5035
+//line lyx/gram.y:5039
 		{
 			yyVAL.node = &Drop{}
 		}
 	case 1725:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5043
+//line lyx/gram.y:5047
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1726:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5044
+//line lyx/gram.y:5048
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1727:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5045
+//line lyx/gram.y:5049
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1728:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5046
+//line lyx/gram.y:5050
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1729:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5047
+//line lyx/gram.y:5051
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1730:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5048
+//line lyx/gram.y:5052
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1731:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5049
+//line lyx/gram.y:5053
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1732:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5050
+//line lyx/gram.y:5054
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1733:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5051
+//line lyx/gram.y:5055
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1734:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5067
+//line lyx/gram.y:5071
 		{
 		}
 	case 1735:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5068
+//line lyx/gram.y:5072
 		{
 		}
 	case 1736:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5069
+//line lyx/gram.y:5073
 		{
 		}
 	case 1737:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5070
+//line lyx/gram.y:5074
 		{
 		}
 	case 1738:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5071
+//line lyx/gram.y:5075
 		{
 		}
 	case 1739:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5075
+//line lyx/gram.y:5079
 		{
 		}
 	case 1740:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5076
+//line lyx/gram.y:5080
 		{
 		}
 	case 1741:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5077
+//line lyx/gram.y:5081
 		{
 		}
 	case 1742:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5078
+//line lyx/gram.y:5082
 		{
 		}
 	case 1743:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5080
+//line lyx/gram.y:5084
 		{
 		}
 	case 1744:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5081
+//line lyx/gram.y:5085
 		{
 		}
 	case 1745:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5082
+//line lyx/gram.y:5086
 		{
 		}
 	case 1746:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5088
+//line lyx/gram.y:5092
 		{
 		}
 	case 1747:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5089
+//line lyx/gram.y:5093
 		{
 		}
 	case 1748:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5090
+//line lyx/gram.y:5094
 		{
 		}
 	case 1749:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5094
+//line lyx/gram.y:5098
 		{
 			yyVAL.strlist = []string{yyDollar[1].str}
 		}
 	case 1750:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5095
+//line lyx/gram.y:5099
 		{
 			yyVAL.strlist = append(yyDollar[1].strlist, yyDollar[3].str)
 		}
 	case 1751:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5098
+//line lyx/gram.y:5102
 		{
 		}
 	case 1752:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5099
+//line lyx/gram.y:5103
 		{
 		}
 	case 1753:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5103
+//line lyx/gram.y:5107
 		{
 		}
 	case 1754:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5105
+//line lyx/gram.y:5109
 		{
 		}
 	case 1755:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5109
+//line lyx/gram.y:5113
 		{
 		}
 	case 1756:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5110
+//line lyx/gram.y:5114
 		{
 		}
 	case 1757:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5116
+//line lyx/gram.y:5120
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1758:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5120
+//line lyx/gram.y:5124
 		{
 			/* old-style (pre-8.2) syntax for CREATE AGGREGATE */
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1759:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5125
+//line lyx/gram.y:5129
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1760:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5129
+//line lyx/gram.y:5133
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1761:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5133
+//line lyx/gram.y:5137
 		{
 			/* Shell type (identified by lack of definition) */
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1762:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:5138
+//line lyx/gram.y:5142
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1763:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:5142
+//line lyx/gram.y:5146
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1764:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5146
+//line lyx/gram.y:5150
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1765:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5150
+//line lyx/gram.y:5154
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1766:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5154
+//line lyx/gram.y:5158
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1767:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5158
+//line lyx/gram.y:5162
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1768:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5162
+//line lyx/gram.y:5166
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1769:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5166
+//line lyx/gram.y:5170
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1770:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:5170
+//line lyx/gram.y:5174
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1771:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5174
+//line lyx/gram.y:5178
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1772:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:5178
+//line lyx/gram.y:5182
 		{
 			yyVAL.node = &DefineStmt{}
 		}
 	case 1773:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5183
+//line lyx/gram.y:5187
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1774:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5186
+//line lyx/gram.y:5190
 		{
 		}
 	case 1775:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5187
+//line lyx/gram.y:5191
 		{
 		}
 	case 1776:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5191
+//line lyx/gram.y:5195
 		{
 		}
 	case 1777:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5194
+//line lyx/gram.y:5198
 		{
 		}
 	case 1778:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5199
+//line lyx/gram.y:5203
 		{
 		}
 	case 1779:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5200
+//line lyx/gram.y:5204
 		{
 		}
 	case 1780:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5201
+//line lyx/gram.y:5205
 		{
 		}
 	case 1781:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5202
+//line lyx/gram.y:5206
 		{
 		}
 	case 1782:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5203
+//line lyx/gram.y:5207
 		{
 		}
 	case 1783:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5204
+//line lyx/gram.y:5208
 		{
 		}
 	case 1784:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5207
+//line lyx/gram.y:5211
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 1785:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5210
+//line lyx/gram.y:5214
 		{
 		}
 	case 1786:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5211
+//line lyx/gram.y:5215
 		{
 		}
 	case 1787:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5221
+//line lyx/gram.y:5225
 		{
 		}
 	case 1788:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5226
+//line lyx/gram.y:5230
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 1789:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5227
+//line lyx/gram.y:5231
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1790:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5231
+//line lyx/gram.y:5235
 		{
 		}
 	case 1791:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5233
+//line lyx/gram.y:5237
 		{
 		}
 	case 1792:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5246
+//line lyx/gram.y:5250
 		{
 			yyVAL.node = &Truncate{}
 		}
 	case 1793:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5252
+//line lyx/gram.y:5256
 		{
 			yyVAL.str = "false"
 		}
 	case 1794:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5253
+//line lyx/gram.y:5257
 		{
 			yyVAL.str = "true"
 		}
 	case 1795:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5254
+//line lyx/gram.y:5258
 		{
 			yyVAL.str = "false"
 		}
 	case 1796:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5259
+//line lyx/gram.y:5263
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 1797:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5260
+//line lyx/gram.y:5264
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1798:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5264
+//line lyx/gram.y:5268
 		{
 			yyVAL.nodeList = yyDollar[3].nodeList
 		}
 	case 1799:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5268
+//line lyx/gram.y:5272
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 1800:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5269
+//line lyx/gram.y:5273
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 1801:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5273
+//line lyx/gram.y:5277
 		{
 			yyVAL.node = &SortBy{
 				Node: yyDollar[1].node,
@@ -18677,7 +18680,7 @@ yydefault:
 		}
 	case 1802:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5280
+//line lyx/gram.y:5284
 		{
 			/* no operator */
 			yyVAL.node = &SortBy{
@@ -18687,137 +18690,137 @@ yydefault:
 		}
 	case 1803:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5303
+//line lyx/gram.y:5307
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1804:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5304
+//line lyx/gram.y:5308
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1805:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5305
+//line lyx/gram.y:5309
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1806:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5306
+//line lyx/gram.y:5310
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1807:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5311
+//line lyx/gram.y:5315
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1808:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5312
+//line lyx/gram.y:5316
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1809:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5313
+//line lyx/gram.y:5317
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1810:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5314
+//line lyx/gram.y:5318
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1811:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5319
+//line lyx/gram.y:5323
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1812:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5320
+//line lyx/gram.y:5324
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1813:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5321
+//line lyx/gram.y:5325
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1814:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5322
+//line lyx/gram.y:5326
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1815:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5328
+//line lyx/gram.y:5332
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1816:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5329
+//line lyx/gram.y:5333
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1817:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5330
+//line lyx/gram.y:5334
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1818:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5331
+//line lyx/gram.y:5335
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1819:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5332
+//line lyx/gram.y:5336
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1820:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5333
+//line lyx/gram.y:5337
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1821:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5340
+//line lyx/gram.y:5344
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1822:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5341
+//line lyx/gram.y:5345
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1823:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5353
+//line lyx/gram.y:5357
 		{
 		}
 	case 1824:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5354
+//line lyx/gram.y:5358
 		{
 		}
 	case 1825:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5365
+//line lyx/gram.y:5369
 		{
 			yyVAL.from = &RangeVar{
 				SchemaName:   "",
@@ -18827,7 +18830,7 @@ yydefault:
 		}
 	case 1826:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5373
+//line lyx/gram.y:5377
 		{
 			yyVAL.from = &RangeVar{
 				SchemaName:   yyDollar[1].str,
@@ -18837,276 +18840,276 @@ yydefault:
 		}
 	case 1827:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5384
+//line lyx/gram.y:5388
 		{
 			yyVAL.from_list = yyDollar[2].from_list
 		}
 	case 1828:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5385
+//line lyx/gram.y:5389
 		{
 		}
 	case 1829:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5389
+//line lyx/gram.y:5393
 		{
 			yyVAL.from_list = []FromClauseNode{yyDollar[1].from}
 		}
 	case 1830:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5390
+//line lyx/gram.y:5394
 		{
 			yyVAL.from_list = append(yyDollar[1].from_list, yyDollar[3].from)
 		}
 	case 1831:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5405
+//line lyx/gram.y:5409
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1832:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5409
+//line lyx/gram.y:5413
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1833:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5413
+//line lyx/gram.y:5417
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1834:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5420
+//line lyx/gram.y:5424
 		{
 			/* inheritance query, implicitly */
 			yyVAL.tableref = yyDollar[1].from
 		}
 	case 1835:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5425
+//line lyx/gram.y:5429
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1836:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5432
+//line lyx/gram.y:5436
 		{
 			yyVAL.tableref = yyDollar[1].from
 		}
 	case 1837:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5436
+//line lyx/gram.y:5440
 		{
 			yyVAL.tableref = yyDollar[2].from
 			yyVAL.tableref.(*RangeVar).Only = true
 		}
 	case 1838:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5441
+//line lyx/gram.y:5445
 		{
 			yyVAL.tableref = yyDollar[3].from
 			yyVAL.tableref.(*RangeVar).Only = true
 		}
 	case 1839:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5452
+//line lyx/gram.y:5456
 		{
 			yyVAL.node = nil
 		}
 	case 1840:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5457
+//line lyx/gram.y:5461
 		{
 			yyVAL.node = nil
 		}
 	case 1841:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5460
+//line lyx/gram.y:5464
 		{
 			yyVAL.node = nil
 		}
 	case 1842:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5466
+//line lyx/gram.y:5470
 		{
 			yyVAL.from_list = []FromClauseNode{yyDollar[1].tableref}
 		}
 	case 1843:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5467
+//line lyx/gram.y:5471
 		{
 			yyVAL.from_list = append(yyDollar[1].from_list, yyDollar[3].tableref)
 		}
 	case 1844:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5473
+//line lyx/gram.y:5477
 		{
 			yyVAL.str = yyDollar[2].str
 		}
 	case 1845:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5477
+//line lyx/gram.y:5481
 		{
 			yyVAL.str = yyDollar[2].str
 		}
 	case 1846:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5481
+//line lyx/gram.y:5485
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1847:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5485
+//line lyx/gram.y:5489
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1848:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5492
+//line lyx/gram.y:5496
 		{
 			yyVAL.str = ""
 		}
 	case 1850:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5507
+//line lyx/gram.y:5511
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1851:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5511
+//line lyx/gram.y:5515
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1852:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5515
+//line lyx/gram.y:5519
 		{
 			yyVAL.tableref = yyDollar[1].tableref
 		}
 	case 1853:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5527
+//line lyx/gram.y:5531
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1854:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5528
+//line lyx/gram.y:5532
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1855:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5538
+//line lyx/gram.y:5542
 		{
 			yyVAL.node = yyDollar[4].node
 		}
 	case 1856:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5542
+//line lyx/gram.y:5546
 		{
 		}
 	case 1857:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5545
+//line lyx/gram.y:5549
 		{
 		}
 	case 1858:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5548
+//line lyx/gram.y:5552
 		{
 		}
 	case 1859:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5551
+//line lyx/gram.y:5555
 		{
 		}
 	case 1860:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5554
+//line lyx/gram.y:5558
 		{
 		}
 	case 1861:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5557
+//line lyx/gram.y:5561
 		{
 		}
 	case 1862:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5560
+//line lyx/gram.y:5564
 		{
 		}
 	case 1863:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5563
+//line lyx/gram.y:5567
 		{
 		}
 	case 1864:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5566
+//line lyx/gram.y:5570
 		{
 		}
 	case 1865:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5569
+//line lyx/gram.y:5573
 		{
 			yyVAL.node = &SVFOP_CURRENT_ROLE{}
 		}
 	case 1866:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5573
+//line lyx/gram.y:5577
 		{
 			/* XXX: support more */
 			yyVAL.node = &SVFOP_CURRENT_USER{}
 		}
 	case 1867:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5578
+//line lyx/gram.y:5582
 		{
 		}
 	case 1868:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5581
+//line lyx/gram.y:5585
 		{
 		}
 	case 1869:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5584
+//line lyx/gram.y:5588
 		{
 		}
 	case 1870:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5587
+//line lyx/gram.y:5591
 		{
 		}
 	case 1871:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5590
+//line lyx/gram.y:5594
 		{
 		}
 	case 1872:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5593
+//line lyx/gram.y:5597
 		{
 			yyVAL.node = yyDollar[3].node
 		}
 	case 1873:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5595
+//line lyx/gram.y:5599
 		{
 		}
 	case 1874:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5598
+//line lyx/gram.y:5602
 		{
 		}
 	case 1875:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5607
+//line lyx/gram.y:5611
 		{
 			/*
 			 * allow functions named overlay() to be called without
@@ -19115,7 +19118,7 @@ yydefault:
 		}
 	case 1876:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5624
+//line lyx/gram.y:5628
 		{
 			/* substring(A from B for C) is converted to
 			 * substring(A, B, C) - thomas 2000-11-28
@@ -19124,7 +19127,7 @@ yydefault:
 		}
 	case 1877:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5631
+//line lyx/gram.y:5635
 		{
 			/*
 			 * allow functions named substring() to be called without
@@ -19134,7 +19137,7 @@ yydefault:
 		}
 	case 1878:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5639
+//line lyx/gram.y:5643
 		{
 			/* TREAT(expr AS target) converts expr of a particular type to target,
 			 * which is defined to be a subtype of the original expression.
@@ -19149,32 +19152,32 @@ yydefault:
 		}
 	case 1879:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5652
+//line lyx/gram.y:5656
 		{
 		}
 	case 1880:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5655
+//line lyx/gram.y:5659
 		{
 		}
 	case 1881:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5658
+//line lyx/gram.y:5662
 		{
 		}
 	case 1882:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5661
+//line lyx/gram.y:5665
 		{
 		}
 	case 1883:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:5664
+//line lyx/gram.y:5668
 		{
 		}
 	case 1884:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5667
+//line lyx/gram.y:5671
 		{
 			if len(yyDollar[3].nodeList) != 0 {
 				yyVAL.node = yyDollar[3].nodeList[0]
@@ -19182,79 +19185,79 @@ yydefault:
 		}
 	case 1885:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5673
+//line lyx/gram.y:5677
 		{
 		}
 	case 1886:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5676
+//line lyx/gram.y:5680
 		{
 		}
 	case 1887:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5815
+//line lyx/gram.y:5819
 		{
 			yyVAL.bool = true
 		}
 	case 1888:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5816
+//line lyx/gram.y:5820
 		{
 			yyVAL.bool = false
 		}
 	case 1889:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5827
+//line lyx/gram.y:5831
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1890:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5831
+//line lyx/gram.y:5835
 		{
 			yyVAL.str = yyDollar[4].str
 		}
 	case 1891:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5835
+//line lyx/gram.y:5839
 		{
 
 		}
 	case 1892:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5839
+//line lyx/gram.y:5843
 		{
 
 		}
 	case 1893:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5843
+//line lyx/gram.y:5847
 		{
 			yyVAL.str = ""
 		}
 	case 1894:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5861
+//line lyx/gram.y:5865
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1895:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5869
+//line lyx/gram.y:5873
 		{
 			yyDollar[1].tableref.SetAlias(yyDollar[2].str)
 			yyVAL.from = yyDollar[1].tableref
 		}
 	case 1896:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5874
+//line lyx/gram.y:5878
 		{
 			yyDollar[1].tableref.SetAlias(yyDollar[2].str)
 			yyVAL.from = yyDollar[1].tableref
 		}
 	case 1897:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5879
+//line lyx/gram.y:5883
 		{
 			yyVAL.from = &SubSelect{
 				Arg: yyDollar[1].node,
@@ -19263,7 +19266,7 @@ yydefault:
 		}
 	case 1898:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5886
+//line lyx/gram.y:5890
 		{
 			yyVAL.from = &SubSelect{
 				Arg: yyDollar[2].node,
@@ -19272,7 +19275,7 @@ yydefault:
 		}
 	case 1899:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5906
+//line lyx/gram.y:5910
 		{
 			yyVAL.from = &SubSelect{
 				Arg: yyDollar[1].node,
@@ -19281,7 +19284,7 @@ yydefault:
 		}
 	case 1900:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5913
+//line lyx/gram.y:5917
 		{
 			yyVAL.from = &SubSelect{
 				Arg: yyDollar[2].node,
@@ -19290,79 +19293,79 @@ yydefault:
 		}
 	case 1901:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5920
+//line lyx/gram.y:5924
 		{
 			yyVAL.from = yyDollar[1].tableref
 		}
 	case 1902:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5924
+//line lyx/gram.y:5928
 		{
 			yyDollar[2].tableref.SetAlias(yyDollar[4].str)
 			yyVAL.from = yyDollar[2].tableref
 		}
 	case 1903:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5931
+//line lyx/gram.y:5935
 		{
 		}
 	case 1904:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5932
+//line lyx/gram.y:5936
 		{
 		}
 	case 1905:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5936
+//line lyx/gram.y:5940
 		{
 		}
 	case 1906:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5937
+//line lyx/gram.y:5941
 		{
 		}
 	case 1907:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5938
+//line lyx/gram.y:5942
 		{
 		}
 	case 1908:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:5939
+//line lyx/gram.y:5943
 		{
 		}
 	case 1909:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5945
+//line lyx/gram.y:5949
 		{
 			yyVAL.node = nil
 		}
 	case 1910:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5950
+//line lyx/gram.y:5954
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1911:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:5963
+//line lyx/gram.y:5967
 		{
 			/* the column name list will be inserted later */
 		}
 	case 1912:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:5966
+//line lyx/gram.y:5970
 		{
 		}
 	case 1913:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:5972
+//line lyx/gram.y:5976
 		{
 			yyVAL.tableref = yyDollar[2].tableref
 		}
 	case 1914:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5976
+//line lyx/gram.y:5980
 		{
 			/* CROSS JOIN is same as unqualified inner join */
 			yyVAL.tableref = &JoinExpr{
@@ -19372,7 +19375,7 @@ yydefault:
 		}
 	case 1915:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:5984
+//line lyx/gram.y:5988
 		{
 			yyVAL.tableref = &JoinExpr{
 				Larg:     yyDollar[1].from,
@@ -19382,7 +19385,7 @@ yydefault:
 		}
 	case 1916:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:5992
+//line lyx/gram.y:5996
 		{
 			/* letting join_type reduce to empty doesn't work */
 			yyVAL.tableref = &JoinExpr{
@@ -19393,7 +19396,7 @@ yydefault:
 		}
 	case 1917:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6001
+//line lyx/gram.y:6005
 		{
 			yyVAL.tableref = &JoinExpr{
 				Larg: yyDollar[1].from,
@@ -19402,7 +19405,7 @@ yydefault:
 		}
 	case 1918:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6008
+//line lyx/gram.y:6012
 		{
 			/* letting join_type reduce to empty doesn't work */
 			yyVAL.tableref = &JoinExpr{
@@ -19412,274 +19415,280 @@ yydefault:
 		}
 	case 1919:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6022
+//line lyx/gram.y:6026
 		{
 		}
 	case 1920:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6023
+//line lyx/gram.y:6027
 		{
 			yyVAL.node = nil
 		}
 	case 1921:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6027
+//line lyx/gram.y:6031
 		{
 			yyVAL.node = yyDollar[4].node
 		}
 	case 1922:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6028
+//line lyx/gram.y:6032
 		{
 			yyVAL.node = nil
 		}
 	case 1923:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6036
+//line lyx/gram.y:6040
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1924:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6037
+//line lyx/gram.y:6041
 		{
 
 		}
 	case 1925:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6043
+//line lyx/gram.y:6047
 		{
 		}
 	case 1926:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6051
+//line lyx/gram.y:6055
 		{
 
 		}
 	case 1927:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6055
+//line lyx/gram.y:6059
 		{
 		}
 	case 1928:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6061
+//line lyx/gram.y:6065
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1929:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6063
+//line lyx/gram.y:6067
 		{
+			yyVAL.node = &WindowDef{Name: yyDollar[2].str}
 		}
 	case 1930:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6066
+//line lyx/gram.y:6070
 		{
 			yyVAL.node = nil
 		}
 	case 1931:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:6072
+//line lyx/gram.y:6076
 		{
+			yyVAL.node = &WindowDef{
+				RefName:         yyDollar[2].str,
+				PartitionClause: yyDollar[3].nodeList,
+				OrderClause:     yyDollar[4].nodeList,
+			}
 		}
 	case 1932:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6085
+//line lyx/gram.y:6094
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 1933:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6086
+//line lyx/gram.y:6095
 		{
 			yyVAL.str = ""
 		}
 	case 1934:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6089
+//line lyx/gram.y:6098
 		{
 			yyVAL.nodeList = yyDollar[3].nodeList
 		}
 	case 1935:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6090
+//line lyx/gram.y:6099
 		{
 			yyVAL.nodeList = nil
 		}
 	case 1936:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6100
+//line lyx/gram.y:6109
 		{
 
 		}
 	case 1937:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6104
+//line lyx/gram.y:6113
 		{
 
 		}
 	case 1938:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6108
+//line lyx/gram.y:6117
 		{
 
 		}
 	case 1939:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6112
+//line lyx/gram.y:6121
 		{
 
 		}
 	case 1940:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6118
+//line lyx/gram.y:6127
 		{
 
 		}
 	case 1941:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6122
+//line lyx/gram.y:6131
 		{
 
 		}
 	case 1942:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6134
+//line lyx/gram.y:6143
 		{
 
 		}
 	case 1943:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6138
+//line lyx/gram.y:6147
 		{
 
 		}
 	case 1944:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6142
+//line lyx/gram.y:6151
 		{
 
 		}
 	case 1945:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6146
+//line lyx/gram.y:6155
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1946:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6150
+//line lyx/gram.y:6159
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1947:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6156
+//line lyx/gram.y:6165
 		{
 		}
 	case 1948:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6157
+//line lyx/gram.y:6166
 		{
 		}
 	case 1949:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6158
+//line lyx/gram.y:6167
 		{
 		}
 	case 1950:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6159
+//line lyx/gram.y:6168
 		{
 		}
 	case 1951:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6160
+//line lyx/gram.y:6169
 		{
 		}
 	case 1952:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6172
+//line lyx/gram.y:6181
 		{
 			// $$ = $3;
 		}
 	case 1953:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6176
+//line lyx/gram.y:6185
 		{
 			// $$ = $3;
 		}
 	case 1954:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6180
+//line lyx/gram.y:6189
 		{
 			// $$ = $4;
 		}
 	case 1955:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6184
+//line lyx/gram.y:6193
 		{
 			// $$ = $4;
 		}
 	case 1956:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6188
+//line lyx/gram.y:6197
 		{
 			// $$ = $4;
 		}
 	case 1957:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6192
+//line lyx/gram.y:6201
 		{
 			// $$ = $4;
 		}
 	case 1958:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6196
+//line lyx/gram.y:6205
 		{
 			// $$ = $3;
 		}
 	case 1959:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6200
+//line lyx/gram.y:6209
 		{
 			// $$ = $2;
 		}
 	case 1960:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6204
+//line lyx/gram.y:6213
 		{
 			// $$ = $1;
 		}
 	case 1961:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6209
+//line lyx/gram.y:6218
 		{
 		}
 	case 1962:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6210
+//line lyx/gram.y:6219
 		{
 		}
 	case 1963:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6214
+//line lyx/gram.y:6223
 		{
 		}
 	case 1964:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6215
+//line lyx/gram.y:6224
 		{
 		}
 	case 1965:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6216
+//line lyx/gram.y:6225
 		{
 		}
 	case 1966:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:6252
+//line lyx/gram.y:6261
 		{
 			yyVAL.node = &Select{
 				TargetList: yyDollar[3].nodeList,
@@ -19690,7 +19699,7 @@ yydefault:
 		}
 	case 1967:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:6263
+//line lyx/gram.y:6272
 		{
 			yyVAL.node = &Select{
 				TargetList: yyDollar[3].nodeList,
@@ -19701,13 +19710,13 @@ yydefault:
 		}
 	case 1968:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6271
+//line lyx/gram.y:6280
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1969:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6273
+//line lyx/gram.y:6282
 		{
 			/* same as SELECT * FROM relation_expr */
 
@@ -19718,7 +19727,7 @@ yydefault:
 		}
 	case 1970:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6282
+//line lyx/gram.y:6291
 		{
 			yyVAL.node = &Select{
 				Op:   SetOpUnion,
@@ -19728,7 +19737,7 @@ yydefault:
 		}
 	case 1971:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6290
+//line lyx/gram.y:6299
 		{
 			yyVAL.node = &Select{
 				Op:   SetOpIntersect,
@@ -19738,7 +19747,7 @@ yydefault:
 		}
 	case 1972:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6298
+//line lyx/gram.y:6307
 		{
 			yyVAL.node = &Select{
 				Op:   SetOpExcept,
@@ -19748,38 +19757,38 @@ yydefault:
 		}
 	case 1973:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6312
+//line lyx/gram.y:6321
 		{
 		}
 	case 1974:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6313
+//line lyx/gram.y:6322
 		{
 		}
 	case 1975:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6317
+//line lyx/gram.y:6326
 		{
 		}
 	case 1976:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6318
+//line lyx/gram.y:6327
 		{
 		}
 	case 1977:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6322
+//line lyx/gram.y:6331
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1978:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6323
+//line lyx/gram.y:6332
 		{
 		}
 	case 1979:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6329
+//line lyx/gram.y:6338
 		{
 			yyVAL.node = yyDollar[1].node
 			(yyVAL.node).(*SelectLimit).LimitOffset = (yyDollar[2].node).(*SelectLimit).LimitOffset
@@ -19787,7 +19796,7 @@ yydefault:
 		}
 	case 1980:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6335
+//line lyx/gram.y:6344
 		{
 			yyVAL.node = yyDollar[2].node
 			(yyVAL.node).(*SelectLimit).LimitOffset = (yyDollar[1].node).(*SelectLimit).LimitOffset
@@ -19795,31 +19804,31 @@ yydefault:
 		}
 	case 1981:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6341
+//line lyx/gram.y:6350
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1982:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6345
+//line lyx/gram.y:6354
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1983:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6351
+//line lyx/gram.y:6360
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1984:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6352
+//line lyx/gram.y:6361
 		{
 			yyVAL.node = nil
 		}
 	case 1985:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6357
+//line lyx/gram.y:6366
 		{
 			yyVAL.node = &SelectLimit{
 				LimitCount: yyDollar[2].node,
@@ -19829,14 +19838,14 @@ yydefault:
 		}
 	case 1986:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6365
+//line lyx/gram.y:6374
 		{
 			/* Disabled because it was too confusing, bjm 2002-02-18 */
 
 		}
 	case 1987:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6377
+//line lyx/gram.y:6386
 		{
 			yyVAL.node = &SelectLimit{
 				LimitCount:  yyDollar[3].node,
@@ -19847,7 +19856,7 @@ yydefault:
 		}
 	case 1988:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:6386
+//line lyx/gram.y:6395
 		{
 			yyVAL.node = &SelectLimit{
 				LimitCount:  yyDollar[3].node,
@@ -19858,7 +19867,7 @@ yydefault:
 		}
 	case 1989:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6395
+//line lyx/gram.y:6404
 		{
 			yyVAL.node = &SelectLimit{
 				LimitCount:  &AExprIConst{Value: 1},
@@ -19869,7 +19878,7 @@ yydefault:
 		}
 	case 1990:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6404
+//line lyx/gram.y:6413
 		{
 			yyVAL.node = &SelectLimit{
 				LimitCount:  &AExprIConst{Value: 1},
@@ -19880,7 +19889,7 @@ yydefault:
 		}
 	case 1991:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6416
+//line lyx/gram.y:6425
 		{
 			yyVAL.node = &SelectLimit{
 				LimitOffset: yyDollar[2].node,
@@ -19890,7 +19899,7 @@ yydefault:
 		}
 	case 1992:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6425
+//line lyx/gram.y:6434
 		{
 			yyVAL.node = &SelectLimit{
 				LimitOffset: yyDollar[2].node,
@@ -19900,70 +19909,70 @@ yydefault:
 		}
 	case 1993:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6435
+//line lyx/gram.y:6444
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1994:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6437
+//line lyx/gram.y:6446
 		{
 			/* LIMIT ALL is represented as a NULL constant */
 
 		}
 	case 1995:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6444
+//line lyx/gram.y:6453
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1996:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6465
+//line lyx/gram.y:6474
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 1997:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6467
+//line lyx/gram.y:6476
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 1998:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6469
+//line lyx/gram.y:6478
 		{
 			yyVAL.node = doNegate(yyDollar[2].node)
 		}
 	case 1999:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6473
+//line lyx/gram.y:6482
 		{
 			yyVAL.node = &AExprIConst{Value: yyDollar[1].int}
 		}
 	case 2000:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6478
+//line lyx/gram.y:6487
 		{
 		}
 	case 2001:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6479
+//line lyx/gram.y:6488
 		{
 		}
 	case 2002:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6482
+//line lyx/gram.y:6491
 		{
 		}
 	case 2003:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6483
+//line lyx/gram.y:6492
 		{
 		}
 	case 2004:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6509
+//line lyx/gram.y:6518
 		{
 			yyVAL.node = &GroupBy{
 				GroupByList: yyDollar[4].nodeList,
@@ -19971,150 +19980,150 @@ yydefault:
 		}
 	case 2005:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6515
+//line lyx/gram.y:6524
 		{
 			yyVAL.node = nil
 		}
 	case 2006:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6521
+//line lyx/gram.y:6530
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 2007:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6522
+//line lyx/gram.y:6531
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 2008:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6526
+//line lyx/gram.y:6535
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2009:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6527
+//line lyx/gram.y:6536
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2010:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6528
+//line lyx/gram.y:6537
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2011:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6529
+//line lyx/gram.y:6538
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2012:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6530
+//line lyx/gram.y:6539
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2013:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6535
+//line lyx/gram.y:6544
 		{
 		}
 	case 2014:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6547
+//line lyx/gram.y:6556
 		{
 		}
 	case 2015:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6553
+//line lyx/gram.y:6562
 		{
 		}
 	case 2016:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6559
+//line lyx/gram.y:6568
 		{
 		}
 	case 2017:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6564
+//line lyx/gram.y:6573
 		{
 		}
 	case 2018:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6565
+//line lyx/gram.y:6574
 		{
 		}
 	case 2019:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6569
+//line lyx/gram.y:6578
 		{
 		}
 	case 2020:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6570
+//line lyx/gram.y:6579
 		{
 		}
 	case 2021:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6574
+//line lyx/gram.y:6583
 		{
 		}
 	case 2022:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6575
+//line lyx/gram.y:6584
 		{
 		}
 	case 2023:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6579
+//line lyx/gram.y:6588
 		{
 		}
 	case 2024:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6580
+//line lyx/gram.y:6589
 		{
 		}
 	case 2025:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6585
+//line lyx/gram.y:6594
 		{
 		}
 	case 2026:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6590
+//line lyx/gram.y:6599
 		{
 		}
 	case 2027:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6591
+//line lyx/gram.y:6600
 		{
 		}
 	case 2028:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6592
+//line lyx/gram.y:6601
 		{
 		}
 	case 2029:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6593
+//line lyx/gram.y:6602
 		{
 		}
 	case 2030:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6598
+//line lyx/gram.y:6607
 		{
 		}
 	case 2031:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6599
+//line lyx/gram.y:6608
 		{
 		}
 	case 2032:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6609
+//line lyx/gram.y:6618
 		{
 			yyVAL.node = &ValueClause{
 				Values:    [][]Node{yyDollar[3].nodeList},
@@ -20124,7 +20133,7 @@ yydefault:
 		}
 	case 2033:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6617
+//line lyx/gram.y:6626
 		{
 			yyVAL.node = yyDollar[1].node
 			yyVAL.node.(*ValueClause).Values = append(yyVAL.node.(*ValueClause).Values, yyDollar[4].nodeList)
@@ -20132,7 +20141,7 @@ yydefault:
 		}
 	case 2034:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6633
+//line lyx/gram.y:6642
 		{
 			yyVAL.node = &LockStmt{
 				Relations: yyDollar[3].from_list,
@@ -20142,131 +20151,131 @@ yydefault:
 		}
 	case 2035:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6642
+//line lyx/gram.y:6651
 		{
 			yyVAL.int = yyDollar[2].int
 		}
 	case 2036:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6643
+//line lyx/gram.y:6652
 		{
 			yyVAL.int = AccessExclusiveLock
 		}
 	case 2037:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6646
+//line lyx/gram.y:6655
 		{
 			yyVAL.int = AccessShareLock
 		}
 	case 2038:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6647
+//line lyx/gram.y:6656
 		{
 			yyVAL.int = RowShareLock
 		}
 	case 2039:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6648
+//line lyx/gram.y:6657
 		{
 			yyVAL.int = RowExclusiveLock
 		}
 	case 2040:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6649
+//line lyx/gram.y:6658
 		{
 			yyVAL.int = ShareUpdateExclusiveLock
 		}
 	case 2041:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6650
+//line lyx/gram.y:6659
 		{
 			yyVAL.int = ShareLock
 		}
 	case 2042:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6651
+//line lyx/gram.y:6660
 		{
 			yyVAL.int = ShareRowExclusiveLock
 		}
 	case 2043:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6652
+//line lyx/gram.y:6661
 		{
 			yyVAL.int = ExclusiveLock
 		}
 	case 2044:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6653
+//line lyx/gram.y:6662
 		{
 			yyVAL.int = AccessExclusiveLock
 		}
 	case 2045:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6656
+//line lyx/gram.y:6665
 		{
 			yyVAL.bool = true
 		}
 	case 2046:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6657
+//line lyx/gram.y:6666
 		{
 			yyVAL.bool = false
 		}
 	case 2047:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6661
+//line lyx/gram.y:6670
 		{
 		}
 	case 2048:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6662
+//line lyx/gram.y:6671
 		{
 		}
 	case 2049:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6663
+//line lyx/gram.y:6672
 		{
 		}
 	case 2050:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6712
+//line lyx/gram.y:6721
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2051:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6713
+//line lyx/gram.y:6722
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2052:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6717
+//line lyx/gram.y:6726
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 2053:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6718
+//line lyx/gram.y:6727
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 2054:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6733
+//line lyx/gram.y:6742
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2055:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6735
+//line lyx/gram.y:6744
 		{
 			yyDollar[1].node.(*Select).SortClause = yyDollar[2].nodeList
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2056:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6740
+//line lyx/gram.y:6749
 		{
 			yyDollar[1].node.(*Select).SortClause = yyDollar[2].nodeList
 			yyDollar[1].node.(*Select).Limit = yyDollar[4].node
@@ -20274,7 +20283,7 @@ yydefault:
 		}
 	case 2057:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6746
+//line lyx/gram.y:6755
 		{
 			yyDollar[1].node.(*Select).SortClause = yyDollar[2].nodeList
 			yyDollar[1].node.(*Select).Limit = yyDollar[3].node
@@ -20282,14 +20291,14 @@ yydefault:
 		}
 	case 2058:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6752
+//line lyx/gram.y:6761
 		{
 			yyDollar[2].node.(*Select).WithClause = yyDollar[1].cteList
 			yyVAL.node = yyDollar[2].node
 		}
 	case 2059:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6757
+//line lyx/gram.y:6766
 		{
 			yyDollar[2].node.(*Select).SortClause = yyDollar[3].nodeList
 			yyDollar[2].node.(*Select).WithClause = yyDollar[1].cteList
@@ -20297,7 +20306,7 @@ yydefault:
 		}
 	case 2060:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6763
+//line lyx/gram.y:6772
 		{
 			yyDollar[2].node.(*Select).SortClause = yyDollar[3].nodeList
 			yyDollar[2].node.(*Select).Limit = yyDollar[5].node
@@ -20306,7 +20315,7 @@ yydefault:
 		}
 	case 2061:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6770
+//line lyx/gram.y:6779
 		{
 			yyDollar[2].node.(*Select).SortClause = yyDollar[3].nodeList
 			yyDollar[2].node.(*Select).Limit = yyDollar[4].node
@@ -20315,37 +20324,37 @@ yydefault:
 		}
 	case 2062:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6788
+//line lyx/gram.y:6797
 		{
 			yyVAL.cteList = yyDollar[2].cteList
 		}
 	case 2063:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6792
+//line lyx/gram.y:6801
 		{
 			yyVAL.cteList = yyDollar[2].cteList
 		}
 	case 2064:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6796
+//line lyx/gram.y:6805
 		{
 			yyVAL.cteList = yyDollar[3].cteList
 		}
 	case 2065:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6802
+//line lyx/gram.y:6811
 		{
 			yyVAL.cteList = []*CommonTableExpr{yyDollar[1].cte}
 		}
 	case 2066:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6803
+//line lyx/gram.y:6812
 		{
 			yyVAL.cteList = append(yyDollar[1].cteList, yyDollar[3].cte)
 		}
 	case 2067:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:6807
+//line lyx/gram.y:6816
 		{
 			yyVAL.cte = &CommonTableExpr{
 				Name:     yyDollar[1].str,
@@ -20355,170 +20364,170 @@ yydefault:
 		}
 	case 2068:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6817
+//line lyx/gram.y:6826
 		{
 		}
 	case 2069:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:6818
+//line lyx/gram.y:6827
 		{
 		}
 	case 2070:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6819
+//line lyx/gram.y:6828
 		{
 		}
 	case 2071:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:6824
+//line lyx/gram.y:6833
 		{
 
 		}
 	case 2072:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:6828
+//line lyx/gram.y:6837
 		{
 
 		}
 	case 2073:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6832
+//line lyx/gram.y:6841
 		{
 			yyVAL.node = nil
 		}
 	case 2074:
 		yyDollar = yyS[yypt-10 : yypt+1]
-//line lyx/gram.y:6839
+//line lyx/gram.y:6848
 		{
 
 		}
 	case 2075:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:6843
+//line lyx/gram.y:6852
 		{
 
 		}
 	case 2076:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6847
+//line lyx/gram.y:6856
 		{
 			yyVAL.node = nil
 		}
 	case 2077:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6853
+//line lyx/gram.y:6862
 		{
 			yyVAL.cteList = yyDollar[1].cteList
 		}
 	case 2078:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6854
+//line lyx/gram.y:6863
 		{
 			yyVAL.cteList = nil
 		}
 	case 2079:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6859
+//line lyx/gram.y:6868
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2080:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6860
+//line lyx/gram.y:6869
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2081:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6865
+//line lyx/gram.y:6874
 		{
 			yyVAL.strlist = []string{yyDollar[1].str}
 		}
 	case 2082:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6866
+//line lyx/gram.y:6875
 		{
 			yyVAL.strlist = append(yyDollar[1].strlist, yyDollar[3].str)
 		}
 	case 2083:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6871
+//line lyx/gram.y:6880
 		{
 		}
 	case 2084:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6871
+//line lyx/gram.y:6880
 		{
 		}
 	case 2085:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6874
+//line lyx/gram.y:6883
 		{
 			yyVAL.strlist = yyDollar[2].strlist
 		}
 	case 2086:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6880
+//line lyx/gram.y:6889
 		{
 			yyVAL.strlist = yyDollar[2].strlist
 		}
 	case 2087:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6881
+//line lyx/gram.y:6890
 		{
 			yyVAL.strlist = nil
 		}
 	case 2088:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6886
+//line lyx/gram.y:6895
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2089:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6892
+//line lyx/gram.y:6901
 		{
 			yyVAL.strlist = []string{yyDollar[1].str}
 		}
 	case 2090:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6893
+//line lyx/gram.y:6902
 		{
 			yyVAL.strlist = append(yyDollar[1].strlist, yyDollar[3].str)
 		}
 	case 2091:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6898
+//line lyx/gram.y:6907
 		{
 			yyVAL.strlist = nil
 		}
 	case 2092:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6901
+//line lyx/gram.y:6910
 		{
 			yyVAL.strlist = yyDollar[1].strlist
 		}
 	case 2093:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6909
+//line lyx/gram.y:6918
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 2094:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6911
+//line lyx/gram.y:6920
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 2095:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6916
+//line lyx/gram.y:6925
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 2096:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:6923
+//line lyx/gram.y:6932
 		{
 
 			yyVAL.node = &OnConflictClause{
@@ -20527,7 +20536,7 @@ yydefault:
 		}
 	case 2097:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6931
+//line lyx/gram.y:6940
 		{
 			yyVAL.node = &OnConflictClause{
 				Action: ONCONFLICT_NOTHING,
@@ -20535,28 +20544,28 @@ yydefault:
 		}
 	case 2098:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6937
+//line lyx/gram.y:6946
 		{
 			yyVAL.node = nil
 		}
 	case 2099:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:6944
+//line lyx/gram.y:6953
 		{
 		}
 	case 2100:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6948
+//line lyx/gram.y:6957
 		{
 		}
 	case 2101:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6951
+//line lyx/gram.y:6960
 		{
 		}
 	case 2102:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:6966
+//line lyx/gram.y:6975
 		{
 			yyVAL.node = &PrepareStmt{
 				Name:      yyDollar[2].str,
@@ -20568,41 +20577,41 @@ yydefault:
 		}
 	case 2103:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6977
+//line lyx/gram.y:6986
 		{
 		}
 	case 2104:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:6978
+//line lyx/gram.y:6987
 		{
 		}
 	case 2105:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6982
+//line lyx/gram.y:6991
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2106:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6983
+//line lyx/gram.y:6992
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2107:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6984
+//line lyx/gram.y:6993
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2108:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:6985
+//line lyx/gram.y:6994
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2109:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:6996
+//line lyx/gram.y:7005
 		{
 			yyVAL.node = &ExecuteStmt{
 				Name:   yyDollar[2].str,
@@ -20611,29 +20620,29 @@ yydefault:
 		}
 	case 2110:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:7004
+//line lyx/gram.y:7013
 		{
 		}
 	case 2111:
 		yyDollar = yyS[yypt-12 : yypt+1]
-//line lyx/gram.y:7008
+//line lyx/gram.y:7017
 		{
 
 		}
 	case 2112:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7013
+//line lyx/gram.y:7022
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 2113:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7014
+//line lyx/gram.y:7023
 		{
 		}
 	case 2114:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7025
+//line lyx/gram.y:7034
 		{
 			yyVAL.node = &DeallocateStmt{
 				yyDollar[2].str,
@@ -20641,7 +20650,7 @@ yydefault:
 		}
 	case 2115:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7031
+//line lyx/gram.y:7040
 		{
 			yyVAL.node = &DeallocateStmt{
 				yyDollar[3].str,
@@ -20649,31 +20658,31 @@ yydefault:
 		}
 	case 2116:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7037
+//line lyx/gram.y:7046
 		{
 			yyVAL.node = &DeallocateStmt{}
 		}
 	case 2117:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7042
+//line lyx/gram.y:7051
 		{
 			yyVAL.node = &DeallocateStmt{}
 		}
 	case 2118:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7051
+//line lyx/gram.y:7060
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 2119:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7052
+//line lyx/gram.y:7061
 		{
 			yyVAL.nodeList = nil
 		}
 	case 2120:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:7060
+//line lyx/gram.y:7069
 		{
 			yyVAL.node = &Insert{
 				WithClause: yyDollar[1].cteList,
@@ -20689,7 +20698,7 @@ yydefault:
 		}
 	case 2121:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:7072
+//line lyx/gram.y:7081
 		{
 			yyVAL.node = &Insert{
 				WithClause: yyDollar[1].cteList,
@@ -20703,29 +20712,29 @@ yydefault:
 		}
 	case 2122:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7085
+//line lyx/gram.y:7094
 		{
 		}
 	case 2123:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7086
+//line lyx/gram.y:7095
 		{
 		}
 	case 2124:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7092
+//line lyx/gram.y:7101
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 2125:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7093
+//line lyx/gram.y:7102
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 2126:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7097
+//line lyx/gram.y:7106
 		{
 			yyVAL.node = &ResTarget{
 				Name: yyDollar[1].str,
@@ -20733,21 +20742,21 @@ yydefault:
 		}
 	case 2127:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7106
+//line lyx/gram.y:7115
 		{
 			(yyDollar[1].node).(*ResTarget).Value = yyDollar[3].node
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2128:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7112
+//line lyx/gram.y:7121
 		{
 			(yyDollar[1].node).(*ResTarget).Value = yyDollar[3].node
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2129:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:7123
+//line lyx/gram.y:7132
 		{
 			yyVAL.node = &Update{
 				WithClause: yyDollar[1].cteList,
@@ -20762,34 +20771,34 @@ yydefault:
 		}
 	case 2130:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7140
+//line lyx/gram.y:7149
 		{
 			yyVAL.strlist = []string{yyDollar[1].str}
 		}
 	case 2131:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7141
+//line lyx/gram.y:7150
 		{
 			yyVAL.strlist = append(yyDollar[3].strlist, yyDollar[1].str)
 		}
 	case 2132:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7146
+//line lyx/gram.y:7155
 		{
 		}
 	case 2133:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7147
+//line lyx/gram.y:7156
 		{
 		}
 	case 2134:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7148
+//line lyx/gram.y:7157
 		{
 		}
 	case 2135:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:7153
+//line lyx/gram.y:7162
 		{
 			yyVAL.node = &Delete{
 				WithClause: yyDollar[1].cteList,
@@ -20803,41 +20812,41 @@ yydefault:
 		}
 	case 2136:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7167
+//line lyx/gram.y:7176
 		{
 			yyVAL.from_list = yyDollar[2].from_list
 		}
 	case 2137:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7168
+//line lyx/gram.y:7177
 		{
 			yyVAL.from_list = nil
 		}
 	case 2138:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7174
+//line lyx/gram.y:7183
 		{
 		}
 	case 2139:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7176
+//line lyx/gram.y:7185
 		{
 		}
 	case 2140:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7182
+//line lyx/gram.y:7191
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 2141:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7186
+//line lyx/gram.y:7195
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 2142:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7193
+//line lyx/gram.y:7202
 		{
 			yyVAL.node = &Option{
 				Name: yyDollar[1].str,
@@ -20846,80 +20855,80 @@ yydefault:
 		}
 	case 2143:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7202
+//line lyx/gram.y:7211
 		{
 			yyVAL.node = &AExprSConst{Value: yyDollar[1].str}
 		}
 	case 2144:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7204
+//line lyx/gram.y:7213
 		{
 		}
 	case 2145:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7205
+//line lyx/gram.y:7214
 		{
 			yyVAL.node = &AExprList{List: yyDollar[2].nodeList}
 		}
 	case 2146:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7206
+//line lyx/gram.y:7215
 		{
 		}
 	case 2147:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7211
+//line lyx/gram.y:7220
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 2148:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7215
+//line lyx/gram.y:7224
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 2149:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7222
+//line lyx/gram.y:7231
 		{
 		}
 	case 2150:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7225
+//line lyx/gram.y:7234
 		{
 			yyVAL.nodeList = yyDollar[1].nodeList
 		}
 	case 2151:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7226
+//line lyx/gram.y:7235
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 2152:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7231
+//line lyx/gram.y:7240
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[2].node)
 		}
 	case 2153:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7232
+//line lyx/gram.y:7241
 		{
 			yyVAL.nodeList = nil
 		}
 	case 2156:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7241
+//line lyx/gram.y:7250
 		{
 		}
 	case 2157:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7244
+//line lyx/gram.y:7253
 		{
 		}
 	case 2158:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7247
+//line lyx/gram.y:7256
 		{
 			yyVAL.node = &Option{
 				Name: yyDollar[1].str,
@@ -20930,410 +20939,410 @@ yydefault:
 		}
 	case 2159:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7256
+//line lyx/gram.y:7265
 		{
 		}
 	case 2160:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7259
+//line lyx/gram.y:7268
 		{
 		}
 	case 2161:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7262
+//line lyx/gram.y:7271
 		{
 		}
 	case 2162:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7265
+//line lyx/gram.y:7274
 		{
 		}
 	case 2163:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7268
+//line lyx/gram.y:7277
 		{
 		}
 	case 2164:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7271
+//line lyx/gram.y:7280
 		{
 		}
 	case 2165:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7274
+//line lyx/gram.y:7283
 		{
 		}
 	case 2166:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7277
+//line lyx/gram.y:7286
 		{
 		}
 	case 2167:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7280
+//line lyx/gram.y:7289
 		{
 		}
 	case 2168:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7283
+//line lyx/gram.y:7292
 		{
 		}
 	case 2169:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7289
+//line lyx/gram.y:7298
 		{
 			yyVAL.bool = true
 		}
 	case 2170:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7290
+//line lyx/gram.y:7299
 		{
 			yyVAL.bool = false
 		}
 	case 2171:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7294
+//line lyx/gram.y:7303
 		{
 			yyVAL.bool = true
 		}
 	case 2172:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7295
+//line lyx/gram.y:7304
 		{
 			yyVAL.bool = false
 		}
 	case 2173:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7299
+//line lyx/gram.y:7308
 		{
 		}
 	case 2174:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7300
+//line lyx/gram.y:7309
 		{
 		}
 	case 2175:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7301
+//line lyx/gram.y:7310
 		{
 		}
 	case 2176:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7316
+//line lyx/gram.y:7325
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 2177:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7320
+//line lyx/gram.y:7329
 		{
 			yyVAL.node = yyDollar[4].node
 		}
 	case 2178:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7324
+//line lyx/gram.y:7333
 		{
 			yyVAL.node = yyDollar[3].node
 		}
 	case 2179:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7334
+//line lyx/gram.y:7343
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2180:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7335
+//line lyx/gram.y:7344
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2181:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7336
+//line lyx/gram.y:7345
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2182:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7337
+//line lyx/gram.y:7346
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2183:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7339
+//line lyx/gram.y:7348
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2184:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7343
+//line lyx/gram.y:7352
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2185:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:7355
+//line lyx/gram.y:7364
 		{
 
 			yyVAL.node = yyDollar[7].node
 		}
 	case 2186:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7361
+//line lyx/gram.y:7370
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2187:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7364
+//line lyx/gram.y:7373
 		{
 		}
 	case 2188:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7365
+//line lyx/gram.y:7374
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2189:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7366
+//line lyx/gram.y:7375
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2190:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7367
+//line lyx/gram.y:7376
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2191:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7368
+//line lyx/gram.y:7377
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2192:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7369
+//line lyx/gram.y:7378
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2193:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7372
+//line lyx/gram.y:7381
 		{
 		}
 	case 2194:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7373
+//line lyx/gram.y:7382
 		{
 		}
 	case 2195:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7374
+//line lyx/gram.y:7383
 		{
 		}
 	case 2196:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7378
+//line lyx/gram.y:7387
 		{
 		}
 	case 2197:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7382
+//line lyx/gram.y:7391
 		{
 			yyVAL.node = yyDollar[3].node
 		}
 	case 2198:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7383
+//line lyx/gram.y:7392
 		{
 			yyVAL.node = &AExprEmpty{}
 		}
 	case 2199:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7388
+//line lyx/gram.y:7397
 		{
 		}
 	case 2200:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7391
+//line lyx/gram.y:7400
 		{
 		}
 	case 2201:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7394
+//line lyx/gram.y:7403
 		{
 		}
 	case 2202:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7397
+//line lyx/gram.y:7406
 		{
 		}
 	case 2203:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7400
+//line lyx/gram.y:7409
 		{
 		}
 	case 2204:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7405
+//line lyx/gram.y:7414
 		{
 			yyVAL.node = yyDollar[3].node
 		}
 	case 2205:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7411
+//line lyx/gram.y:7420
 		{
 			yyVAL.node = yyDollar[3].node
 		}
 	case 2206:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7418
+//line lyx/gram.y:7427
 		{
 		}
 	case 2207:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7421
+//line lyx/gram.y:7430
 		{
 
 		}
 	case 2208:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7425
+//line lyx/gram.y:7434
 		{
 		}
 	case 2209:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7428
+//line lyx/gram.y:7437
 		{
 		}
 	case 2210:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7431
+//line lyx/gram.y:7440
 		{
 		}
 	case 2211:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7435
+//line lyx/gram.y:7444
 		{
 		}
 	case 2212:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7436
+//line lyx/gram.y:7445
 		{
 		}
 	case 2213:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7440
+//line lyx/gram.y:7449
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2214:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7441
+//line lyx/gram.y:7450
 		{
 			yyVAL.node = nil
 		}
 	case 2215:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:7445
+//line lyx/gram.y:7454
 		{
 		}
 	case 2216:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7449
+//line lyx/gram.y:7458
 		{
 			yyVAL.nodeList = []Node{yyDollar[1].node}
 		}
 	case 2217:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7450
+//line lyx/gram.y:7459
 		{
 			yyVAL.nodeList = append(yyDollar[1].nodeList, yyDollar[3].node)
 		}
 	case 2218:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7454
+//line lyx/gram.y:7463
 		{
 		}
 	case 2219:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7457
+//line lyx/gram.y:7466
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2220:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7461
+//line lyx/gram.y:7470
 		{
 			yyVAL.node = yyDollar[2].node
 		}
 	case 2221:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7467
+//line lyx/gram.y:7476
 		{
 			yyVAL.str = yyDollar[2].str
 		}
 	case 2222:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7468
+//line lyx/gram.y:7477
 		{
 			yyVAL.str = ""
 		}
 	case 2223:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7472
+//line lyx/gram.y:7481
 		{
 			yyVAL.str = yyDollar[2].str
 		}
 	case 2224:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7473
+//line lyx/gram.y:7482
 		{
 			yyVAL.str = ""
 		}
 	case 2225:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:7481
+//line lyx/gram.y:7490
 		{
 
 		}
 	case 2226:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:7487
+//line lyx/gram.y:7496
 		{
 
 		}
 	case 2227:
 		yyDollar = yyS[yypt-10 : yypt+1]
-//line lyx/gram.y:7493
+//line lyx/gram.y:7502
 		{
 		}
 	case 2228:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7498
+//line lyx/gram.y:7507
 		{
 		}
 	case 2229:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7504
+//line lyx/gram.y:7513
 		{
 		}
 	case 2230:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7510
+//line lyx/gram.y:7519
 		{
 		}
 	case 2231:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7513
+//line lyx/gram.y:7522
 		{
 		}
 	case 2232:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7527
+//line lyx/gram.y:7536
 		{
 			yyVAL.node = &CreateExtension{
 				Extname: yyDollar[3].str,
@@ -21341,7 +21350,7 @@ yydefault:
 		}
 	case 2233:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:7533
+//line lyx/gram.y:7542
 		{
 			yyVAL.node = &CreateExtension{
 				Extname: yyDollar[6].str,
@@ -21349,633 +21358,633 @@ yydefault:
 		}
 	case 2234:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7543
+//line lyx/gram.y:7552
 		{
 		}
 	case 2235:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7545
+//line lyx/gram.y:7554
 		{
 		}
 	case 2236:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7550
+//line lyx/gram.y:7559
 		{
 
 		}
 	case 2237:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7554
+//line lyx/gram.y:7563
 		{
 
 		}
 	case 2238:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7558
+//line lyx/gram.y:7567
 		{
 
 		}
 	case 2239:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7562
+//line lyx/gram.y:7571
 		{
 		}
 	case 2240:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:7575
+//line lyx/gram.y:7584
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2241:
 		yyDollar = yyS[yypt-8 : yypt+1]
-//line lyx/gram.y:7583
+//line lyx/gram.y:7592
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2242:
 		yyDollar = yyS[yypt-11 : yypt+1]
-//line lyx/gram.y:7588
+//line lyx/gram.y:7597
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2243:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7604
+//line lyx/gram.y:7613
 		{
 		}
 	case 2244:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7606
+//line lyx/gram.y:7615
 		{
 		}
 	case 2245:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7608
+//line lyx/gram.y:7617
 		{
 		}
 	case 2246:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7610
+//line lyx/gram.y:7619
 		{
 		}
 	case 2247:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7613
+//line lyx/gram.y:7622
 		{
 		}
 	case 2248:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7617
+//line lyx/gram.y:7626
 		{
 		}
 	case 2249:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7618
+//line lyx/gram.y:7627
 		{
 		}
 	case 2250:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7622
+//line lyx/gram.y:7631
 		{
 		}
 	case 2251:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7625
+//line lyx/gram.y:7634
 		{
 		}
 	case 2252:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7628
+//line lyx/gram.y:7637
 		{
 		}
 	case 2253:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7631
+//line lyx/gram.y:7640
 		{
 		}
 	case 2254:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7634
+//line lyx/gram.y:7643
 		{
 		}
 	case 2255:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7640
+//line lyx/gram.y:7649
 		{
 		}
 	case 2256:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7643
+//line lyx/gram.y:7652
 		{
 		}
 	case 2257:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7649
+//line lyx/gram.y:7658
 		{
 
 		}
 	case 2258:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7653
+//line lyx/gram.y:7662
 		{
 		}
 	case 2259:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7663
+//line lyx/gram.y:7672
 		{
 		}
 	case 2260:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7666
+//line lyx/gram.y:7675
 		{
 		}
 	case 2261:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7669
+//line lyx/gram.y:7678
 		{
 		}
 	case 2262:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7672
+//line lyx/gram.y:7681
 		{
 		}
 	case 2263:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7675
+//line lyx/gram.y:7684
 		{
 		}
 	case 2264:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7687
+//line lyx/gram.y:7696
 		{
 		}
 	case 2265:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7690
+//line lyx/gram.y:7699
 		{
 		}
 	case 2266:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7693
+//line lyx/gram.y:7702
 		{
 		}
 	case 2267:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7699
+//line lyx/gram.y:7708
 		{
 		}
 	case 2268:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7702
+//line lyx/gram.y:7711
 		{
 		}
 	case 2269:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7705
+//line lyx/gram.y:7714
 		{
 		}
 	case 2270:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7708
+//line lyx/gram.y:7717
 		{
 		}
 	case 2271:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7711
+//line lyx/gram.y:7720
 		{
 		}
 	case 2272:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7714
+//line lyx/gram.y:7723
 		{
 		}
 	case 2273:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7717
+//line lyx/gram.y:7726
 		{
 		}
 	case 2274:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7720
+//line lyx/gram.y:7729
 		{
 		}
 	case 2275:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7723
+//line lyx/gram.y:7732
 		{
 
 		}
 	case 2276:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7730
+//line lyx/gram.y:7739
 		{
 		}
 	case 2277:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7731
+//line lyx/gram.y:7740
 		{
 		}
 	case 2278:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7735
+//line lyx/gram.y:7744
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2279:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7736
+//line lyx/gram.y:7745
 		{
 			yyVAL.str = yyDollar[2].str
 		}
 	case 2280:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7741
+//line lyx/gram.y:7750
 		{
 			yyVAL.bool = true
 		}
 	case 2281:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7742
+//line lyx/gram.y:7751
 		{
 			yyVAL.bool = false
 		}
 	case 2282:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7753
+//line lyx/gram.y:7762
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2283:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:7757
+//line lyx/gram.y:7766
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2284:
 		yyDollar = yyS[yypt-6 : yypt+1]
-//line lyx/gram.y:7764
+//line lyx/gram.y:7773
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2285:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:7768
+//line lyx/gram.y:7777
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2286:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7774
+//line lyx/gram.y:7783
 		{
 		}
 	case 2287:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7775
+//line lyx/gram.y:7784
 		{
 		}
 	case 2288:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7780
+//line lyx/gram.y:7789
 		{
 		}
 	case 2289:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7785
+//line lyx/gram.y:7794
 		{
 		}
 	case 2290:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7786
+//line lyx/gram.y:7795
 		{
 		}
 	case 2291:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7787
+//line lyx/gram.y:7796
 		{
 		}
 	case 2292:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7790
+//line lyx/gram.y:7799
 		{
 			yyVAL.node = nil
 		}
 	case 2293:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7791
+//line lyx/gram.y:7800
 		{
 			yyVAL.node = nil
 		}
 	case 2294:
 		yyDollar = yyS[yypt-5 : yypt+1]
-//line lyx/gram.y:7802
+//line lyx/gram.y:7811
 		{
 		}
 	case 2295:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7807
+//line lyx/gram.y:7816
 		{
 		}
 	case 2296:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7808
+//line lyx/gram.y:7817
 		{
 		}
 	case 2297:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7813
+//line lyx/gram.y:7822
 		{
 		}
 	case 2298:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7816
+//line lyx/gram.y:7825
 		{
 		}
 	case 2299:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7819
+//line lyx/gram.y:7828
 		{
 		}
 	case 2300:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:7830
+//line lyx/gram.y:7839
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2301:
 		yyDollar = yyS[yypt-7 : yypt+1]
-//line lyx/gram.y:7835
+//line lyx/gram.y:7844
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2302:
 		yyDollar = yyS[yypt-10 : yypt+1]
-//line lyx/gram.y:7840
+//line lyx/gram.y:7849
 		{
 			yyVAL.node = &Grant{}
 		}
 	case 2303:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7846
+//line lyx/gram.y:7855
 		{
 		}
 	case 2304:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7847
+//line lyx/gram.y:7856
 		{
 		}
 	case 2305:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7848
+//line lyx/gram.y:7857
 		{
 		}
 	case 2306:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7849
+//line lyx/gram.y:7858
 		{
 		}
 	case 2307:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7850
+//line lyx/gram.y:7859
 		{
 		}
 	case 2308:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7851
+//line lyx/gram.y:7860
 		{
 		}
 	case 2309:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7860
+//line lyx/gram.y:7869
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2310:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7861
+//line lyx/gram.y:7870
 		{
 			yyVAL.str = ""
 		}
 	case 2311:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7865
+//line lyx/gram.y:7874
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2312:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7866
+//line lyx/gram.y:7875
 		{
 			yyVAL.str = ""
 		}
 	case 2313:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7870
+//line lyx/gram.y:7879
 		{
 			yyVAL.bool = true
 		}
 	case 2314:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7871
+//line lyx/gram.y:7880
 		{
 			yyVAL.bool = false
 		}
 	case 2315:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7875
+//line lyx/gram.y:7884
 		{
 		}
 	case 2316:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7876
+//line lyx/gram.y:7885
 		{
 		}
 	case 2317:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7877
+//line lyx/gram.y:7886
 		{
 		}
 	case 2318:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7882
+//line lyx/gram.y:7891
 		{
 			yyVAL.nodeList = yyDollar[2].nodeList
 		}
 	case 2319:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7883
+//line lyx/gram.y:7892
 		{
 			yyVAL.nodeList = nil
 		}
 	case 2320:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7888
+//line lyx/gram.y:7897
 		{
 		}
 	case 2321:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7891
+//line lyx/gram.y:7900
 		{
 		}
 	case 2322:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7897
+//line lyx/gram.y:7906
 		{
 		}
 	case 2323:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7902
+//line lyx/gram.y:7911
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2324:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7903
+//line lyx/gram.y:7912
 		{
 		}
 	case 2325:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7908
+//line lyx/gram.y:7917
 		{
 		}
 	case 2326:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7909
+//line lyx/gram.y:7918
 		{
 		}
 	case 2327:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7910
+//line lyx/gram.y:7919
 		{
 			yyVAL.node = nil
 		}
 	case 2328:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7916
+//line lyx/gram.y:7925
 		{
 		}
 	case 2329:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7917
+//line lyx/gram.y:7926
 		{
 		}
 	case 2330:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7921
+//line lyx/gram.y:7930
 		{
 			yyVAL.node = yyDollar[1].node
 		}
 	case 2331:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7922
+//line lyx/gram.y:7931
 		{
 			yyVAL.node = nil
 		}
 	case 2332:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7927
+//line lyx/gram.y:7936
 		{
 			yyVAL.str = yyDollar[2].str
 		}
 	case 2333:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7928
+//line lyx/gram.y:7937
 		{
 			yyVAL.str = ""
 		}
 	case 2334:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7934
+//line lyx/gram.y:7943
 		{
 		}
 	case 2335:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7935
+//line lyx/gram.y:7944
 		{
 		}
 	case 2336:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7936
+//line lyx/gram.y:7945
 		{
 		}
 	case 2337:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7937
+//line lyx/gram.y:7946
 		{
 		}
 	case 2338:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7940
+//line lyx/gram.y:7949
 		{
 		}
 	case 2339:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7941
+//line lyx/gram.y:7950
 		{
 		}
 	case 2340:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7942
+//line lyx/gram.y:7951
 		{
 		}
 	case 2341:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7943
+//line lyx/gram.y:7952
 		{
 		}
 	case 2342:
 		yyDollar = yyS[yypt-2 : yypt+1]
-//line lyx/gram.y:7946
+//line lyx/gram.y:7955
 		{
 		}
 	case 2343:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7947
+//line lyx/gram.y:7956
 		{
 		}
 	case 2344:
 		yyDollar = yyS[yypt-4 : yypt+1]
-//line lyx/gram.y:7950
+//line lyx/gram.y:7959
 		{
 		}
 	case 2345:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7951
+//line lyx/gram.y:7960
 		{
 		}
 	case 2346:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7954
+//line lyx/gram.y:7963
 		{
 		}
 	case 2347:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7959
+//line lyx/gram.y:7968
 		{
 		}
 	case 2348:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7960
+//line lyx/gram.y:7969
 		{
 		}
 	case 2349:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:7961
+//line lyx/gram.y:7970
 		{
 		}
 	case 2350:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:7967
+//line lyx/gram.y:7976
 		{
 			yyVAL.str = yyDollar[3].str
 		}
 	case 2351:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:7970
+//line lyx/gram.y:7979
 		{
 		}
 	case 2352:
 		yyDollar = yyS[yypt-11 : yypt+1]
-//line lyx/gram.y:7978
+//line lyx/gram.y:7987
 		{
 			c := &Copy{
 				TableRef: yyDollar[3].from,
@@ -21996,7 +22005,7 @@ yydefault:
 		}
 	case 2353:
 		yyDollar = yyS[yypt-9 : yypt+1]
-//line lyx/gram.y:7997
+//line lyx/gram.y:8006
 		{
 			yyVAL.node = &Copy{
 				IsFrom:  false,
@@ -22005,111 +22014,111 @@ yydefault:
 		}
 	case 2354:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8008
+//line lyx/gram.y:8017
 		{
 		}
 	case 2355:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8009
+//line lyx/gram.y:8018
 		{
 		}
 	case 2356:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8014
+//line lyx/gram.y:8023
 		{
 		}
 	case 2357:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:8015
+//line lyx/gram.y:8024
 		{
 		}
 	case 2358:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8019
+//line lyx/gram.y:8028
 		{
 		}
 	case 2359:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:8020
+//line lyx/gram.y:8029
 		{
 		}
 	case 2360:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8023
+//line lyx/gram.y:8032
 		{
 		}
 	case 2361:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:8024
+//line lyx/gram.y:8033
 		{
 		}
 	case 2362:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8027
+//line lyx/gram.y:8036
 		{
 		}
 	case 2363:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:8028
+//line lyx/gram.y:8037
 		{
 		}
 	case 2364:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8034
+//line lyx/gram.y:8043
 		{
 			yyVAL.strlist = []string{yyDollar[1].str}
 		}
 	case 2365:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:8036
+//line lyx/gram.y:8045
 		{
 			yyVAL.strlist = append(yyDollar[1].strlist, yyDollar[3].str)
 		}
 	case 2366:
 		yyDollar = yyS[yypt-3 : yypt+1]
-//line lyx/gram.y:8041
+//line lyx/gram.y:8050
 		{
 			yyVAL.strlist = yyDollar[2].strlist
 		}
 	case 2367:
 		yyDollar = yyS[yypt-0 : yypt+1]
-//line lyx/gram.y:8042
+//line lyx/gram.y:8051
 		{
 			yyVAL.strlist = nil
 		}
 	case 2368:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8047
+//line lyx/gram.y:8056
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2369:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8050
+//line lyx/gram.y:8059
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2370:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8053
+//line lyx/gram.y:8062
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2371:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8055
+//line lyx/gram.y:8064
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2372:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8057
+//line lyx/gram.y:8066
 		{
 			yyVAL.str = yyDollar[1].str
 		}
 	case 2373:
 		yyDollar = yyS[yypt-1 : yypt+1]
-//line lyx/gram.y:8059
+//line lyx/gram.y:8068
 		{
 			yyVAL.str = yyDollar[1].str
 		}
