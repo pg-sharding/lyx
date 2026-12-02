@@ -3561,6 +3561,10 @@ func TestJoins(t *testing.T) {
 
 		assert.Equal(tt.exp, tmp[0], "query %s", tt.query)
 	}
+
+	query := `SELECT xjoin.id FROM xjoin CROSS JOIN LATERAL (SELECT 1 AS one) AS vals WHERE xjoin.id = 15`
+	_, _, err := lyx.Parse(query)
+	assert.NoError(err, "query %s", query)
 }
 
 func TestMisc(t *testing.T) {
