@@ -529,7 +529,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /mapping/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /matched/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /match/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /materialized/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /materialized/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = MATERIALIZED; fbreak;};
             /maxvalue/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /merge/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /method/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};

@@ -6247,6 +6247,16 @@ func TestStmtWithCast(t *testing.T) {
 	}
 }
 
+func TestCteMaterializedOptions(t *testing.T) {
+	for _, query := range []string{
+		"WITH cte AS MATERIALIZED (SELECT 1) SELECT * FROM cte",
+		"WITH cte AS NOT MATERIALIZED (SELECT 1) SELECT * FROM cte",
+	} {
+		_, _, err := lyx.Parse(query)
+		assert.NoError(t, err, query)
+	}
+}
+
 func TestMultiStmt(t *testing.T) {
 	assert := assert.New(t)
 
