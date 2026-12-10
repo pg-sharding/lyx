@@ -317,6 +317,9 @@ type CreateTable struct {
 type CreateSchema struct {
 }
 
+type CreateSequence struct {
+}
+
 type CreateExtension struct {
 	Extname string
 }
@@ -455,6 +458,7 @@ func (*SubLink) iNode()            {}
 func (*CommonTableExpr) iNode()    {}
 func (*TableElt) iNode()           {}
 func (*CreateSchema) iNode()       {}
+func (*CreateSequence) iNode()     {}
 func (*CreateExtension) iNode()    {}
 func (*AExprIn) iNode()            {}
 func (*Grant) iNode()              {}

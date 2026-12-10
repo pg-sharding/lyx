@@ -327,7 +327,7 @@ Operator:
 %type<node> DeleteStmt
 %type<node> PrepareStmt
 %type<node> VariableSetStmt
-%type<node> CreateStmt  IndexStmt alter_stmt CreateSchemaStmt CreateExtensionStmt
+%type<node> CreateStmt  IndexStmt alter_stmt CreateSchemaStmt CreateExtensionStmt CreateSequenceStmt
 %type<node> VacuumStmt cluster_stmt AnalyzeStmt ExplainStmt
 %type<node> TruncateStmt DropStmt DropTable
 %type<node> DiscardStmt
@@ -1654,6 +1654,8 @@ command:
     } | CreateSchemaStmt {
 		$$ = $1
 	} | CreateExtensionStmt {
+		$$ = $1
+	} | CreateSequenceStmt {
 		$$ = $1
 	} | alter_stmt {
 		$$ = $1
@@ -4764,6 +4766,13 @@ CreateStmt:
 
         }
     }
+
+CreateSequenceStmt:
+	CREATE SEQUENCE qualified_name {
+		$$ = &CreateSequence{}
+	} | CREATE SEQUENCE qualified_name START WITH ICONST {
+		$$ = &CreateSequence{}
+	}
 
 OptSchemaEltList:
 	/* Empty */;
