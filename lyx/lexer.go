@@ -4681,7 +4681,7 @@ tr1487:
 //line lyx/lexer.rl:606
  lex.te = ( lex.p)
 ( lex.p)--
-{ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+{ lval.str = string(lex.data[lex.ts:lex.te]); tok = SEQUENCE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr1505:
 //line lyx/lexer.rl:238

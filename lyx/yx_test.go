@@ -4762,6 +4762,12 @@ func TestDrop(t *testing.T) {
 	}
 }
 
+func TestCreateSequence(t *testing.T) {
+	stmts, _, err := lyx.Parse("CREATE SEQUENCE r_j_seq START WITH 14;")
+	assert.NoError(t, err)
+	assert.Equal(t, []lyx.Node{&lyx.CreateSequence{}}, stmts)
+}
+
 func TestCreateFail(t *testing.T) {
 	assert := assert.New(t)
 

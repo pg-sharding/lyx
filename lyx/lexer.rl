@@ -603,7 +603,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /schemas/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /scroll/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /security/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /sequence/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /sequence/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = SEQUENCE; fbreak;};
             /server/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /sets/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /similar/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
