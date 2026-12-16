@@ -352,8 +352,11 @@ Operator:
 
 %type<node> frame_bound
 
-%type<node> select_clause select_no_parens select_with_parens SelectStmt values_clause locked_rels_list 
-%type<node> for_locking_strength for_locking_item for_locking_items opt_for_locking_clause having_clause
+%type<node> select_clause select_no_parens select_with_parens SelectStmt values_clause
+%type<node> for_locking_item having_clause
+%type<nodeList> for_locking_items for_locking_clause opt_for_locking_clause
+%type<from_list> locked_rels_list qualified_name_list
+%type<int> for_locking_strength opt_nowait_or_skip
 %type<node> grouping_sets_clause
 %type<node> cube_clause rollup_clause empty_grouping_set group_by_item group_clause
 %type<node> first_or_next row_or_rows I_or_F_const select_fetch_first_value
@@ -392,7 +395,7 @@ Operator:
 
 %type<node> TransactionStmt TransactionStmtLegacy opt_transaction
 
-%type<node> LockStmt opt_nowait_or_skip
+%type<node> LockStmt
 %type<int> opt_lock lock_type
 %type<bool> opt_nowait
 %type<from_list> relation_expr_list
@@ -439,7 +442,7 @@ Operator:
 %type<from> qualified_name table_name
 %type<from_list> table_name_list
 
-%type<nodeList> qualified_name_list opt_enum_val_list enum_val_list
+%type<nodeList> opt_enum_val_list enum_val_list
 
 
 %type<strlist> opt_using delete_comma_separated_using_refs
@@ -5363,8 +5366,8 @@ BareColLabel:	IDENT								{ $$ = $1; }
  *****************************************************************************/
 
 qualified_name_list:
-			qualified_name							{  }
-			| qualified_name_list TCOMMA qualified_name {  }
+			qualified_name							{ $$ = []FromClauseNode{$1} }
+			| qualified_name_list TCOMMA qualified_name { $$ = append($1, $3) }
 		;
 
 /*
@@ -6584,37 +6587,38 @@ having_clause:
 		;
 
 for_locking_clause:
-			for_locking_items						{ }
-			| FOR READ ONLY							{ }
+			for_locking_items						{ $$ = $1 }
+			| FOR READ ONLY							{ $$ = nil }
 		;
 
 opt_for_locking_clause:
-			for_locking_clause						{ }
-			| /* EMPTY */							{ }
+			for_locking_clause						{ $$ = $1 }
+			| /* EMPTY */							{ $$ = nil }
 		;
 
 for_locking_items:
-			for_locking_item						{  }
-			| for_locking_items for_locking_item	{ }
+			for_locking_item						{ $$ = []Node{$1} }
+			| for_locking_items for_locking_item	{ $$ = append($1, $2) }
 		;
 
 for_locking_item:
 			for_locking_strength locked_rels_list opt_nowait_or_skip
 				{
+					$$ = &LockingClause{Strength: $1, LockedRels: $2, WaitPolicy: $3}
 				}
 		;
 
 for_locking_strength:
-			FOR UPDATE							{ }
-			| FOR NO KEY UPDATE					{ }
-			| FOR SHARE							{  }
-			| FOR KEY SHARE						{ }
+			FOR UPDATE							{ $$ = LCS_FORUPDATE }
+			| FOR NO KEY UPDATE					{ $$ = LCS_FORNOKEYUPDATE }
+			| FOR SHARE							{ $$ = LCS_FORSHARE }
+			| FOR KEY SHARE						{ $$ = LCS_FORKEYSHARE }
 		;
 
 
 locked_rels_list:
-			OF qualified_name_list					{  }
-			| /* EMPTY */							{ }
+			OF qualified_name_list					{ $$ = $2 }
+			| /* EMPTY */							{ $$ = nil }
 		;
 
 /*
@@ -6676,9 +6680,9 @@ opt_nowait:	NOWAIT							{ $$ = true }
 		;
 
 opt_nowait_or_skip:
-			NOWAIT							{  }
-			| SKIP LOCKED					{  }
-			| /*EMPTY*/						{  }
+			NOWAIT							{ $$ = LockWaitError }
+			| SKIP LOCKED					{ $$ = LockWaitSkip }
+			| /*EMPTY*/						{ $$ = LockWaitBlock }
 		;
 
 
@@ -6757,6 +6761,7 @@ select_no_parens:
 			| select_clause opt_sort_clause for_locking_clause opt_select_limit
 				{
 					$1.(*Select).SortClause = $2
+					$1.(*Select).LockingClause = $3
 					$1.(*Select).Limit = $4
 					$$ = $1;
 				}
@@ -6764,6 +6769,7 @@ select_no_parens:
 				{
 					$1.(*Select).SortClause = $2
 					$1.(*Select).Limit = $3
+					$1.(*Select).LockingClause = $4
 					$$ = $1;
 				}
 			| with_clause select_clause
@@ -6780,6 +6786,7 @@ select_no_parens:
 			| with_clause select_clause opt_sort_clause for_locking_clause opt_select_limit
 				{
 					$2.(*Select).SortClause = $3
+					$2.(*Select).LockingClause = $4
 					$2.(*Select).Limit = $5
 					$2.(*Select).WithClause = $1
 					$$ = $2;
@@ -6788,6 +6795,7 @@ select_no_parens:
 				{
 					$2.(*Select).SortClause = $3;
 					$2.(*Select).Limit = $4
+					$2.(*Select).LockingClause = $5
 					$2.(*Select).WithClause = $1;
 					$$ = $2;
 				}

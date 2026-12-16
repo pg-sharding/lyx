@@ -241,6 +241,27 @@ type SortBy struct {
 	SortbyDir int64
 }
 
+const (
+	LCS_FORKEYSHARE = iota + 1
+	LCS_FORSHARE
+	LCS_FORNOKEYUPDATE
+	LCS_FORUPDATE
+)
+
+const (
+	LockWaitBlock = iota
+	LockWaitSkip
+	LockWaitError
+)
+
+type LockingClause struct {
+	LockedRels []FromClauseNode
+	Strength   int64
+	WaitPolicy int64
+}
+
+func (*LockingClause) iNode() {}
+
 type Select struct {
 	FromClause []FromClauseNode
 	WithClause []*CommonTableExpr
@@ -251,7 +272,8 @@ type Select struct {
 
 	SortClause []Node
 
-	Limit Node
+	Limit         Node
+	LockingClause []Node
 
 	// Used in set operations
 	Op   SetOperation
