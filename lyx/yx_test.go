@@ -833,6 +833,7 @@ func TestSelect(t *testing.T) {
 		{
 			query: `SELECT rid FROM shds WHERE sds = '1122' FOR SHARE`,
 			exp: &lyx.Select{
+				LockingClause: []lyx.Node{&lyx.LockingClause{Strength: lyx.LCS_FORSHARE}},
 				FromClause: []lyx.FromClauseNode{
 					&lyx.RangeVar{
 						RelationName: "shds",
@@ -1080,6 +1081,7 @@ func TestSelect(t *testing.T) {
 			select id from tbl where i = 12 for update skip locked limit 1
 			`,
 			exp: &lyx.Select{
+				LockingClause: []lyx.Node{&lyx.LockingClause{Strength: lyx.LCS_FORUPDATE, WaitPolicy: lyx.LockWaitSkip}},
 				Limit: &lyx.SelectLimit{
 					OffsetLoc: lyx.ParseLocUnknown,
 					CountLoc:  59,
@@ -1106,6 +1108,7 @@ func TestSelect(t *testing.T) {
 			select id from tbl where i = 12 for update skip locked limit 1 offset 0
 			`,
 			exp: &lyx.Select{
+				LockingClause: []lyx.Node{&lyx.LockingClause{Strength: lyx.LCS_FORUPDATE, WaitPolicy: lyx.LockWaitSkip}},
 				Limit: &lyx.SelectLimit{
 					CountLoc:  59,
 					OffsetLoc: 67,
@@ -5406,6 +5409,7 @@ select * from tbl inner join cte on tbl.i = cte.i;
 			FOR UPDATE;
 			`,
 			exp: &lyx.Select{
+				LockingClause: []lyx.Node{&lyx.LockingClause{Strength: lyx.LCS_FORUPDATE}},
 				FromClause: []lyx.FromClauseNode{
 					&lyx.RangeVar{
 						RelationName: "xxxx",
@@ -5663,6 +5667,7 @@ func TestMiscQ(t *testing.T) {
 							ColName: "id",
 						},
 						SubLink: &lyx.Select{
+							LockingClause: []lyx.Node{&lyx.LockingClause{Strength: lyx.LCS_FORUPDATE, WaitPolicy: lyx.LockWaitSkip}},
 							Limit: &lyx.SelectLimit{
 								OffsetLoc: lyx.ParseLocUnknown,
 								CountLoc:  88,
@@ -6898,6 +6903,7 @@ func TestForKeyShare(t *testing.T) {
 			query: `
 			select * from x for no key update`,
 			exp: &lyx.Select{
+				LockingClause: []lyx.Node{&lyx.LockingClause{Strength: lyx.LCS_FORNOKEYUPDATE}},
 				TargetList: []lyx.Node{
 					&lyx.AExprEmpty{},
 				},
@@ -6907,6 +6913,24 @@ func TestForKeyShare(t *testing.T) {
 						RelationName: "x",
 					},
 				},
+			},
+		},
+		{
+			query: `SELECT * FROM x LIMIT 1 FOR KEY SHARE OF x NOWAIT`,
+			exp: &lyx.Select{
+				TargetList: []lyx.Node{&lyx.AExprEmpty{}},
+				Where:      &lyx.AExprEmpty{},
+				FromClause: []lyx.FromClauseNode{&lyx.RangeVar{RelationName: "x"}},
+				Limit: &lyx.SelectLimit{
+					CountLoc:   16,
+					OffsetLoc:  lyx.ParseLocUnknown,
+					LimitCount: &lyx.AExprIConst{Value: 1},
+				},
+				LockingClause: []lyx.Node{&lyx.LockingClause{
+					Strength:   lyx.LCS_FORKEYSHARE,
+					LockedRels: []lyx.FromClauseNode{&lyx.RangeVar{RelationName: "x"}},
+					WaitPolicy: lyx.LockWaitError,
+				}},
 			},
 		},
 	} {
