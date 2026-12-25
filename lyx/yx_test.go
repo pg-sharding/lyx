@@ -7440,3 +7440,76 @@ func Test1c(t *testing.T) {
 	}
 
 }
+
+func TestWindowSpecifications(t *testing.T) {
+	assert := assert.New(t)
+
+	type tcase struct {
+		query string
+		exp   lyx.Node
+		err   error
+	}
+
+	for _, tt := range []tcase{
+		{
+			query: `select bool_and(l.id is not null) over (rows unbounded preceding) as contiguous
+                        from candidates`,
+			exp: &lyx.Select{
+				FromClause: []lyx.FromClauseNode{
+					&lyx.RangeVar{RelationName: "candidates"},
+				},
+				Where: &lyx.AExprEmpty{},
+				TargetList: []lyx.Node{
+					&lyx.ResTarget{
+						Name: "contiguous",
+						Value: &lyx.FuncApplication{
+							Name: "bool_and",
+							Args: []lyx.Node{
+								&lyx.ColumnRef{
+									TableAlias: "l",
+									ColName: "id",
+								},
+							},
+							Over: &lyx.WindowDef{
+							},
+						},
+					},
+				},
+			},
+		},
+		{
+			query: `select bool_and(l.id is not null) over (rows unbounded following) as contiguous
+                        from candidates`,
+			exp: &lyx.Select{
+				FromClause: []lyx.FromClauseNode{
+					&lyx.RangeVar{RelationName: "candidates"},
+				},
+				Where: &lyx.AExprEmpty{},
+				TargetList: []lyx.Node{
+					&lyx.ResTarget{
+						Name: "contiguous",
+						Value: &lyx.FuncApplication{
+							Name: "bool_and",
+							Args: []lyx.Node{
+								&lyx.ColumnRef{
+									TableAlias: "l",
+									ColName: "id",
+								},
+							},
+							Over: &lyx.WindowDef{
+							},
+						},
+					},
+				},
+			},
+		},
+	} {
+		tmp, _, err := lyx.Parse(tt.query)
+
+		if !assert.NoError(err, tt.query) {
+			continue
+		}
+
+		assert.Equal(tt.exp, tmp[0], tt.query)
+	}
+}

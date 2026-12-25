@@ -479,7 +479,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /external/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /family/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /finalize/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /following/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /following/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = FOLLOWING; fbreak;};
             /force/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /format/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /forward/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
@@ -570,7 +570,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /placing/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /policy/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /position/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /preceding/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /preceding/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = PRECEDING; fbreak;};
             /precision/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /prepared/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /preserve/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
@@ -638,7 +638,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /trusted/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /types/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /uescape/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /unbounded/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /unbounded/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = UNBOUNDED; fbreak;};
             /unencrypted/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /unknown/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /unlisten/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};

@@ -473,3 +473,80 @@ func TestSimple(t *testing.T) {
 		assert.Equal(tt.exp, res, "test %d: %+v,", i, tt.query)
 	}
 }
+
+func TestWindowSpec(t *testing.T) {
+	assert := assert.New(t)
+
+	type tcase struct {
+		query string
+		exp   []int
+		err   error
+	}
+
+	for i, tt := range []tcase{
+		{
+			query: `select bool_and(l.id is not null) over (rows unbounded preceding) as contiguous
+                        from candidates`,
+			exp: []int{
+				lyx.SELECT,
+				lyx.IDENT,
+				lyx.TOPENBR,
+				lyx.IDENT,
+				lyx.TDOT,
+				lyx.IDENT,
+				lyx.IS,
+				lyx.NOT,
+				lyx.NULL_P,
+				lyx.TCLOSEBR,
+				lyx.OVER,
+				lyx.TOPENBR,
+				lyx.ROWS,
+				lyx.UNBOUNDED,
+				lyx.PRECEDING,
+				lyx.TCLOSEBR,
+				lyx.AS,
+				lyx.IDENT,
+				lyx.FROM,
+				lyx.IDENT,
+			},
+		},
+		{
+			query: `select bool_and(l.id is not null) over (rows unbounded following) as contiguous
+                        from candidates`,
+			exp: []int{
+				lyx.SELECT,
+				lyx.IDENT,
+				lyx.TOPENBR,
+				lyx.IDENT,
+				lyx.TDOT,
+				lyx.IDENT,
+				lyx.IS,
+				lyx.NOT,
+				lyx.NULL_P,
+				lyx.TCLOSEBR,
+				lyx.OVER,
+				lyx.TOPENBR,
+				lyx.ROWS,
+				lyx.UNBOUNDED,
+				lyx.FOLLOWING,
+				lyx.TCLOSEBR,
+				lyx.AS,
+				lyx.IDENT,
+				lyx.FROM,
+				lyx.IDENT,
+			},
+		},
+	} {
+		t := lyx.NewStringTokenizer(tt.query)
+		var res []int
+		for {
+			v := t.LexT()
+			if v == 0 {
+				break
+			}
+			res = append(res, v)
+		}
+
+		assert.Equal(tt.exp, res, "test %d: %+v,", i, tt.query)
+	}
+}
