@@ -657,8 +657,8 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /view/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /volatile/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /whitespace/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /window/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /within/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /window/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = WINDOW; fbreak;};
+            /within/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = WITHIN; fbreak;};
             /work/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /wrapper/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /xmlattributes/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
