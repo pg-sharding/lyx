@@ -7467,11 +7467,10 @@ func TestWindowSpecifications(t *testing.T) {
 							Args: []lyx.Node{
 								&lyx.ColumnRef{
 									TableAlias: "l",
-									ColName: "id",
+									ColName:    "id",
 								},
 							},
-							Over: &lyx.WindowDef{
-							},
+							Over: &lyx.WindowDef{},
 						},
 					},
 				},
@@ -7493,12 +7492,27 @@ func TestWindowSpecifications(t *testing.T) {
 							Args: []lyx.Node{
 								&lyx.ColumnRef{
 									TableAlias: "l",
-									ColName: "id",
+									ColName:    "id",
 								},
 							},
-							Over: &lyx.WindowDef{
-							},
+							Over: &lyx.WindowDef{},
 						},
+					},
+				},
+			},
+		},
+		{
+			query: `SELECT id
+                    FROM queue_rows
+                    WINDOW queue_scope AS (PARTITION BY internal_partition, queue_key)`,
+			exp: &lyx.Select{
+				FromClause: []lyx.FromClauseNode{
+					&lyx.RangeVar{RelationName: "queue_rows"},
+				},
+				Where: &lyx.AExprEmpty{},
+				TargetList: []lyx.Node{
+					&lyx.ColumnRef{
+						ColName:    "id",
 					},
 				},
 			},
