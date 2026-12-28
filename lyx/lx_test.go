@@ -536,6 +536,55 @@ func TestWindowSpec(t *testing.T) {
 				lyx.IDENT,
 			},
 		},
+		{
+			query: `WITH checked_rows AS MATERIALIZED (
+    SELECT id
+    FROM queue_rows
+    WINDOW AS (PARTITION BY internal_partition, queue_key)
+), updated AS (
+    UPDATE platform_outbox o
+    SET status = 'waiting'::platform_outbox_status_type
+)
+SELECT 1;`,
+			exp: []int{
+				lyx.WITH,
+				lyx.IDENT,
+				lyx.AS,
+				lyx.MATERIALIZED,
+				lyx.TOPENBR,
+				lyx.SELECT,
+				lyx.IDENT,
+				lyx.FROM,
+				lyx.IDENT,
+				lyx.WINDOW,
+				lyx.AS,
+				lyx.TOPENBR,
+				lyx.PARTITION,
+				lyx.BY,
+				lyx.IDENT,
+				lyx.TCOMMA,
+				lyx.IDENT,
+				lyx.TCLOSEBR,
+				lyx.TCLOSEBR,
+				lyx.TCOMMA,
+				lyx.IDENT,
+				lyx.AS,
+				lyx.TOPENBR,
+				lyx.UPDATE,
+				lyx.IDENT,
+				lyx.IDENT,
+				lyx.SET,
+				lyx.IDENT,
+				lyx.TEQ,
+				lyx.SCONST,
+				lyx.TYPECAST,
+				lyx.IDENT,
+				lyx.TCLOSEBR,
+				lyx.SELECT,
+				lyx.ICONST,
+				lyx.TSEMICOLON,
+			},
+		},
 	} {
 		t := lyx.NewStringTokenizer(tt.query)
 		var res []int
