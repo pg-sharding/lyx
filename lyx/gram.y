@@ -361,7 +361,7 @@ Operator:
 %type<node> cube_clause rollup_clause empty_grouping_set group_by_item group_clause
 %type<node> first_or_next row_or_rows I_or_F_const select_fetch_first_value
 %type<node> select_offset_value select_limit_value offset_clause limit_clause opt_select_limit select_limit
-%type<node> opt_distinct_clause opt_all_clause distinct_clause simple_select window_clause window_definition_list
+%type<node> opt_distinct_clause opt_all_clause distinct_clause simple_select window_clause window_definition_list window_definition
 
 %type<node> window_specification opt_frame_clause
 
@@ -6056,11 +6056,14 @@ window_clause:
 		;
 
 window_definition_list:
-		anything {}
-		// 	window_definition						{  }
-		// 	| window_definition_list ',' window_definition
-		// 											{ }
-		// ;
+			window_definition						{ }
+			| window_definition_list TCOMMA window_definition
+													{  }
+		;
+
+window_definition:
+			any_id AS window_specification { }
+		;
 
 into_clause:
 	INTO OptTempTableName

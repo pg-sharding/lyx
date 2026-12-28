@@ -7512,9 +7512,41 @@ func TestWindowSpecifications(t *testing.T) {
 				Where: &lyx.AExprEmpty{},
 				TargetList: []lyx.Node{
 					&lyx.ColumnRef{
-						ColName:    "id",
+						ColName: "id",
 					},
 				},
+			},
+		},
+		{
+			query: `WITH checked_rows AS MATERIALIZED (
+				SELECT id
+				FROM queue_rows
+				WINDOW a AS (PARTITION BY internal_partition)
+			)
+			SELECT 1;`,
+			exp: &lyx.Select{
+				WithClause: []*lyx.CommonTableExpr{
+					{
+						Name: "checked_rows",
+						SubQuery: &lyx.Select{
+							FromClause: []lyx.FromClauseNode{
+								&lyx.RangeVar{
+									RelationName: "queue_rows",
+								},
+							},
+							TargetList: []lyx.Node{
+								&lyx.ColumnRef{
+									ColName: "id",
+								},
+							},
+							Where: &lyx.AExprEmpty{},
+						},
+					},
+				},
+				TargetList: []lyx.Node{
+					&lyx.AExprIConst{Value: 1},
+				},
+				Where: &lyx.AExprEmpty{},
 			},
 		},
 	} {
