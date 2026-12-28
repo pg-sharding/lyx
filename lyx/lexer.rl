@@ -456,6 +456,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /continue/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /cost/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /cube/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /current/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = CURRENT_P; fbreak;};
             /cursor/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /data/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /declare/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
@@ -580,7 +581,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /procedures/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /procedure/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /publication/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /range/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /range/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = RANGE; fbreak;};
             /reassign/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /recheck/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /referencing/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};

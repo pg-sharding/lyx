@@ -7549,6 +7549,35 @@ func TestWindowSpecifications(t *testing.T) {
 				Where: &lyx.AExprEmpty{},
 			},
 		},
+		{
+			query: `SELECT sum(v) OVER w 
+					FROM t 
+					WINDOW w AS (
+						ORDER BY x RANGE 
+						BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+					)`,
+			exp: &lyx.Select{
+				FromClause: []lyx.FromClauseNode{
+					&lyx.RangeVar{
+						RelationName: "t",
+					},
+				},
+				Where: &lyx.AExprEmpty{},
+				TargetList: []lyx.Node{
+					&lyx.FuncApplication{
+						Name: "sum",
+						Args: []lyx.Node{
+							&lyx.ColumnRef{
+								ColName: "v",
+							},
+						},
+						Over: &lyx.WindowDef{
+							Name: "w",
+						},
+					},
+				},
+			},
+		},
 	} {
 		tmp, _, err := lyx.Parse(tt.query)
 

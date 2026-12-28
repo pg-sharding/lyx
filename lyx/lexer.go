@@ -3603,10 +3603,7 @@ tr0:
 	case 258:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 259:
-	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 261:
+	case 260:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 262:
@@ -3651,7 +3648,7 @@ tr0:
 	case 275:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 277:
+	case 276:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 278:
@@ -3668,10 +3665,10 @@ tr0:
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 282:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = FOLLOWING; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 283:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = FOLLOWING; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 284:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -3684,7 +3681,7 @@ tr0:
 	case 287:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 289:
+	case 288:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 290:
@@ -3741,7 +3738,7 @@ tr0:
 	case 307:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 309:
+	case 308:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 310:
@@ -3795,7 +3792,7 @@ tr0:
 	case 326:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 328:
+	case 327:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 329:
@@ -3804,12 +3801,12 @@ tr0:
 	case 330:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 332:
-	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = MATERIALIZED; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 333:
+	case 331:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+	case 333:
+	{( lex.p) = ( lex.te) - 1
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = MATERIALIZED; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 334:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -3819,10 +3816,10 @@ tr0:
 	case 336:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 338:
+	case 337:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 340:
+	case 339:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 341:
@@ -3830,10 +3827,10 @@ tr0:
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 342:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = NEXT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 343:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = NEXT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 344:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -3852,22 +3849,22 @@ tr0:
 	case 349:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 351:
+	case 350:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 352:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 354:
+	case 353:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 355:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 357:
+	case 356:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 359:
+	case 358:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 360:
@@ -3911,10 +3908,10 @@ tr0:
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 373:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = PRECEDING; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 374:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = PRECEDING; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 375:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -3933,7 +3930,7 @@ tr0:
 	case 380:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 382:
+	case 381:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 383:
@@ -3941,7 +3938,7 @@ tr0:
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 384:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = RANGE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 385:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -3951,7 +3948,7 @@ tr0:
 	case 387:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 389:
+	case 388:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 390:
@@ -3975,13 +3972,13 @@ tr0:
 	case 396:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 398:
+	case 397:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 399:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 401:
+	case 400:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 402:
@@ -3996,7 +3993,7 @@ tr0:
 	case 405:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 407:
+	case 406:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 408:
@@ -4058,22 +4055,22 @@ tr0:
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 427:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TABLESAMPLE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 428:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 430:
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TABLESAMPLE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+	case 429:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 431:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TEXT_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 432:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TIES; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TEXT_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 433:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TIES; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 434:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4097,10 +4094,10 @@ tr0:
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 441:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = UNBOUNDED; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 442:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = UNBOUNDED; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 443:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4122,7 +4119,7 @@ tr0:
 	case 449:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 452:
+	case 450:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 453:
@@ -4137,7 +4134,7 @@ tr0:
 	case 456:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 458:
+	case 457:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 459:
@@ -4145,13 +4142,13 @@ tr0:
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 460:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = WINDOW; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 461:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = WITHIN; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = WINDOW; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 462:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = WITHIN; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 463:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4188,58 +4185,61 @@ tr0:
 	case 474:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 476:
+	case 475:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 478:
+	case 477:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 484:
+	case 479:
+	{( lex.p) = ( lex.te) - 1
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+	case 485:
 	{( lex.p) = ( lex.te) - 1
  lval.str = string(lex.data[lex.ts:lex.te]); tok = TDOT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 487:
-	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TPLUS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 488:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TMINUS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TPLUS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 489:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TMUL; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	case 491:
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TMINUS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+	case 490:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TMOD; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TMUL; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 492:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TPOW; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TMOD; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 493:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TLESS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TPOW; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 494:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TGREATER; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TLESS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 495:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TEQ; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TGREATER; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 496:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TNOT_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TEQ; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 497:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TLESS_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TNOT_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 498:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TGREATER_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TLESS_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 499:
 	{( lex.p) = ( lex.te) - 1
- lval.str = string(lex.data[lex.ts:lex.te]); tok = TNOT_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TGREATER_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	case 500:
+	{( lex.p) = ( lex.te) - 1
+ lval.str = string(lex.data[lex.ts:lex.te]); tok = TNOT_EQUALS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+	case 501:
 	{( lex.p) = ( lex.te) - 1
 
                 lval.str = string(lex.data[lex.ts:lex.te]); tok = int(OP);    
                 {( lex.p)++; ( lex.cs) = 8; goto _out }
             }
-	case 501:
+	case 502:
 	{( lex.p) = ( lex.te) - 1
 
                 lval.str = string(lex.data[lex.ts:lex.te]); tok = int(OP);    
@@ -4249,17 +4249,17 @@ tr0:
 	
 	goto st8
 tr5:
-//line lyx/lexer.rl:678
+//line lyx/lexer.rl:679
  lex.te = ( lex.p)+1
 { lval.str = string(lex.data[lex.ts + 1:lex.te - 1]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr7:
-//line lyx/lexer.rl:690
+//line lyx/lexer.rl:691
 ( lex.p) = ( lex.te) - 1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TMINUS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr10:
-//line lyx/lexer.rl:692
+//line lyx/lexer.rl:693
 ( lex.p) = ( lex.te) - 1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TDIV; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
@@ -4277,32 +4277,32 @@ tr19:
             }
 	goto st8
 tr20:
-//line lyx/lexer.rl:682
+//line lyx/lexer.rl:683
  lex.te = ( lex.p)+1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TOPENBR; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr21:
-//line lyx/lexer.rl:683
+//line lyx/lexer.rl:684
  lex.te = ( lex.p)+1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TCLOSEBR; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr24:
-//line lyx/lexer.rl:681
+//line lyx/lexer.rl:682
  lex.te = ( lex.p)+1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TCOMMA; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr31:
-//line lyx/lexer.rl:687
+//line lyx/lexer.rl:688
  lex.te = ( lex.p)+1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TSEMICOLON; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr61:
-//line lyx/lexer.rl:684
+//line lyx/lexer.rl:685
  lex.te = ( lex.p)+1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TSQOPENBR; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr62:
-//line lyx/lexer.rl:685
+//line lyx/lexer.rl:686
  lex.te = ( lex.p)+1
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TSQCLOSEBR; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
@@ -4313,7 +4313,7 @@ tr65:
 { /* do nothing */ }
 	goto st8
 tr66:
-//line lyx/lexer.rl:706
+//line lyx/lexer.rl:707
  lex.te = ( lex.p)
 ( lex.p)--
 {
@@ -4335,7 +4335,7 @@ tr68:
             }
 	goto st8
 tr69:
-//line lyx/lexer.rl:690
+//line lyx/lexer.rl:691
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TMINUS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4347,7 +4347,7 @@ tr72:
 {/* nothing */}
 	goto st8
 tr74:
-//line lyx/lexer.rl:692
+//line lyx/lexer.rl:693
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TDIV; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4367,7 +4367,7 @@ tr75:
             }
 	goto st8
 tr76:
-//line lyx/lexer.rl:688
+//line lyx/lexer.rl:689
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TCOLON; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4378,19 +4378,19 @@ tr77:
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TYPECAST; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr78:
-//line lyx/lexer.rl:696
+//line lyx/lexer.rl:697
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TLESS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr81:
-//line lyx/lexer.rl:697
+//line lyx/lexer.rl:698
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TGREATER; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
 tr83:
-//line lyx/lexer.rl:679
+//line lyx/lexer.rl:680
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4461,290 +4461,296 @@ tr403:
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = CONSTRAINT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr454:
-//line lyx/lexer.rl:460
+tr436:
+//line lyx/lexer.rl:459
+ lex.te = ( lex.p)
+( lex.p)--
+{ lval.str = string(lex.data[lex.ts:lex.te]); tok = CURRENT_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+	goto st8
+tr455:
+//line lyx/lexer.rl:461
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr473:
+tr474:
 //line lyx/lexer.rl:176
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = DEC; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr488:
+tr489:
 //line lyx/lexer.rl:257
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = DEFAULT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr510:
+tr511:
 //line lyx/lexer.rl:357
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = DELIMITER; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr544:
+tr545:
 //line lyx/lexer.rl:401
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = DO; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr689:
+tr690:
 //line lyx/lexer.rl:326
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = FOR; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr717:
-//line lyx/lexer.rl:488
+tr718:
+//line lyx/lexer.rl:489
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr738:
+tr739:
 //line lyx/lexer.rl:251
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = GRANT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr748:
+tr749:
 //line lyx/lexer.rl:244
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = GROUP; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr810:
+tr811:
 //line lyx/lexer.rl:325
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IN_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr839:
+tr840:
 //line lyx/lexer.rl:353
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = INDEX; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr846:
-//line lyx/lexer.rl:508
+tr847:
+//line lyx/lexer.rl:509
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr877:
+tr878:
 //line lyx/lexer.rl:168
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = INT_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr895:
+tr896:
 //line lyx/lexer.rl:270
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IS; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr915:
+tr916:
 //line lyx/lexer.rl:237
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = KEY; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr978:
+tr979:
 //line lyx/lexer.rl:330
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = LOCK_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr998:
-//line lyx/lexer.rl:531
+tr999:
+//line lyx/lexer.rl:532
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1046:
-//line lyx/lexer.rl:539
+tr1047:
+//line lyx/lexer.rl:540
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1068:
+tr1069:
 //line lyx/lexer.rl:324
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = NO; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1080:
+tr1081:
 //line lyx/lexer.rl:275
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = NORMALIZE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1082:
+tr1083:
 //line lyx/lexer.rl:274
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = NOT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1100:
+tr1101:
 //line lyx/lexer.rl:272
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = NULL_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1123:
+tr1124:
 //line lyx/lexer.rl:206
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = OF; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1125:
-//line lyx/lexer.rl:553
+tr1126:
+//line lyx/lexer.rl:554
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1132:
+tr1133:
 //line lyx/lexer.rl:323
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = ON; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1145:
-//line lyx/lexer.rl:556
+tr1146:
+//line lyx/lexer.rl:557
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1147:
+tr1148:
 //line lyx/lexer.rl:249
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = OR; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1163:
-//line lyx/lexer.rl:558
+tr1164:
+//line lyx/lexer.rl:559
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1168:
+tr1169:
 //line lyx/lexer.rl:409
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = OVER; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1256:
+tr1257:
 //line lyx/lexer.rl:208
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = PREPARE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1284:
-//line lyx/lexer.rl:581
+tr1285:
+//line lyx/lexer.rl:582
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1337:
-//line lyx/lexer.rl:588
+tr1338:
+//line lyx/lexer.rl:589
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1395:
-//line lyx/lexer.rl:597
+tr1396:
+//line lyx/lexer.rl:598
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1421:
-//line lyx/lexer.rl:600
+tr1422:
+//line lyx/lexer.rl:601
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1423:
+tr1424:
 //line lyx/lexer.rl:306
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = ROW; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1456:
+tr1457:
 //line lyx/lexer.rl:227
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = SCHEMA; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1487:
-//line lyx/lexer.rl:606
+tr1488:
+//line lyx/lexer.rl:607
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = SEQUENCE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1505:
+tr1506:
 //line lyx/lexer.rl:238
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = SET; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1625:
+tr1626:
 //line lyx/lexer.rl:225
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TABLE; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1627:
-//line lyx/lexer.rl:629
+tr1628:
+//line lyx/lexer.rl:630
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1640:
+tr1641:
 //line lyx/lexer.rl:222
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TEMP; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1657:
+tr1658:
 //line lyx/lexer.rl:199
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TIME; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1703:
+tr1704:
 //line lyx/lexer.rl:201
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = TYPE_P; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1786:
-//line lyx/lexer.rl:650
- lex.te = ( lex.p)
-( lex.p)--
-{ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
-	goto st8
-tr1793:
+tr1787:
 //line lyx/lexer.rl:651
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1819:
-//line lyx/lexer.rl:657
+tr1794:
+//line lyx/lexer.rl:652
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1849:
+tr1820:
+//line lyx/lexer.rl:658
+ lex.te = ( lex.p)
+( lex.p)--
+{ lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
+	goto st8
+tr1850:
 //line lyx/lexer.rl:279
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = WITH; {( lex.p)++; ( lex.cs) = 8; goto _out }}
 	goto st8
-tr1867:
-//line lyx/lexer.rl:675
+tr1868:
+//line lyx/lexer.rl:676
  lex.te = ( lex.p)
 ( lex.p)--
 { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; {( lex.p)++; ( lex.cs) = 8; goto _out }}
@@ -4760,7 +4766,7 @@ tr1867:
 //line NONE:1
  lex.ts = ( lex.p)
 
-//line lyx/lexer.go:4756
+//line lyx/lexer.go:4762
 		switch  lex.data[( lex.p)] {
 		case 32:
 			goto st9
@@ -4962,15 +4968,15 @@ tr15:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:706
- lex.act = 500;
+//line lyx/lexer.rl:707
+ lex.act = 501;
 	goto st10
 	st10:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof10
 		}
 	st_case_10:
-//line lyx/lexer.go:4966
+//line lyx/lexer.go:4972
 		switch  lex.data[( lex.p)] {
 		case 33:
 			goto tr1
@@ -5008,85 +5014,85 @@ tr1:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:710
- lex.act = 501;
+//line lyx/lexer.rl:711
+ lex.act = 502;
 	goto st11
 tr16:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:706
- lex.act = 500;
+//line lyx/lexer.rl:707
+ lex.act = 501;
 	goto st11
 tr18:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:694
- lex.act = 491;
-	goto st11
-tr22:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:691
- lex.act = 489;
-	goto st11
-tr23:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:689
- lex.act = 487;
-	goto st11
-tr33:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:698
- lex.act = 495;
-	goto st11
-tr63:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:695
  lex.act = 492;
 	goto st11
+tr22:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:692
+ lex.act = 490;
+	goto st11
+tr23:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:690
+ lex.act = 488;
+	goto st11
+tr33:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:699
+ lex.act = 496;
+	goto st11
+tr63:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:696
+ lex.act = 493;
+	goto st11
 tr67:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:703
- lex.act = 499;
+//line lyx/lexer.rl:704
+ lex.act = 500;
 	goto st11
 tr79:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:701
- lex.act = 497;
-	goto st11
-tr80:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:700
- lex.act = 496;
-	goto st11
-tr82:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:702
  lex.act = 498;
 	goto st11
+tr80:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:701
+ lex.act = 497;
+	goto st11
+tr82:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:703
+ lex.act = 499;
+	goto st11
 	st11:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof11
 		}
 	st_case_11:
-//line lyx/lexer.go:5082
+//line lyx/lexer.go:5088
 		switch  lex.data[( lex.p)] {
 		case 33:
 			goto tr1
@@ -5190,15 +5196,15 @@ tr25:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:690
- lex.act = 488;
+//line lyx/lexer.rl:691
+ lex.act = 489;
 	goto st13
 	st13:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof13
 		}
 	st_case_13:
-//line lyx/lexer.go:5194
+//line lyx/lexer.go:5200
 		switch  lex.data[( lex.p)] {
 		case 33:
 			goto tr1
@@ -5308,15 +5314,15 @@ tr26:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:686
- lex.act = 484;
+//line lyx/lexer.rl:687
+ lex.act = 485;
 	goto st16
 	st16:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof16
 		}
 	st_case_16:
-//line lyx/lexer.go:5312
+//line lyx/lexer.go:5318
 		if 48 <=  lex.data[( lex.p)] &&  lex.data[( lex.p)] <= 57 {
 			goto tr8
 		}
@@ -5343,7 +5349,7 @@ tr27:
 			goto _test_eof17
 		}
 	st_case_17:
-//line lyx/lexer.go:5339
+//line lyx/lexer.go:5345
 		if  lex.data[( lex.p)] == 42 {
 			goto st6
 		}
@@ -5399,8 +5405,8 @@ tr64:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:679
- lex.act = 478;
+//line lyx/lexer.rl:680
+ lex.act = 479;
 	goto st19
 tr98:
 //line NONE:1
@@ -5899,413 +5905,406 @@ tr430:
 //line lyx/lexer.rl:458
  lex.act = 258;
 	goto st19
-tr440:
+tr441:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:292
  lex.act = 119;
 	goto st19
-tr442:
+tr443:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:459
- lex.act = 259;
+//line lyx/lexer.rl:460
+ lex.act = 260;
 	goto st19
-tr445:
+tr446:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:339
  lex.act = 155;
 	goto st19
-tr452:
+tr453:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:185
  lex.act = 27;
 	goto st19
-tr458:
+tr459:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:228
  lex.act = 63;
 	goto st19
-tr472:
+tr473:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:211
  lex.act = 47;
 	goto st19
-tr478:
+tr479:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:175
  lex.act = 19;
 	goto st19
-tr481:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:461
- lex.act = 261;
-	goto st19
-tr489:
+tr482:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:462
  lex.act = 262;
 	goto st19
-tr496:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:379
- lex.act = 186;
-	goto st19
-tr497:
+tr490:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:463
  lex.act = 263;
 	goto st19
-tr500:
+tr497:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:379
+ lex.act = 186;
+	goto st19
+tr498:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:464
  lex.act = 264;
 	goto st19
-tr504:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:219
- lex.act = 54;
-	goto st19
-tr511:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:356
- lex.act = 166;
-	goto st19
-tr516:
+tr501:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:465
  lex.act = 265;
 	goto st19
+tr505:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:219
+ lex.act = 54;
+	goto st19
+tr512:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:356
+ lex.act = 166;
+	goto st19
 tr517:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:341
- lex.act = 157;
-	goto st19
-tr518:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:288
- lex.act = 116;
-	goto st19
-tr521:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:466
  lex.act = 266;
 	goto st19
-tr530:
+tr518:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:341
+ lex.act = 157;
+	goto st19
+tr519:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:288
+ lex.act = 116;
+	goto st19
+tr522:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:467
  lex.act = 267;
 	goto st19
-tr536:
+tr531:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:468
  lex.act = 268;
 	goto st19
-tr539:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:311
- lex.act = 131;
-	goto st19
-tr543:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:266
- lex.act = 96;
-	goto st19
-tr552:
+tr537:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:469
  lex.act = 269;
 	goto st19
-tr555:
+tr540:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:311
+ lex.act = 131;
+	goto st19
+tr544:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:266
+ lex.act = 96;
+	goto st19
+tr553:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:470
  lex.act = 270;
 	goto st19
-tr558:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:174
- lex.act = 18;
-	goto st19
-tr560:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:368
- lex.act = 177;
-	goto st19
-tr568:
+tr556:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:471
  lex.act = 271;
 	goto st19
-tr570:
+tr559:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:373
- lex.act = 180;
+//line lyx/lexer.rl:174
+ lex.act = 18;
 	goto st19
-tr573:
+tr561:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:374
- lex.act = 181;
+//line lyx/lexer.rl:368
+ lex.act = 177;
 	goto st19
-tr577:
+tr569:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:472
  lex.act = 272;
 	goto st19
-tr583:
+tr571:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:362
- lex.act = 172;
+//line lyx/lexer.rl:373
+ lex.act = 180;
 	goto st19
-tr588:
+tr574:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:374
+ lex.act = 181;
+	goto st19
+tr578:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:473
  lex.act = 273;
 	goto st19
+tr584:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:362
+ lex.act = 172;
+	goto st19
 tr589:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:202
- lex.act = 40;
-	goto st19
-tr593:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:361
- lex.act = 171;
-	goto st19
-tr596:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:474
  lex.act = 274;
 	goto st19
-tr605:
+tr590:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:404
- lex.act = 207;
+//line lyx/lexer.rl:202
+ lex.act = 40;
 	goto st19
-tr609:
+tr594:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:477
- lex.act = 277;
+//line lyx/lexer.rl:361
+ lex.act = 171;
 	goto st19
-tr612:
+tr597:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:475
  lex.act = 275;
 	goto st19
-tr615:
+tr606:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:332
- lex.act = 149;
+//line lyx/lexer.rl:404
+ lex.act = 207;
 	goto st19
-tr619:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:212
- lex.act = 48;
-	goto st19
-tr622:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:308
- lex.act = 130;
-	goto st19
-tr627:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:254
- lex.act = 87;
-	goto st19
-tr633:
+tr610:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:478
  lex.act = 278;
 	goto st19
-tr641:
+tr613:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:226
- lex.act = 61;
+//line lyx/lexer.rl:476
+ lex.act = 276;
 	goto st19
-tr644:
+tr616:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:332
+ lex.act = 149;
+	goto st19
+tr620:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:212
+ lex.act = 48;
+	goto st19
+tr623:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:308
+ lex.act = 130;
+	goto st19
+tr628:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:254
+ lex.act = 87;
+	goto st19
+tr634:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:479
  lex.act = 279;
 	goto st19
-tr647:
+tr642:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:260
- lex.act = 91;
+//line lyx/lexer.rl:226
+ lex.act = 61;
 	goto st19
-tr658:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:281
- lex.act = 110;
-	goto st19
-tr661:
+tr645:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:480
  lex.act = 280;
 	goto st19
-tr664:
+tr648:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:283
- lex.act = 111;
+//line lyx/lexer.rl:260
+ lex.act = 91;
 	goto st19
-tr670:
+tr659:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:285
- lex.act = 113;
+//line lyx/lexer.rl:281
+ lex.act = 110;
 	goto st19
-tr675:
+tr662:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:481
  lex.act = 281;
 	goto st19
-tr677:
+tr665:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:284
- lex.act = 112;
+//line lyx/lexer.rl:283
+ lex.act = 111;
 	goto st19
-tr680:
+tr671:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:173
- lex.act = 17;
+//line lyx/lexer.rl:285
+ lex.act = 113;
 	goto st19
-tr688:
+tr676:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:482
  lex.act = 282;
 	goto st19
-tr694:
+tr678:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:284
+ lex.act = 112;
+	goto st19
+tr681:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:173
+ lex.act = 17;
+	goto st19
+tr689:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:483
  lex.act = 283;
 	goto st19
-tr697:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:234
- lex.act = 69;
-	goto st19
-tr699:
+tr695:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:484
  lex.act = 284;
 	goto st19
-tr702:
+tr698:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:234
+ lex.act = 69;
+	goto st19
+tr700:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:485
  lex.act = 285;
 	goto st19
-tr707:
+tr703:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -6316,227 +6315,227 @@ tr708:
 //line NONE:1
  lex.te = ( lex.p)+1
 
+//line lyx/lexer.rl:487
+ lex.act = 287;
+	goto st19
+tr709:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
 //line lyx/lexer.rl:241
  lex.act = 76;
 	goto st19
-tr711:
+tr712:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:320
  lex.act = 139;
 	goto st19
-tr718:
+tr719:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:487
- lex.act = 287;
+//line lyx/lexer.rl:488
+ lex.act = 288;
 	goto st19
-tr728:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:489
- lex.act = 289;
-	goto st19
-tr732:
+tr729:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:490
  lex.act = 290;
 	goto st19
-tr740:
+tr733:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:491
  lex.act = 291;
 	goto st19
-tr745:
+tr741:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:492
  lex.act = 292;
 	goto st19
-tr750:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:494
- lex.act = 294;
-	goto st19
-tr752:
+tr746:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:493
  lex.act = 293;
 	goto st19
-tr761:
+tr751:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:495
  lex.act = 295;
 	goto st19
-tr764:
+tr753:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:246
- lex.act = 81;
+//line lyx/lexer.rl:494
+ lex.act = 294;
 	goto st19
-tr768:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:359
- lex.act = 169;
-	goto st19
-tr771:
+tr762:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:496
  lex.act = 296;
 	goto st19
+tr765:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:246
+ lex.act = 81;
+	goto st19
+tr769:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:359
+ lex.act = 169;
+	goto st19
 tr772:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:186
- lex.act = 28;
-	goto st19
-tr774:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:205
- lex.act = 42;
-	goto st19
-tr784:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:497
  lex.act = 297;
 	goto st19
-tr787:
+tr773:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:268
- lex.act = 98;
+//line lyx/lexer.rl:186
+ lex.act = 28;
 	goto st19
-tr796:
+tr775:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:205
+ lex.act = 42;
+	goto st19
+tr785:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:498
  lex.act = 298;
 	goto st19
-tr801:
+tr788:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:268
+ lex.act = 98;
+	goto st19
+tr797:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:499
  lex.act = 299;
 	goto st19
-tr807:
+tr802:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:500
  lex.act = 300;
 	goto st19
-tr809:
+tr808:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:501
  lex.act = 301;
 	goto st19
-tr826:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:503
- lex.act = 303;
-	goto st19
-tr829:
+tr810:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:502
  lex.act = 302;
 	goto st19
-tr834:
+tr827:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:504
  lex.act = 304;
 	goto st19
-tr838:
+tr830:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:503
+ lex.act = 303;
+	goto st19
+tr835:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:505
  lex.act = 305;
 	goto st19
-tr841:
+tr839:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:506
  lex.act = 306;
 	goto st19
-tr847:
+tr842:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:507
  lex.act = 307;
 	goto st19
-tr853:
+tr848:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:509
- lex.act = 309;
+//line lyx/lexer.rl:508
+ lex.act = 308;
 	goto st19
-tr856:
+tr854:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:510
  lex.act = 310;
 	goto st19
-tr858:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:322
- lex.act = 141;
-	goto st19
-tr860:
+tr857:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:511
  lex.act = 311;
 	goto st19
-tr862:
+tr859:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:322
+ lex.act = 141;
+	goto st19
+tr861:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:512
  lex.act = 312;
 	goto st19
-tr872:
+tr863:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -6547,101 +6546,101 @@ tr873:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:215
- lex.act = 50;
-	goto st19
-tr876:
-//line NONE:1
- lex.te = ( lex.p)+1
-
 //line lyx/lexer.rl:514
  lex.act = 314;
 	goto st19
-tr879:
+tr874:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:216
- lex.act = 51;
+//line lyx/lexer.rl:215
+ lex.act = 50;
 	goto st19
-tr883:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:169
- lex.act = 13;
-	goto st19
-tr888:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:405
- lex.act = 208;
-	goto st19
-tr890:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:182
- lex.act = 24;
-	goto st19
-tr894:
+tr877:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:515
  lex.act = 315;
 	goto st19
-tr900:
+tr880:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:271
- lex.act = 100;
+//line lyx/lexer.rl:216
+ lex.act = 51;
 	goto st19
-tr906:
+tr884:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:296
- lex.act = 122;
+//line lyx/lexer.rl:169
+ lex.act = 13;
 	goto st19
-tr910:
+tr889:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:316
- lex.act = 135;
+//line lyx/lexer.rl:405
+ lex.act = 208;
 	goto st19
-tr912:
+tr891:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:182
+ lex.act = 24;
+	goto st19
+tr895:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:516
  lex.act = 316;
 	goto st19
-tr916:
+tr901:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:271
+ lex.act = 100;
+	goto st19
+tr907:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:296
+ lex.act = 122;
+	goto st19
+tr911:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:316
+ lex.act = 135;
+	goto st19
+tr913:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:517
  lex.act = 317;
 	goto st19
-tr927:
+tr917:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:518
  lex.act = 318;
 	goto st19
-tr932:
+tr928:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:519
  lex.act = 319;
 	goto st19
-tr934:
+tr933:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -6652,24 +6651,24 @@ tr935:
 //line NONE:1
  lex.te = ( lex.p)+1
 
+//line lyx/lexer.rl:521
+ lex.act = 321;
+	goto st19
+tr936:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
 //line lyx/lexer.rl:286
  lex.act = 114;
 	goto st19
-tr939:
+tr940:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:277
  lex.act = 106;
 	goto st19
-tr948:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:521
- lex.act = 321;
-	goto st19
-tr953:
+tr949:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -6687,185 +6686,185 @@ tr955:
 //line NONE:1
  lex.te = ( lex.p)+1
 
+//line lyx/lexer.rl:524
+ lex.act = 324;
+	goto st19
+tr956:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
 //line lyx/lexer.rl:318
  lex.act = 137;
 	goto st19
-tr957:
+tr958:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:297
  lex.act = 123;
 	goto st19
-tr961:
+tr962:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:267
  lex.act = 97;
 	goto st19
-tr963:
+tr964:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:264
  lex.act = 94;
 	goto st19
-tr966:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:524
- lex.act = 324;
-	goto st19
-tr970:
+tr967:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:525
  lex.act = 325;
 	goto st19
-tr973:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:291
- lex.act = 118;
-	goto st19
-tr977:
+tr971:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:526
  lex.act = 326;
 	goto st19
-tr980:
+tr974:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:291
+ lex.act = 118;
+	goto st19
+tr978:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:527
+ lex.act = 327;
+	goto st19
+tr981:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:329
  lex.act = 146;
 	goto st19
-tr983:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:528
- lex.act = 328;
-	goto st19
-tr994:
+tr984:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:529
  lex.act = 329;
 	goto st19
-tr1000:
+tr995:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:530
  lex.act = 330;
 	goto st19
-tr1008:
+tr1001:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:532
- lex.act = 332;
+//line lyx/lexer.rl:531
+ lex.act = 331;
 	goto st19
-tr1013:
+tr1009:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:533
  lex.act = 333;
 	goto st19
-tr1017:
+tr1014:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:534
  lex.act = 334;
 	goto st19
-tr1020:
+tr1018:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:535
  lex.act = 335;
 	goto st19
-tr1025:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:187
- lex.act = 29;
-	goto st19
-tr1029:
+tr1021:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:536
  lex.act = 336;
 	goto st19
-tr1033:
+tr1026:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:187
+ lex.act = 29;
+	goto st19
+tr1030:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:537
+ lex.act = 337;
+	goto st19
+tr1034:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:333
  lex.act = 150;
 	goto st19
-tr1035:
+tr1036:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:184
  lex.act = 26;
 	goto st19
-tr1036:
+tr1037:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:538
- lex.act = 338;
+//line lyx/lexer.rl:539
+ lex.act = 339;
 	goto st19
-tr1047:
+tr1048:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:314
  lex.act = 134;
 	goto st19
-tr1053:
+tr1054:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:194
  lex.act = 34;
 	goto st19
-tr1056:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:540
- lex.act = 340;
-	goto st19
-tr1059:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:195
- lex.act = 35;
-	goto st19
-tr1060:
+tr1057:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:541
  lex.act = 341;
 	goto st19
-tr1062:
+tr1060:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:195
+ lex.act = 35;
+	goto st19
+tr1061:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -6876,8 +6875,8 @@ tr1063:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:545
- lex.act = 345;
+//line lyx/lexer.rl:543
+ lex.act = 343;
 	goto st19
 tr1064:
 //line NONE:1
@@ -6886,12 +6885,12 @@ tr1064:
 //line lyx/lexer.rl:546
  lex.act = 346;
 	goto st19
-tr1066:
+tr1065:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:543
- lex.act = 343;
+//line lyx/lexer.rl:547
+ lex.act = 347;
 	goto st19
 tr1067:
 //line NONE:1
@@ -6900,168 +6899,168 @@ tr1067:
 //line lyx/lexer.rl:544
  lex.act = 344;
 	goto st19
-tr1073:
+tr1068:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:547
- lex.act = 347;
+//line lyx/lexer.rl:545
+ lex.act = 345;
 	goto st19
-tr1081:
+tr1074:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:548
  lex.act = 348;
 	goto st19
-tr1088:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:400
- lex.act = 204;
-	goto st19
-tr1090:
+tr1082:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:549
  lex.act = 349;
 	goto st19
-tr1093:
+tr1089:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:400
+ lex.act = 204;
+	goto st19
+tr1091:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:550
+ lex.act = 350;
+	goto st19
+tr1094:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:276
  lex.act = 105;
 	goto st19
-tr1096:
+tr1097:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:334
  lex.act = 151;
 	goto st19
-tr1102:
+tr1103:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:273
  lex.act = 102;
 	goto st19
-tr1103:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:551
- lex.act = 351;
-	goto st19
-tr1107:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:177
- lex.act = 21;
-	goto st19
-tr1122:
+tr1104:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:552
  lex.act = 352;
 	goto st19
-tr1128:
+tr1108:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:177
+ lex.act = 21;
+	goto st19
+tr1123:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:553
+ lex.act = 353;
+	goto st19
+tr1129:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:265
  lex.act = 95;
 	goto st19
-tr1130:
+tr1131:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:223
  lex.act = 58;
 	goto st19
-tr1131:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:554
- lex.act = 354;
-	goto st19
-tr1134:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:377
- lex.act = 184;
-	goto st19
-tr1141:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:209
- lex.act = 45;
-	goto st19
-tr1146:
+tr1132:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:555
  lex.act = 355;
 	goto st19
-tr1151:
+tr1135:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:377
+ lex.act = 184;
+	goto st19
+tr1142:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:209
+ lex.act = 45;
+	goto st19
+tr1147:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:556
+ lex.act = 356;
+	goto st19
+tr1152:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:243
  lex.act = 78;
 	goto st19
-tr1157:
+tr1158:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:278
  lex.act = 107;
 	goto st19
-tr1161:
+tr1162:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:557
- lex.act = 357;
+//line lyx/lexer.rl:558
+ lex.act = 358;
 	goto st19
-tr1165:
+tr1166:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:321
  lex.act = 140;
 	goto st19
-tr1173:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:560
- lex.act = 360;
-	goto st19
 tr1174:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:559
- lex.act = 359;
-	goto st19
-tr1179:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:561
  lex.act = 361;
 	goto st19
-tr1182:
+tr1175:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:560
+ lex.act = 360;
+	goto st19
+tr1180:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -7075,56 +7074,56 @@ tr1183:
 //line lyx/lexer.rl:563
  lex.act = 363;
 	goto st19
-tr1198:
+tr1184:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:564
  lex.act = 364;
 	goto st19
-tr1202:
+tr1199:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:565
  lex.act = 365;
 	goto st19
-tr1204:
+tr1203:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:566
  lex.act = 366;
 	goto st19
-tr1208:
+tr1205:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:567
  lex.act = 367;
 	goto st19
-tr1211:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:408
- lex.act = 210;
-	goto st19
-tr1216:
+tr1209:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:568
  lex.act = 368;
 	goto st19
-tr1219:
+tr1212:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:408
+ lex.act = 210;
+	goto st19
+tr1217:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:569
  lex.act = 369;
 	goto st19
-tr1225:
+tr1220:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -7135,458 +7134,458 @@ tr1226:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:312
- lex.act = 132;
-	goto st19
-tr1231:
-//line NONE:1
- lex.te = ( lex.p)+1
-
 //line lyx/lexer.rl:571
  lex.act = 371;
 	goto st19
-tr1236:
+tr1227:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:312
+ lex.act = 132;
+	goto st19
+tr1232:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:572
  lex.act = 372;
 	goto st19
-tr1248:
+tr1237:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:573
  lex.act = 373;
 	goto st19
-tr1252:
+tr1249:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:574
  lex.act = 374;
 	goto st19
-tr1257:
+tr1253:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:575
  lex.act = 375;
 	goto st19
-tr1261:
+tr1258:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:576
  lex.act = 376;
 	goto st19
-tr1267:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:230
- lex.act = 65;
-	goto st19
-tr1268:
+tr1262:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:577
  lex.act = 377;
 	goto st19
-tr1274:
+tr1268:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:230
+ lex.act = 65;
+	goto st19
+tr1269:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:578
  lex.act = 378;
 	goto st19
-tr1283:
+tr1275:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:579
  lex.act = 379;
 	goto st19
-tr1285:
+tr1284:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:580
  lex.act = 380;
 	goto st19
-tr1288:
+tr1286:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:581
+ lex.act = 381;
+	goto st19
+tr1289:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:363
  lex.act = 173;
 	goto st19
-tr1297:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:582
- lex.act = 382;
-	goto st19
-tr1301:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:360
- lex.act = 170;
-	goto st19
-tr1309:
+tr1298:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:583
  lex.act = 383;
 	goto st19
-tr1320:
+tr1302:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:376
- lex.act = 183;
+//line lyx/lexer.rl:360
+ lex.act = 170;
 	goto st19
-tr1321:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:172
- lex.act = 16;
-	goto st19
-tr1326:
+tr1310:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:584
  lex.act = 384;
 	goto st19
-tr1331:
+tr1321:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:376
+ lex.act = 183;
+	goto st19
+tr1322:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:172
+ lex.act = 16;
+	goto st19
+tr1327:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:585
  lex.act = 385;
 	goto st19
-tr1336:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:337
- lex.act = 153;
-	goto st19
-tr1346:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:236
- lex.act = 71;
-	goto st19
-tr1348:
+tr1332:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:586
  lex.act = 386;
 	goto st19
-tr1351:
+tr1337:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:337
+ lex.act = 153;
+	goto st19
+tr1347:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:236
+ lex.act = 71;
+	goto st19
+tr1349:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:587
  lex.act = 387;
 	goto st19
-tr1355:
+tr1352:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:589
- lex.act = 389;
+//line lyx/lexer.rl:588
+ lex.act = 388;
 	goto st19
-tr1361:
+tr1356:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:590
  lex.act = 390;
 	goto st19
-tr1364:
+tr1362:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:591
  lex.act = 391;
 	goto st19
-tr1367:
+tr1365:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:592
  lex.act = 392;
 	goto st19
-tr1375:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:384
- lex.act = 191;
-	goto st19
-tr1379:
+tr1368:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:593
  lex.act = 393;
 	goto st19
-tr1381:
+tr1376:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:384
+ lex.act = 191;
+	goto st19
+tr1380:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:594
  lex.act = 394;
 	goto st19
-tr1384:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:239
- lex.act = 74;
-	goto st19
-tr1388:
+tr1382:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:595
  lex.act = 395;
 	goto st19
-tr1391:
+tr1385:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:302
- lex.act = 126;
+//line lyx/lexer.rl:239
+ lex.act = 74;
 	goto st19
-tr1397:
+tr1389:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:596
  lex.act = 396;
 	goto st19
-tr1399:
+tr1392:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:302
+ lex.act = 126;
+	goto st19
+tr1398:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:597
+ lex.act = 397;
+	goto st19
+tr1400:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:256
  lex.act = 88;
 	goto st19
-tr1402:
+tr1403:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:252
  lex.act = 86;
 	goto st19
-tr1405:
+tr1406:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:319
  lex.act = 138;
 	goto st19
-tr1409:
+tr1410:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:229
  lex.act = 64;
 	goto st19
-tr1415:
+tr1416:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:390
  lex.act = 196;
 	goto st19
-tr1416:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:598
- lex.act = 398;
-	goto st19
-tr1422:
+tr1417:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:599
  lex.act = 399;
 	goto st19
-tr1424:
+tr1423:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:600
+ lex.act = 400;
+	goto st19
+tr1425:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:307
  lex.act = 129;
 	goto st19
-tr1426:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:601
- lex.act = 401;
-	goto st19
-tr1446:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:372
- lex.act = 179;
-	goto st19
-tr1452:
+tr1427:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:602
  lex.act = 402;
 	goto st19
-tr1457:
+tr1447:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:372
+ lex.act = 179;
+	goto st19
+tr1453:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:603
  lex.act = 403;
 	goto st19
-tr1460:
+tr1458:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:604
  lex.act = 404;
 	goto st19
-tr1470:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:338
- lex.act = 154;
-	goto st19
-tr1474:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:188
- lex.act = 30;
-	goto st19
-tr1478:
+tr1461:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:605
  lex.act = 405;
 	goto st19
-tr1481:
+tr1471:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:338
+ lex.act = 154;
+	goto st19
+tr1475:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:188
+ lex.act = 30;
+	goto st19
+tr1479:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:606
+ lex.act = 406;
+	goto st19
+tr1482:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:214
  lex.act = 49;
 	goto st19
-tr1488:
+tr1489:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:313
  lex.act = 133;
 	goto st19
-tr1498:
+tr1499:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:385
  lex.act = 192;
 	goto st19
-tr1500:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:607
- lex.act = 407;
-	goto st19
-tr1504:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:290
- lex.act = 117;
-	goto st19
-tr1507:
+tr1501:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:608
  lex.act = 408;
 	goto st19
+tr1505:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:290
+ lex.act = 117;
+	goto st19
 tr1508:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:167
- lex.act = 11;
-	goto st19
-tr1512:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:343
- lex.act = 158;
-	goto st19
-tr1513:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:240
- lex.act = 75;
-	goto st19
-tr1519:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:609
  lex.act = 409;
 	goto st19
-tr1521:
+tr1509:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:167
+ lex.act = 11;
+	goto st19
+tr1513:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:343
+ lex.act = 158;
+	goto st19
+tr1514:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:240
+ lex.act = 75;
+	goto st19
+tr1520:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:610
  lex.act = 410;
 	goto st19
-tr1523:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:335
- lex.act = 152;
-	goto st19
-tr1529:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:170
- lex.act = 14;
-	goto st19
-tr1535:
+tr1522:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:611
  lex.act = 411;
 	goto st19
-tr1537:
+tr1524:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:335
+ lex.act = 152;
+	goto st19
+tr1530:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:170
+ lex.act = 14;
+	goto st19
+tr1536:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -7600,14 +7599,14 @@ tr1538:
 //line lyx/lexer.rl:613
  lex.act = 413;
 	goto st19
-tr1548:
+tr1539:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:614
  lex.act = 414;
 	goto st19
-tr1554:
+tr1549:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -7618,43 +7617,43 @@ tr1555:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:387
- lex.act = 193;
-	goto st19
-tr1561:
-//line NONE:1
- lex.te = ( lex.p)+1
-
 //line lyx/lexer.rl:616
  lex.act = 416;
 	goto st19
-tr1566:
+tr1556:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:387
+ lex.act = 193;
+	goto st19
+tr1562:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:617
+ lex.act = 417;
+	goto st19
+tr1567:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:412
  lex.act = 213;
 	goto st19
-tr1569:
+tr1570:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:364
  lex.act = 174;
 	goto st19
-tr1571:
+tr1572:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:262
  lex.act = 93;
-	goto st19
-tr1576:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:617
- lex.act = 417;
 	goto st19
 tr1577:
 //line NONE:1
@@ -7663,518 +7662,525 @@ tr1577:
 //line lyx/lexer.rl:618
  lex.act = 418;
 	goto st19
-tr1580:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:620
- lex.act = 420;
-	goto st19
-tr1581:
+tr1578:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:619
  lex.act = 419;
 	goto st19
-tr1593:
+tr1581:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:621
  lex.act = 421;
 	goto st19
-tr1597:
+tr1582:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:620
+ lex.act = 420;
+	goto st19
+tr1594:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:622
  lex.act = 422;
 	goto st19
-tr1601:
+tr1598:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:623
  lex.act = 423;
 	goto st19
-tr1609:
+tr1602:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:624
  lex.act = 424;
 	goto st19
-tr1612:
+tr1610:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:625
  lex.act = 425;
 	goto st19
-tr1614:
+tr1613:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:626
  lex.act = 426;
 	goto st19
-tr1619:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:261
- lex.act = 92;
-	goto st19
-tr1633:
+tr1615:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:627
  lex.act = 427;
 	goto st19
-tr1636:
+tr1620:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:261
+ lex.act = 92;
+	goto st19
+tr1634:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:628
  lex.act = 428;
 	goto st19
-tr1645:
+tr1637:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:630
- lex.act = 430;
+//line lyx/lexer.rl:629
+ lex.act = 429;
 	goto st19
-tr1649:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:221
- lex.act = 56;
-	goto st19
-tr1650:
+tr1646:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:631
  lex.act = 431;
 	goto st19
-tr1652:
+tr1650:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:395
- lex.act = 200;
+//line lyx/lexer.rl:221
+ lex.act = 56;
 	goto st19
-tr1655:
+tr1651:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:632
  lex.act = 432;
 	goto st19
-tr1662:
+tr1653:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:200
- lex.act = 38;
+//line lyx/lexer.rl:395
+ lex.act = 200;
 	goto st19
-tr1672:
+tr1656:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:633
  lex.act = 433;
 	goto st19
-tr1680:
+tr1663:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:375
- lex.act = 182;
+//line lyx/lexer.rl:200
+ lex.act = 38;
 	goto st19
-tr1683:
+tr1673:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:634
  lex.act = 434;
 	goto st19
-tr1685:
+tr1681:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:375
+ lex.act = 182;
+	goto st19
+tr1684:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:635
  lex.act = 435;
 	goto st19
-tr1687:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:637
- lex.act = 437;
-	goto st19
-tr1690:
+tr1686:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:636
  lex.act = 436;
 	goto st19
-tr1691:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:280
- lex.act = 109;
-	goto st19
-tr1697:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:224
- lex.act = 59;
-	goto st19
-tr1700:
+tr1688:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:638
  lex.act = 438;
 	goto st19
-tr1704:
+tr1691:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:637
+ lex.act = 437;
+	goto st19
+tr1692:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:280
+ lex.act = 109;
+	goto st19
+tr1698:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:224
+ lex.act = 59;
+	goto st19
+tr1701:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:639
  lex.act = 439;
 	goto st19
-tr1713:
+tr1705:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:640
  lex.act = 440;
 	goto st19
-tr1726:
+tr1714:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:641
  lex.act = 441;
 	goto st19
-tr1734:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:382
- lex.act = 189;
-	goto st19
-tr1742:
+tr1727:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:642
  lex.act = 442;
 	goto st19
-tr1745:
+tr1735:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:403
- lex.act = 206;
+//line lyx/lexer.rl:382
+ lex.act = 189;
 	goto st19
-tr1747:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:231
- lex.act = 66;
-	goto st19
-tr1751:
+tr1743:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:643
  lex.act = 443;
 	goto st19
-tr1757:
+tr1746:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:403
+ lex.act = 206;
+	goto st19
+tr1748:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:231
+ lex.act = 66;
+	goto st19
+tr1752:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:644
  lex.act = 444;
 	goto st19
-tr1761:
+tr1758:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:645
  lex.act = 445;
 	goto st19
-tr1763:
+tr1762:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:646
  lex.act = 446;
 	goto st19
-tr1767:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:218
- lex.act = 53;
-	goto st19
-tr1770:
+tr1764:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:647
  lex.act = 447;
 	goto st19
-tr1772:
+tr1768:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:345
- lex.act = 159;
+//line lyx/lexer.rl:218
+ lex.act = 53;
 	goto st19
-tr1782:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:347
- lex.act = 160;
-	goto st19
-tr1789:
+tr1771:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:648
  lex.act = 448;
 	goto st19
-tr1791:
+tr1773:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:345
+ lex.act = 159;
+	goto st19
+tr1783:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:347
+ lex.act = 160;
+	goto st19
+tr1790:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:649
  lex.act = 449;
 	goto st19
-tr1794:
+tr1792:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:650
+ lex.act = 450;
+	goto st19
+tr1795:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:217
  lex.act = 52;
 	goto st19
-tr1800:
+tr1801:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:193
  lex.act = 33;
 	goto st19
-tr1804:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:652
- lex.act = 452;
-	goto st19
-tr1807:
+tr1805:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:653
  lex.act = 453;
 	goto st19
-tr1813:
+tr1808:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:654
  lex.act = 454;
 	goto st19
-tr1816:
+tr1814:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:655
  lex.act = 455;
 	goto st19
-tr1820:
+tr1817:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:656
  lex.act = 456;
 	goto st19
-tr1826:
+tr1821:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:658
- lex.act = 458;
+//line lyx/lexer.rl:657
+ lex.act = 457;
 	goto st19
-tr1833:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:394
- lex.act = 199;
-	goto st19
-tr1835:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:242
- lex.act = 77;
-	goto st19
-tr1842:
+tr1827:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:659
  lex.act = 459;
 	goto st19
-tr1847:
+tr1834:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:394
+ lex.act = 199;
+	goto st19
+tr1836:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:242
+ lex.act = 77;
+	goto st19
+tr1843:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:660
  lex.act = 460;
 	goto st19
-tr1852:
+tr1848:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:661
  lex.act = 461;
 	goto st19
-tr1854:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:198
- lex.act = 36;
-	goto st19
-tr1856:
+tr1853:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:662
  lex.act = 462;
 	goto st19
-tr1862:
+tr1855:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:198
+ lex.act = 36;
+	goto st19
+tr1857:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:663
  lex.act = 463;
 	goto st19
-tr1864:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:378
- lex.act = 185;
-	goto st19
-tr1885:
+tr1863:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:664
  lex.act = 464;
 	goto st19
-tr1890:
+tr1865:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:378
+ lex.act = 185;
+	goto st19
+tr1886:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:665
  lex.act = 465;
 	goto st19
-tr1897:
+tr1891:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:666
  lex.act = 466;
 	goto st19
-tr1901:
+tr1898:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:667
  lex.act = 467;
 	goto st19
-tr1906:
+tr1902:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:668
  lex.act = 468;
 	goto st19
-tr1915:
+tr1907:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:669
  lex.act = 469;
 	goto st19
-tr1917:
-//line NONE:1
- lex.te = ( lex.p)+1
-
-//line lyx/lexer.rl:671
- lex.act = 471;
-	goto st19
-tr1920:
+tr1916:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:670
  lex.act = 470;
 	goto st19
-tr1923:
+tr1918:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:672
  lex.act = 472;
 	goto st19
-tr1931:
+tr1921:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:671
+ lex.act = 471;
+	goto st19
+tr1924:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:673
  lex.act = 473;
 	goto st19
-tr1935:
+tr1932:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:674
  lex.act = 474;
 	goto st19
-tr1938:
+tr1936:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:676
- lex.act = 476;
+//line lyx/lexer.rl:675
+ lex.act = 475;
 	goto st19
 tr1939:
+//line NONE:1
+ lex.te = ( lex.p)+1
+
+//line lyx/lexer.rl:677
+ lex.act = 477;
+	goto st19
+tr1940:
 //line NONE:1
  lex.te = ( lex.p)+1
 
 //line lyx/lexer.rl:183
  lex.act = 25;
 	goto st19
-tr1942:
+tr1943:
 //line NONE:1
  lex.te = ( lex.p)+1
 
@@ -8186,7 +8192,7 @@ tr1942:
 			goto _test_eof19
 		}
 	st_case_19:
-//line lyx/lexer.go:8182
+//line lyx/lexer.go:8188
 		switch  lex.data[( lex.p)] {
 		case 36:
 			goto tr64
@@ -8231,15 +8237,15 @@ tr32:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:696
- lex.act = 493;
+//line lyx/lexer.rl:697
+ lex.act = 494;
 	goto st22
 	st22:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof22
 		}
 	st_case_22:
-//line lyx/lexer.go:8235
+//line lyx/lexer.go:8241
 		switch  lex.data[( lex.p)] {
 		case 33:
 			goto tr1
@@ -8279,15 +8285,15 @@ tr34:
 //line NONE:1
  lex.te = ( lex.p)+1
 
-//line lyx/lexer.rl:697
- lex.act = 494;
+//line lyx/lexer.rl:698
+ lex.act = 495;
 	goto st23
 	st23:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof23
 		}
 	st_case_23:
-//line lyx/lexer.go:8283
+//line lyx/lexer.go:8289
 		switch  lex.data[( lex.p)] {
 		case 33:
 			goto tr1
@@ -16188,7 +16194,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr83
+		goto tr436
 	st295:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof295
@@ -16282,11 +16288,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr440
+			goto tr441
 		case 95:
 			goto tr64
 		case 114:
-			goto tr440
+			goto tr441
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -16338,11 +16344,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr442
+			goto tr443
 		case 95:
 			goto tr64
 		case 114:
-			goto tr442
+			goto tr443
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -16422,11 +16428,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr445
+			goto tr446
 		case 95:
 			goto tr64
 		case 101:
-			goto tr445
+			goto tr446
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -16496,13 +16502,13 @@ tr34:
 		case 84:
 			goto st306
 		case 89:
-			goto tr452
+			goto tr453
 		case 95:
 			goto tr64
 		case 116:
 			goto st306
 		case 121:
-			goto tr452
+			goto tr453
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -16572,7 +16578,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr454
+		goto tr455
 	st308:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof308
@@ -16638,11 +16644,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr458
+			goto tr459
 		case 95:
 			goto tr64
 		case 101:
-			goto tr458
+			goto tr459
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -16886,11 +16892,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr472
+			goto tr473
 		case 95:
 			goto tr64
 		case 101:
-			goto tr472
+			goto tr473
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -16936,7 +16942,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr473
+		goto tr474
 	st320:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof320
@@ -17002,11 +17008,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr478
+			goto tr479
 		case 95:
 			goto tr64
 		case 108:
-			goto tr478
+			goto tr479
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17086,11 +17092,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr481
+			goto tr482
 		case 95:
 			goto tr64
 		case 101:
-			goto tr481
+			goto tr482
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17234,11 +17240,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr489
+			goto tr490
 		case 95:
 			goto tr64
 		case 115:
-			goto tr489
+			goto tr490
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17252,7 +17258,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr488
+		goto tr489
 	st331:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof331
@@ -17406,11 +17412,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr496
+			goto tr497
 		case 95:
 			goto tr64
 		case 101:
-			goto tr496
+			goto tr497
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17434,11 +17440,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr497
+			goto tr498
 		case 95:
 			goto tr64
 		case 100:
-			goto tr497
+			goto tr498
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17518,11 +17524,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr500
+			goto tr501
 		case 95:
 			goto tr64
 		case 114:
-			goto tr500
+			goto tr501
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17606,11 +17612,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr504
+			goto tr505
 		case 95:
 			goto tr64
 		case 101:
-			goto tr504
+			goto tr505
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17774,11 +17780,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr511
+			goto tr512
 		case 95:
 			goto tr64
 		case 115:
-			goto tr511
+			goto tr512
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17792,7 +17798,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr510
+		goto tr511
 	st350:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof350
@@ -17890,11 +17896,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr516
+			goto tr517
 		case 95:
 			goto tr64
 		case 115:
-			goto tr516
+			goto tr517
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17918,11 +17924,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 72:
-			goto tr517
+			goto tr518
 		case 95:
 			goto tr64
 		case 104:
-			goto tr517
+			goto tr518
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -17946,11 +17952,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 67:
-			goto tr518
+			goto tr519
 		case 95:
 			goto tr64
 		case 99:
-			goto tr518
+			goto tr519
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18030,11 +18036,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 72:
-			goto tr521
+			goto tr522
 		case 95:
 			goto tr64
 		case 104:
-			goto tr521
+			goto tr522
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18258,11 +18264,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr530
+			goto tr531
 		case 95:
 			goto tr64
 		case 121:
-			goto tr530
+			goto tr531
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18378,11 +18384,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr536
+			goto tr537
 		case 95:
 			goto tr64
 		case 101:
-			goto tr536
+			goto tr537
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18462,11 +18468,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr539
+			goto tr540
 		case 95:
 			goto tr64
 		case 100:
-			goto tr539
+			goto tr540
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18574,11 +18580,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr543
+			goto tr544
 		case 95:
 			goto tr64
 		case 116:
-			goto tr543
+			goto tr544
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18628,7 +18634,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr544
+		goto tr545
 	st379:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof379
@@ -18750,11 +18756,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr552
+			goto tr553
 		case 95:
 			goto tr64
 		case 116:
-			goto tr552
+			goto tr553
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18834,11 +18840,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr555
+			goto tr556
 		case 95:
 			goto tr64
 		case 110:
-			goto tr555
+			goto tr556
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18918,11 +18924,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr558
+			goto tr559
 		case 95:
 			goto tr64
 		case 101:
-			goto tr558
+			goto tr559
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -18974,11 +18980,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 80:
-			goto tr560
+			goto tr561
 		case 95:
 			goto tr64
 		case 112:
-			goto tr560
+			goto tr561
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19078,11 +19084,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 72:
-			goto tr568
+			goto tr569
 		case 95:
 			goto tr64
 		case 104:
-			goto tr568
+			goto tr569
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19134,11 +19140,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr570
+			goto tr571
 		case 95:
 			goto tr64
 		case 101:
-			goto tr570
+			goto tr571
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19166,7 +19172,7 @@ tr34:
 		case 67:
 			goto st401
 		case 68:
-			goto tr573
+			goto tr574
 		case 85:
 			goto st411
 		case 95:
@@ -19176,7 +19182,7 @@ tr34:
 		case 99:
 			goto st401
 		case 100:
-			goto tr573
+			goto tr574
 		case 117:
 			goto st411
 		}
@@ -19258,11 +19264,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr577
+			goto tr578
 		case 95:
 			goto tr64
 		case 101:
-			goto tr577
+			goto tr578
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19402,11 +19408,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr583
+			goto tr584
 		case 95:
 			goto tr64
 		case 103:
-			goto tr583
+			goto tr584
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19542,11 +19548,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr588
+			goto tr589
 		case 95:
 			goto tr64
 		case 100:
-			goto tr588
+			goto tr589
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19570,11 +19576,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 77:
-			goto tr589
+			goto tr590
 		case 95:
 			goto tr64
 		case 109:
-			goto tr589
+			goto tr590
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19682,11 +19688,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr593
+			goto tr594
 		case 95:
 			goto tr64
 		case 101:
-			goto tr593
+			goto tr594
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19766,11 +19772,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr596
+			goto tr597
 		case 95:
 			goto tr64
 		case 116:
-			goto tr596
+			goto tr597
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19898,11 +19904,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr605
+			goto tr606
 		case 95:
 			goto tr64
 		case 116:
-			goto tr605
+			goto tr606
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -19986,13 +19992,13 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr609
+			goto tr610
 		case 73:
 			goto st426
 		case 95:
 			goto tr64
 		case 101:
-			goto tr609
+			goto tr610
 		case 105:
 			goto st426
 		}
@@ -20046,11 +20052,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr612
+			goto tr613
 		case 95:
 			goto tr64
 		case 103:
-			goto tr612
+			goto tr613
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20130,11 +20136,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr615
+			goto tr616
 		case 95:
 			goto tr64
 		case 101:
-			goto tr615
+			goto tr616
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20242,11 +20248,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr619
+			goto tr620
 		case 95:
 			goto tr64
 		case 101:
-			goto tr619
+			goto tr620
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20326,11 +20332,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr622
+			goto tr623
 		case 95:
 			goto tr64
 		case 115:
-			goto tr622
+			goto tr623
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20442,11 +20448,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr627
+			goto tr628
 		case 95:
 			goto tr64
 		case 110:
-			goto tr627
+			goto tr628
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20610,11 +20616,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr633
+			goto tr634
 		case 95:
 			goto tr64
 		case 110:
-			goto tr633
+			goto tr634
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20786,11 +20792,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr641
+			goto tr642
 		case 95:
 			goto tr64
 		case 110:
-			goto tr641
+			goto tr642
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20870,11 +20876,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr644
+			goto tr645
 		case 95:
 			goto tr64
 		case 108:
-			goto tr644
+			goto tr645
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -20954,11 +20960,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr647
+			goto tr648
 		case 95:
 			goto tr64
 		case 116:
-			goto tr647
+			goto tr648
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21094,11 +21100,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr658
+			goto tr659
 		case 95:
 			goto tr64
 		case 101:
-			goto tr658
+			goto tr659
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21178,11 +21184,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr661
+			goto tr662
 		case 95:
 			goto tr64
 		case 121:
-			goto tr661
+			goto tr662
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21262,11 +21268,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 72:
-			goto tr664
+			goto tr665
 		case 95:
 			goto tr64
 		case 104:
-			goto tr664
+			goto tr665
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21382,11 +21388,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr670
+			goto tr671
 		case 95:
 			goto tr64
 		case 114:
-			goto tr670
+			goto tr671
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21522,11 +21528,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr675
+			goto tr676
 		case 95:
 			goto tr64
 		case 101:
-			goto tr675
+			goto tr676
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21578,11 +21584,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr677
+			goto tr678
 		case 95:
 			goto tr64
 		case 116:
-			goto tr677
+			goto tr678
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21662,11 +21668,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr680
+			goto tr681
 		case 95:
 			goto tr64
 		case 116:
-			goto tr680
+			goto tr681
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21862,11 +21868,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr688
+			goto tr689
 		case 95:
 			goto tr64
 		case 103:
-			goto tr688
+			goto tr689
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -21920,7 +21926,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr689
+		goto tr690
 	st492:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof492
@@ -21930,11 +21936,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr694
+			goto tr695
 		case 95:
 			goto tr64
 		case 101:
-			goto tr694
+			goto tr695
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22014,11 +22020,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr697
+			goto tr698
 		case 95:
 			goto tr64
 		case 110:
-			goto tr697
+			goto tr698
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22070,11 +22076,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr699
+			goto tr700
 		case 95:
 			goto tr64
 		case 116:
-			goto tr699
+			goto tr700
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22154,11 +22160,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr702
+			goto tr703
 		case 95:
 			goto tr64
 		case 100:
-			goto tr702
+			goto tr703
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22270,11 +22276,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr707
+			goto tr708
 		case 95:
 			goto tr64
 		case 101:
-			goto tr707
+			goto tr708
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22298,11 +22304,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 77:
-			goto tr708
+			goto tr709
 		case 95:
 			goto tr64
 		case 109:
-			goto tr708
+			goto tr709
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22358,11 +22364,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr711
+			goto tr712
 		case 95:
 			goto tr64
 		case 108:
-			goto tr711
+			goto tr712
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22526,11 +22532,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr718
+			goto tr719
 		case 95:
 			goto tr64
 		case 115:
-			goto tr718
+			goto tr719
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22544,7 +22550,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr717
+		goto tr718
 	st514:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof514
@@ -22758,11 +22764,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr728
+			goto tr729
 		case 95:
 			goto tr64
 		case 100:
-			goto tr728
+			goto tr729
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -22870,11 +22876,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr732
+			goto tr733
 		case 95:
 			goto tr64
 		case 108:
-			goto tr732
+			goto tr733
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23008,7 +23014,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr738
+		goto tr739
 	st530:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof530
@@ -23018,11 +23024,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr740
+			goto tr741
 		case 95:
 			goto tr64
 		case 100:
-			goto tr740
+			goto tr741
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23158,11 +23164,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr745
+			goto tr746
 		case 95:
 			goto tr64
 		case 116:
-			goto tr745
+			goto tr746
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23244,13 +23250,13 @@ tr34:
 		case 73:
 			goto st539
 		case 83:
-			goto tr750
+			goto tr751
 		case 95:
 			goto tr64
 		case 105:
 			goto st539
 		case 115:
-			goto tr750
+			goto tr751
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23264,7 +23270,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr748
+		goto tr749
 	st539:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof539
@@ -23302,11 +23308,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr752
+			goto tr753
 		case 95:
 			goto tr64
 		case 103:
-			goto tr752
+			goto tr753
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23482,11 +23488,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr761
+			goto tr762
 		case 95:
 			goto tr64
 		case 114:
-			goto tr761
+			goto tr762
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23566,11 +23572,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr764
+			goto tr765
 		case 95:
 			goto tr64
 		case 103:
-			goto tr764
+			goto tr765
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23678,11 +23684,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr768
+			goto tr769
 		case 95:
 			goto tr64
 		case 114:
-			goto tr768
+			goto tr769
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23738,11 +23744,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr771
+			goto tr772
 		case 95:
 			goto tr64
 		case 100:
-			goto tr771
+			goto tr772
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23766,11 +23772,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr772
+			goto tr773
 		case 95:
 			goto tr64
 		case 114:
-			goto tr772
+			goto tr773
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -23796,7 +23802,7 @@ tr34:
 		case 68:
 			goto st558
 		case 70:
-			goto tr774
+			goto tr775
 		case 76:
 			goto st564
 		case 77:
@@ -23810,7 +23816,7 @@ tr34:
 		case 100:
 			goto st558
 		case 102:
-			goto tr774
+			goto tr775
 		case 108:
 			goto st564
 		case 109:
@@ -23982,11 +23988,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr784
+			goto tr785
 		case 95:
 			goto tr64
 		case 121:
-			goto tr784
+			goto tr785
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -24066,11 +24072,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr787
+			goto tr788
 		case 95:
 			goto tr64
 		case 101:
-			goto tr787
+			goto tr788
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -24270,11 +24276,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr796
+			goto tr797
 		case 95:
 			goto tr64
 		case 101:
-			goto tr796
+			goto tr797
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -24410,11 +24416,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr801
+			goto tr802
 		case 95:
 			goto tr64
 		case 101:
-			goto tr801
+			goto tr802
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -24554,11 +24560,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr807
+			goto tr808
 		case 95:
 			goto tr64
 		case 116:
-			goto tr807
+			goto tr808
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -24610,11 +24616,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr809
+			goto tr810
 		case 95:
 			goto tr64
 		case 116:
-			goto tr809
+			goto tr810
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -24696,7 +24702,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr810
+		goto tr811
 	st587:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof587
@@ -24794,13 +24800,13 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr826
+			goto tr827
 		case 73:
 			goto st591
 		case 95:
 			goto tr64
 		case 101:
-			goto tr826
+			goto tr827
 		case 105:
 			goto st591
 		}
@@ -24854,11 +24860,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr829
+			goto tr830
 		case 95:
 			goto tr64
 		case 103:
-			goto tr829
+			goto tr830
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -24994,11 +25000,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr834
+			goto tr835
 		case 95:
 			goto tr64
 		case 116:
-			goto tr834
+			goto tr835
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25082,11 +25088,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr838
+			goto tr839
 		case 95:
 			goto tr64
 		case 116:
-			goto tr838
+			goto tr839
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25128,7 +25134,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr839
+		goto tr840
 	st602:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof602
@@ -25138,11 +25144,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr841
+			goto tr842
 		case 95:
 			goto tr64
 		case 115:
-			goto tr841
+			goto tr842
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25278,11 +25284,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr847
+			goto tr848
 		case 95:
 			goto tr64
 		case 115:
-			goto tr847
+			goto tr848
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25296,7 +25302,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr846
+		goto tr847
 	st608:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof608
@@ -25446,11 +25452,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr853
+			goto tr854
 		case 95:
 			goto tr64
 		case 121:
-			goto tr853
+			goto tr854
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25530,11 +25536,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr856
+			goto tr857
 		case 95:
 			goto tr64
 		case 101:
-			goto tr856
+			goto tr857
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25586,11 +25592,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr858
+			goto tr859
 		case 95:
 			goto tr64
 		case 114:
-			goto tr858
+			goto tr859
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25642,11 +25648,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr860
+			goto tr861
 		case 95:
 			goto tr64
 		case 116:
-			goto tr860
+			goto tr861
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25698,11 +25704,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr862
+			goto tr863
 		case 95:
 			goto tr64
 		case 116:
-			goto tr862
+			goto tr863
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25930,11 +25936,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr872
+			goto tr873
 		case 95:
 			goto tr64
 		case 101:
-			goto tr872
+			goto tr873
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -25958,11 +25964,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr873
+			goto tr874
 		case 95:
 			goto tr64
 		case 116:
-			goto tr873
+			goto tr874
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26042,11 +26048,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr876
+			goto tr877
 		case 95:
 			goto tr64
 		case 100:
-			goto tr876
+			goto tr877
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26072,13 +26078,13 @@ tr34:
 		case 69:
 			goto st636
 		case 79:
-			goto tr879
+			goto tr880
 		case 95:
 			goto tr64
 		case 101:
 			goto st636
 		case 111:
-			goto tr879
+			goto tr880
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26092,7 +26098,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr877
+		goto tr878
 	st636:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof636
@@ -26162,11 +26168,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr883
+			goto tr884
 		case 95:
 			goto tr64
 		case 114:
-			goto tr883
+			goto tr884
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26278,11 +26284,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr888
+			goto tr889
 		case 95:
 			goto tr64
 		case 116:
-			goto tr888
+			goto tr889
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26334,11 +26340,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr890
+			goto tr891
 		case 95:
 			goto tr64
 		case 108:
-			goto tr890
+			goto tr891
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26446,11 +26452,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr894
+			goto tr895
 		case 95:
 			goto tr64
 		case 114:
-			goto tr894
+			goto tr895
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26496,7 +26502,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr895
+		goto tr896
 	st650:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof650
@@ -26562,11 +26568,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr900
+			goto tr901
 		case 95:
 			goto tr64
 		case 108:
-			goto tr900
+			goto tr901
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26730,11 +26736,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr906
+			goto tr907
 		case 95:
 			goto tr64
 		case 110:
-			goto tr906
+			goto tr907
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26818,11 +26824,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr910
+			goto tr911
 		case 95:
 			goto tr64
 		case 110:
-			goto tr910
+			goto tr911
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26874,11 +26880,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr912
+			goto tr913
 		case 95:
 			goto tr64
 		case 110:
-			goto tr912
+			goto tr913
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26958,11 +26964,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr916
+			goto tr917
 		case 95:
 			goto tr64
 		case 115:
-			goto tr916
+			goto tr917
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -26976,7 +26982,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr915
+		goto tr916
 	st667:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof667
@@ -27098,11 +27104,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr927
+			goto tr928
 		case 95:
 			goto tr64
 		case 108:
-			goto tr927
+			goto tr928
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27238,11 +27244,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr932
+			goto tr933
 		case 95:
 			goto tr64
 		case 101:
-			goto tr932
+			goto tr933
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27294,11 +27300,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr934
+			goto tr935
 		case 95:
 			goto tr64
 		case 101:
-			goto tr934
+			goto tr935
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27322,11 +27328,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr935
+			goto tr936
 		case 95:
 			goto tr64
 		case 116:
-			goto tr935
+			goto tr936
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27434,11 +27440,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr939
+			goto tr940
 		case 95:
 			goto tr64
 		case 108:
-			goto tr939
+			goto tr940
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27590,11 +27596,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr948
+			goto tr949
 		case 95:
 			goto tr64
 		case 103:
-			goto tr948
+			goto tr949
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27730,11 +27736,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 70:
-			goto tr953
+			goto tr954
 		case 95:
 			goto tr64
 		case 102:
-			goto tr953
+			goto tr954
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27758,11 +27764,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr954
+			goto tr955
 		case 95:
 			goto tr64
 		case 116:
-			goto tr954
+			goto tr955
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27786,11 +27792,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr955
+			goto tr956
 		case 95:
 			goto tr64
 		case 116:
-			goto tr955
+			goto tr956
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27842,11 +27848,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr957
+			goto tr958
 		case 95:
 			goto tr64
 		case 108:
-			goto tr957
+			goto tr958
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27906,11 +27912,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr961
+			goto tr962
 		case 95:
 			goto tr64
 		case 101:
-			goto tr961
+			goto tr962
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -27962,11 +27968,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr963
+			goto tr964
 		case 95:
 			goto tr64
 		case 116:
-			goto tr963
+			goto tr964
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28046,11 +28052,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr966
+			goto tr967
 		case 95:
 			goto tr64
 		case 110:
-			goto tr966
+			goto tr967
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28110,11 +28116,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr970
+			goto tr971
 		case 95:
 			goto tr64
 		case 100:
-			goto tr970
+			goto tr971
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28170,13 +28176,13 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr973
+			goto tr974
 		case 84:
 			goto st708
 		case 95:
 			goto tr64
 		case 108:
-			goto tr973
+			goto tr974
 		case 116:
 			goto st708
 		}
@@ -28258,11 +28264,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr977
+			goto tr978
 		case 95:
 			goto tr64
 		case 110:
-			goto tr977
+			goto tr978
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28304,7 +28310,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr978
+		goto tr979
 	st712:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof712
@@ -28314,11 +28320,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr980
+			goto tr981
 		case 95:
 			goto tr64
 		case 100:
-			goto tr980
+			goto tr981
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28398,11 +28404,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr983
+			goto tr984
 		case 95:
 			goto tr64
 		case 100:
-			goto tr983
+			goto tr984
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28586,11 +28592,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr994
+			goto tr995
 		case 95:
 			goto tr64
 		case 103:
-			goto tr994
+			goto tr995
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28692,7 +28698,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr998
+		goto tr999
 	st725:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof725
@@ -28702,11 +28708,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1000
+			goto tr1001
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1000
+			goto tr1001
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -28926,11 +28932,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1008
+			goto tr1009
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1008
+			goto tr1009
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29066,11 +29072,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1013
+			goto tr1014
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1013
+			goto tr1014
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29154,11 +29160,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1017
+			goto tr1018
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1017
+			goto tr1018
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29238,11 +29244,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1020
+			goto tr1021
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1020
+			goto tr1021
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29354,11 +29360,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1025
+			goto tr1026
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1025
+			goto tr1026
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29466,11 +29472,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1029
+			goto tr1030
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1029
+			goto tr1030
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29530,11 +29536,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1033
+			goto tr1034
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1033
+			goto tr1034
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29586,11 +29592,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 72:
-			goto tr1035
+			goto tr1036
 		case 95:
 			goto tr64
 		case 104:
-			goto tr1035
+			goto tr1036
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29614,11 +29620,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1036
+			goto tr1037
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1036
+			goto tr1037
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29750,11 +29756,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1047
+			goto tr1048
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1047
+			goto tr1048
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29768,7 +29774,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1046
+		goto tr1047
 	st762:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof762
@@ -29894,11 +29900,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1053
+			goto tr1054
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1053
+			goto tr1054
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -29978,11 +29984,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1056
+			goto tr1057
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1056
+			goto tr1057
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30062,11 +30068,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1059
+			goto tr1060
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1059
+			goto tr1060
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30090,13 +30096,13 @@ tr34:
 		case 36:
 			goto tr64
 		case 87:
-			goto tr1060
+			goto tr1061
 		case 88:
 			goto st774
 		case 95:
 			goto tr64
 		case 119:
-			goto tr1060
+			goto tr1061
 		case 120:
 			goto st774
 		}
@@ -30122,11 +30128,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1062
+			goto tr1063
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1062
+			goto tr1063
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30150,17 +30156,17 @@ tr34:
 		case 36:
 			goto tr64
 		case 67:
-			goto tr1063
-		case 68:
 			goto tr1064
+		case 68:
+			goto tr1065
 		case 75:
 			goto st776
 		case 95:
 			goto tr64
 		case 99:
-			goto tr1063
-		case 100:
 			goto tr1064
+		case 100:
+			goto tr1065
 		case 107:
 			goto st776
 		}
@@ -30186,15 +30192,15 @@ tr34:
 		case 36:
 			goto tr64
 		case 67:
-			goto tr1066
-		case 68:
 			goto tr1067
+		case 68:
+			goto tr1068
 		case 95:
 			goto tr64
 		case 99:
-			goto tr1066
-		case 100:
 			goto tr1067
+		case 100:
+			goto tr1068
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30248,7 +30254,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1068
+		goto tr1069
 	st778:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof778
@@ -30258,11 +30264,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1073
+			goto tr1074
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1073
+			goto tr1074
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30454,11 +30460,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1081
+			goto tr1082
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1081
+			goto tr1082
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30472,7 +30478,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1080
+		goto tr1081
 	st786:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof786
@@ -30508,7 +30514,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1082
+		goto tr1083
 	st787:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof787
@@ -30574,11 +30580,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1088
+			goto tr1089
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1088
+			goto tr1089
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30630,11 +30636,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr1090
+			goto tr1091
 		case 95:
 			goto tr64
 		case 121:
-			goto tr1090
+			goto tr1091
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30714,11 +30720,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1093
+			goto tr1094
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1093
+			goto tr1094
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30798,11 +30804,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1096
+			goto tr1097
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1096
+			goto tr1097
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30888,13 +30894,13 @@ tr34:
 		case 73:
 			goto st801
 		case 83:
-			goto tr1102
+			goto tr1103
 		case 95:
 			goto tr64
 		case 105:
 			goto st801
 		case 115:
-			goto tr1102
+			goto tr1103
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -30908,7 +30914,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1100
+		goto tr1101
 	st801:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof801
@@ -30918,11 +30924,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 70:
-			goto tr1103
+			goto tr1104
 		case 95:
 			goto tr64
 		case 102:
-			goto tr1103
+			goto tr1104
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31030,11 +31036,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 67:
-			goto tr1107
+			goto tr1108
 		case 95:
 			goto tr64
 		case 99:
-			goto tr1107
+			goto tr1108
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31210,11 +31216,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1122
+			goto tr1123
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1122
+			goto tr1123
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31256,7 +31262,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1123
+		goto tr1124
 	st812:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof812
@@ -31284,7 +31290,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1125
+		goto tr1126
 	st813:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof813
@@ -31322,11 +31328,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1128
+			goto tr1129
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1128
+			goto tr1129
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31378,11 +31384,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1130
+			goto tr1131
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1130
+			goto tr1131
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31406,11 +31412,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1131
+			goto tr1132
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1131
+			goto tr1132
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31452,7 +31458,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1132
+		goto tr1133
 	st819:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof819
@@ -31462,11 +31468,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr1134
+			goto tr1135
 		case 95:
 			goto tr64
 		case 121:
-			goto tr1134
+			goto tr1135
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31634,11 +31640,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1141
+			goto tr1142
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1141
+			goto tr1142
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31746,11 +31752,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1146
+			goto tr1147
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1146
+			goto tr1147
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -31764,7 +31770,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1145
+		goto tr1146
 	st830:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof830
@@ -31792,7 +31798,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1147
+		goto tr1148
 	st831:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof831
@@ -31834,11 +31840,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1151
+			goto tr1152
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1151
+			goto tr1152
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32002,11 +32008,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr1157
+			goto tr1158
 		case 95:
 			goto tr64
 		case 121:
-			goto tr1157
+			goto tr1158
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32114,11 +32120,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1161
+			goto tr1162
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1161
+			goto tr1162
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32188,7 +32194,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1163
+		goto tr1164
 	st845:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof845
@@ -32198,11 +32204,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1165
+			goto tr1166
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1165
+			goto tr1166
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32304,7 +32310,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1168
+		goto tr1169
 	st849:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof849
@@ -32344,13 +32350,13 @@ tr34:
 		case 80:
 			goto st851
 		case 89:
-			goto tr1173
+			goto tr1174
 		case 95:
 			goto tr64
 		case 112:
 			goto st851
 		case 121:
-			goto tr1173
+			goto tr1174
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32374,11 +32380,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1174
+			goto tr1175
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1174
+			goto tr1175
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32514,11 +32520,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1179
+			goto tr1180
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1179
+			goto tr1180
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32598,15 +32604,15 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1182
-		case 82:
 			goto tr1183
+		case 82:
+			goto tr1184
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1182
-		case 114:
 			goto tr1183
+		case 114:
+			goto tr1184
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32830,11 +32836,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1198
+			goto tr1199
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1198
+			goto tr1199
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32942,11 +32948,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1202
+			goto tr1203
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1202
+			goto tr1203
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -32998,11 +33004,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1204
+			goto tr1205
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1204
+			goto tr1205
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33086,11 +33092,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1208
+			goto tr1209
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1208
+			goto tr1209
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33170,11 +33176,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1211
+			goto tr1212
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1211
+			goto tr1212
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33286,11 +33292,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1216
+			goto tr1217
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1216
+			goto tr1217
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33370,11 +33376,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1219
+			goto tr1220
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1219
+			goto tr1220
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33514,11 +33520,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1225
+			goto tr1226
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1225
+			goto tr1226
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33542,11 +33548,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1226
+			goto tr1227
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1226
+			goto tr1227
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33658,11 +33664,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr1231
+			goto tr1232
 		case 95:
 			goto tr64
 		case 121:
-			goto tr1231
+			goto tr1232
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -33798,11 +33804,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1236
+			goto tr1237
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1236
+			goto tr1237
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34014,11 +34020,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1248
+			goto tr1249
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1248
+			goto tr1249
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34126,11 +34132,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1252
+			goto tr1253
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1252
+			goto tr1253
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34238,11 +34244,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1257
+			goto tr1258
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1257
+			goto tr1258
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34256,7 +34262,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1256
+		goto tr1257
 	st916:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof916
@@ -34350,11 +34356,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1261
+			goto tr1262
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1261
+			goto tr1262
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34470,11 +34476,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr1267
+			goto tr1268
 		case 95:
 			goto tr64
 		case 121:
-			goto tr1267
+			goto tr1268
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34498,11 +34504,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1268
+			goto tr1269
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1268
+			goto tr1269
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34666,11 +34672,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1274
+			goto tr1275
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1274
+			goto tr1275
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34870,11 +34876,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1283
+			goto tr1284
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1283
+			goto tr1284
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34898,11 +34904,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1285
+			goto tr1286
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1285
+			goto tr1286
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -34916,7 +34922,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1284
+		goto tr1285
 	st939:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof939
@@ -34982,11 +34988,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 77:
-			goto tr1288
+			goto tr1289
 		case 95:
 			goto tr64
 		case 109:
-			goto tr1288
+			goto tr1289
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -35234,11 +35240,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1297
+			goto tr1298
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1297
+			goto tr1298
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -35346,11 +35352,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1301
+			goto tr1302
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1301
+			goto tr1302
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -35474,11 +35480,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1309
+			goto tr1310
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1309
+			goto tr1310
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -35566,17 +35572,17 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1320
-		case 76:
 			goto tr1321
+		case 76:
+			goto tr1322
 		case 83:
 			goto st961
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1320
-		case 108:
 			goto tr1321
+		case 108:
+			goto tr1322
 		case 115:
 			goto st961
 		}
@@ -35686,11 +35692,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1326
+			goto tr1327
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1326
+			goto tr1327
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -35802,11 +35808,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 75:
-			goto tr1331
+			goto tr1332
 		case 95:
 			goto tr64
 		case 107:
-			goto tr1331
+			goto tr1332
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -35942,11 +35948,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1336
+			goto tr1337
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1336
+			goto tr1337
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -35992,7 +35998,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1337
+		goto tr1338
 	st975:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof975
@@ -36146,11 +36152,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1346
+			goto tr1347
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1346
+			goto tr1347
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36202,11 +36208,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1348
+			goto tr1349
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1348
+			goto tr1349
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36286,11 +36292,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 72:
-			goto tr1351
+			goto tr1352
 		case 95:
 			goto tr64
 		case 104:
-			goto tr1351
+			goto tr1352
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36398,11 +36404,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 88:
-			goto tr1355
+			goto tr1356
 		case 95:
 			goto tr64
 		case 120:
-			goto tr1355
+			goto tr1356
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36542,11 +36548,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1361
+			goto tr1362
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1361
+			goto tr1362
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36626,11 +36632,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1364
+			goto tr1365
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1364
+			goto tr1365
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36710,11 +36716,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1367
+			goto tr1368
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1367
+			goto tr1368
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36910,11 +36916,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1375
+			goto tr1376
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1375
+			goto tr1376
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -36998,11 +37004,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1379
+			goto tr1380
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1379
+			goto tr1380
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37054,11 +37060,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 65:
-			goto tr1381
+			goto tr1382
 		case 95:
 			goto tr64
 		case 97:
-			goto tr1381
+			goto tr1382
 		}
 		switch {
 		case  lex.data[( lex.p)] < 66:
@@ -37114,11 +37120,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1384
+			goto tr1385
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1384
+			goto tr1385
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37202,11 +37208,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1388
+			goto tr1389
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1388
+			goto tr1389
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37286,11 +37292,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1391
+			goto tr1392
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1391
+			goto tr1392
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37400,13 +37406,13 @@ tr34:
 		case 73:
 			goto st1025
 		case 83:
-			goto tr1397
+			goto tr1398
 		case 95:
 			goto tr64
 		case 105:
 			goto st1025
 		case 115:
-			goto tr1397
+			goto tr1398
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37420,7 +37426,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1395
+		goto tr1396
 	st1025:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1025
@@ -37458,11 +37464,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1399
+			goto tr1400
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1399
+			goto tr1400
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37542,11 +37548,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1402
+			goto tr1403
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1402
+			goto tr1403
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37626,11 +37632,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1405
+			goto tr1406
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1405
+			goto tr1406
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37690,13 +37696,13 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1409
+			goto tr1410
 		case 76:
 			goto st1035
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1409
+			goto tr1410
 		case 108:
 			goto st1035
 		}
@@ -37810,11 +37816,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 75:
-			goto tr1415
+			goto tr1416
 		case 95:
 			goto tr64
 		case 107:
-			goto tr1415
+			goto tr1416
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37838,11 +37844,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 80:
-			goto tr1416
+			goto tr1417
 		case 95:
 			goto tr64
 		case 112:
-			goto tr1416
+			goto tr1417
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37978,11 +37984,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1422
+			goto tr1423
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1422
+			goto tr1423
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -37996,7 +38002,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1421
+		goto tr1422
 	st1045:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1045
@@ -38006,11 +38012,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1424
+			goto tr1425
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1424
+			goto tr1425
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38024,7 +38030,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1423
+		goto tr1424
 	st1046:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1046
@@ -38062,11 +38068,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1426
+			goto tr1427
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1426
+			goto tr1427
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38334,11 +38340,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1446
+			goto tr1447
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1446
+			goto tr1447
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38454,11 +38460,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1452
+			goto tr1453
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1452
+			goto tr1453
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38566,11 +38572,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1457
+			goto tr1458
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1457
+			goto tr1458
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38584,7 +38590,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1456
+		goto tr1457
 	st1064:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1064
@@ -38650,11 +38656,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1460
+			goto tr1461
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1460
+			goto tr1461
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38786,11 +38792,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 72:
-			goto tr1470
+			goto tr1471
 		case 95:
 			goto tr64
 		case 104:
-			goto tr1470
+			goto tr1471
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38874,11 +38880,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1474
+			goto tr1475
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1474
+			goto tr1475
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -38986,11 +38992,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr1478
+			goto tr1479
 		case 95:
 			goto tr64
 		case 121:
-			goto tr1478
+			goto tr1479
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39070,11 +39076,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1481
+			goto tr1482
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1481
+			goto tr1482
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39238,11 +39244,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1488
+			goto tr1489
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1488
+			goto tr1489
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39256,7 +39262,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1487
+		goto tr1488
 	st1087:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1087
@@ -39494,11 +39500,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1498
+			goto tr1499
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1498
+			goto tr1499
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39550,11 +39556,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1500
+			goto tr1501
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1500
+			goto tr1501
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39662,11 +39668,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1504
+			goto tr1505
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1504
+			goto tr1505
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39692,13 +39698,13 @@ tr34:
 		case 79:
 			goto st1103
 		case 83:
-			goto tr1507
+			goto tr1508
 		case 95:
 			goto tr64
 		case 111:
 			goto st1103
 		case 115:
-			goto tr1507
+			goto tr1508
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39712,7 +39718,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1505
+		goto tr1506
 	st1103:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1103
@@ -39722,11 +39728,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 70:
-			goto tr1508
+			goto tr1509
 		case 95:
 			goto tr64
 		case 102:
-			goto tr1508
+			goto tr1509
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39810,11 +39816,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1512
+			goto tr1513
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1512
+			goto tr1513
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39838,11 +39844,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 87:
-			goto tr1513
+			goto tr1514
 		case 95:
 			goto tr64
 		case 119:
-			goto tr1513
+			goto tr1514
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -39982,11 +39988,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1519
+			goto tr1520
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1519
+			goto tr1520
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40038,11 +40044,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1521
+			goto tr1522
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1521
+			goto tr1522
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40094,11 +40100,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 80:
-			goto tr1523
+			goto tr1524
 		case 95:
 			goto tr64
 		case 112:
-			goto tr1523
+			goto tr1524
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40262,11 +40268,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1529
+			goto tr1530
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1529
+			goto tr1530
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40430,11 +40436,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1535
+			goto tr1536
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1535
+			goto tr1536
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40486,11 +40492,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1537
+			goto tr1538
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1537
+			goto tr1538
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40514,11 +40520,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1538
+			goto tr1539
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1538
+			goto tr1539
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40650,11 +40656,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1548
+			goto tr1549
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1548
+			goto tr1549
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40818,11 +40824,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1554
+			goto tr1555
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1554
+			goto tr1555
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40846,11 +40852,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1555
+			goto tr1556
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1555
+			goto tr1556
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -40990,11 +40996,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1561
+			goto tr1562
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1561
+			goto tr1562
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41130,11 +41136,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1566
+			goto tr1567
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1566
+			goto tr1567
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41190,11 +41196,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1569
+			goto tr1570
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1569
+			goto tr1570
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41246,11 +41252,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1571
+			goto tr1572
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1571
+			goto tr1572
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41362,11 +41368,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1576
+			goto tr1577
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1576
+			goto tr1577
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41390,11 +41396,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1577
+			goto tr1578
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1577
+			goto tr1578
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41448,13 +41454,13 @@ tr34:
 		case 67:
 			goto st1164
 		case 80:
-			goto tr1580
+			goto tr1581
 		case 95:
 			goto tr64
 		case 99:
 			goto st1164
 		case 112:
-			goto tr1580
+			goto tr1581
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41478,11 +41484,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1581
+			goto tr1582
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1581
+			goto tr1582
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41766,11 +41772,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1593
+			goto tr1594
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1593
+			goto tr1594
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41878,11 +41884,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1597
+			goto tr1598
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1597
+			goto tr1598
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -41990,11 +41996,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1601
+			goto tr1602
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1601
+			goto tr1602
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -42190,11 +42196,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 67:
-			goto tr1609
+			goto tr1610
 		case 95:
 			goto tr64
 		case 99:
-			goto tr1609
+			goto tr1610
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -42250,11 +42256,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1612
+			goto tr1613
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1612
+			goto tr1613
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -42306,11 +42312,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 77:
-			goto tr1614
+			goto tr1615
 		case 95:
 			goto tr64
 		case 109:
-			goto tr1614
+			goto tr1615
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -42342,7 +42348,7 @@ tr34:
 		case 73:
 			goto st1220
 		case 79:
-			goto tr1619
+			goto tr1620
 		case 82:
 			goto st1228
 		case 89:
@@ -42358,7 +42364,7 @@ tr34:
 		case 105:
 			goto st1220
 		case 111:
-			goto tr1619
+			goto tr1620
 		case 114:
 			goto st1228
 		case 121:
@@ -42488,7 +42494,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1625
+		goto tr1626
 	st1199:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1199
@@ -42520,7 +42526,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1627
+		goto tr1628
 	st1200:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1200
@@ -42614,11 +42620,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1633
+			goto tr1634
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1633
+			goto tr1634
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -42698,11 +42704,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1636
+			goto tr1637
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1636
+			goto tr1637
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -42808,7 +42814,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1640
+		goto tr1641
 	st1210:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1210
@@ -42874,11 +42880,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1645
+			goto tr1646
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1645
+			goto tr1646
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -42986,11 +42992,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 89:
-			goto tr1649
+			goto tr1650
 		case 95:
 			goto tr64
 		case 121:
-			goto tr1649
+			goto tr1650
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43014,11 +43020,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1650
+			goto tr1651
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1650
+			goto tr1651
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43070,11 +43076,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1652
+			goto tr1653
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1652
+			goto tr1653
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43130,11 +43136,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1655
+			goto tr1656
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1655
+			goto tr1656
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43204,7 +43210,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1657
+		goto tr1658
 	st1224:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1224
@@ -43298,11 +43304,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 80:
-			goto tr1662
+			goto tr1663
 		case 95:
 			goto tr64
 		case 112:
-			goto tr1662
+			goto tr1663
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43482,11 +43488,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1672
+			goto tr1673
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1672
+			goto tr1673
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43682,11 +43688,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1680
+			goto tr1681
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1680
+			goto tr1681
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43766,11 +43772,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 77:
-			goto tr1683
+			goto tr1684
 		case 95:
 			goto tr64
 		case 109:
-			goto tr1683
+			goto tr1684
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43822,11 +43828,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1685
+			goto tr1686
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1685
+			goto tr1686
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43852,13 +43858,13 @@ tr34:
 		case 71:
 			goto st1247
 		case 77:
-			goto tr1687
+			goto tr1688
 		case 95:
 			goto tr64
 		case 103:
 			goto st1247
 		case 109:
-			goto tr1687
+			goto tr1688
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43938,11 +43944,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1690
+			goto tr1691
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1690
+			goto tr1691
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -43966,7 +43972,7 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1691
+			goto tr1692
 		case 78:
 			goto st1251
 		case 83:
@@ -43974,7 +43980,7 @@ tr34:
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1691
+			goto tr1692
 		case 110:
 			goto st1251
 		case 115:
@@ -44086,11 +44092,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1697
+			goto tr1698
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1697
+			goto tr1698
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -44170,11 +44176,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1700
+			goto tr1701
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1700
+			goto tr1701
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -44254,11 +44260,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1704
+			goto tr1705
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1704
+			goto tr1705
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -44272,7 +44278,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1703
+		goto tr1704
 	st1261:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1261
@@ -44434,11 +44440,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1713
+			goto tr1714
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1713
+			goto tr1714
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -44654,11 +44660,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1726
+			goto tr1727
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1726
+			goto tr1727
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -44878,11 +44884,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1734
+			goto tr1735
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1734
+			goto tr1735
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45102,11 +45108,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1742
+			goto tr1743
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1742
+			goto tr1743
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45162,11 +45168,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1745
+			goto tr1746
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1745
+			goto tr1746
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45218,11 +45224,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1747
+			goto tr1748
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1747
+			goto tr1748
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45330,11 +45336,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1751
+			goto tr1752
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1751
+			goto tr1752
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45474,11 +45480,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1757
+			goto tr1758
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1757
+			goto tr1758
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45586,11 +45592,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 68:
-			goto tr1761
+			goto tr1762
 		case 95:
 			goto tr64
 		case 100:
-			goto tr1761
+			goto tr1762
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45642,11 +45648,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 76:
-			goto tr1763
+			goto tr1764
 		case 95:
 			goto tr64
 		case 108:
-			goto tr1763
+			goto tr1764
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45754,11 +45760,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1767
+			goto tr1768
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1767
+			goto tr1768
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45814,11 +45820,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1770
+			goto tr1771
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1770
+			goto tr1771
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -45870,11 +45876,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1772
+			goto tr1773
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1772
+			goto tr1773
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46030,11 +46036,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 77:
-			goto tr1782
+			goto tr1783
 		case 95:
 			goto tr64
 		case 109:
-			goto tr1782
+			goto tr1783
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46136,7 +46142,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1786
+		goto tr1787
 	st1325:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1325
@@ -46174,13 +46180,13 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1789
+			goto tr1790
 		case 79:
 			goto st1327
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1789
+			goto tr1790
 		case 111:
 			goto st1327
 		}
@@ -46206,11 +46212,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1791
+			goto tr1792
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1791
+			goto tr1792
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46262,11 +46268,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1794
+			goto tr1795
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1794
+			goto tr1795
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46280,7 +46286,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1793
+		goto tr1794
 	st1330:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1330
@@ -46382,11 +46388,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1800
+			goto tr1801
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1800
+			goto tr1801
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46494,11 +46500,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 67:
-			goto tr1804
+			goto tr1805
 		case 95:
 			goto tr64
 		case 99:
-			goto tr1804
+			goto tr1805
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46578,11 +46584,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 71:
-			goto tr1807
+			goto tr1808
 		case 95:
 			goto tr64
 		case 103:
-			goto tr1807
+			goto tr1808
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46722,11 +46728,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1813
+			goto tr1814
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1813
+			goto tr1814
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46806,11 +46812,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1816
+			goto tr1817
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1816
+			goto tr1817
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46890,11 +46896,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1820
+			goto tr1821
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1820
+			goto tr1821
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -46908,7 +46914,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1819
+		goto tr1820
 	st1352:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1352
@@ -47058,11 +47064,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1826
+			goto tr1827
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1826
+			goto tr1827
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47158,13 +47164,13 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1833
+			goto tr1834
 		case 82:
 			goto st1361
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1833
+			goto tr1834
 		case 114:
 			goto st1361
 		}
@@ -47190,11 +47196,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1835
+			goto tr1836
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1835
+			goto tr1836
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47386,11 +47392,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1842
+			goto tr1843
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1842
+			goto tr1843
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47502,11 +47508,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 87:
-			goto tr1847
+			goto tr1848
 		case 95:
 			goto tr64
 		case 119:
-			goto tr1847
+			goto tr1848
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47580,7 +47586,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1849
+		goto tr1850
 	st1375:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1375
@@ -47590,11 +47596,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 78:
-			goto tr1852
+			goto tr1853
 		case 95:
 			goto tr64
 		case 110:
-			goto tr1852
+			goto tr1853
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47646,11 +47652,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1854
+			goto tr1855
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1854
+			goto tr1855
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47702,11 +47708,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 75:
-			goto tr1856
+			goto tr1857
 		case 95:
 			goto tr64
 		case 107:
-			goto tr1856
+			goto tr1857
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47846,11 +47852,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1862
+			goto tr1863
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1862
+			goto tr1863
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -47902,11 +47908,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1864
+			goto tr1865
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1864
+			goto tr1865
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -48036,7 +48042,7 @@ tr34:
 		default:
 			goto tr64
 		}
-		goto tr1867
+		goto tr1868
 	st1390:
 		if ( lex.p)++; ( lex.p) == ( lex.pe) {
 			goto _test_eof1390
@@ -48270,11 +48276,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1885
+			goto tr1886
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1885
+			goto tr1886
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -48410,11 +48416,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1890
+			goto tr1891
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1890
+			goto tr1891
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -48582,11 +48588,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1897
+			goto tr1898
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1897
+			goto tr1898
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -48694,11 +48700,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1901
+			goto tr1902
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1901
+			goto tr1902
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -48834,11 +48840,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1906
+			goto tr1907
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1906
+			goto tr1907
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49086,11 +49092,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 83:
-			goto tr1915
+			goto tr1916
 		case 95:
 			goto tr64
 		case 115:
-			goto tr1915
+			goto tr1916
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49116,13 +49122,13 @@ tr34:
 		case 65:
 			goto st1429
 		case 73:
-			goto tr1917
+			goto tr1918
 		case 95:
 			goto tr64
 		case 97:
 			goto st1429
 		case 105:
-			goto tr1917
+			goto tr1918
 		}
 		switch {
 		case  lex.data[( lex.p)] < 66:
@@ -49202,11 +49208,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1920
+			goto tr1921
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1920
+			goto tr1921
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49286,11 +49292,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 84:
-			goto tr1923
+			goto tr1924
 		case 95:
 			goto tr64
 		case 116:
-			goto tr1923
+			goto tr1924
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49510,11 +49516,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1931
+			goto tr1932
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1931
+			goto tr1932
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49622,11 +49628,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1935
+			goto tr1936
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1935
+			goto tr1936
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49680,13 +49686,13 @@ tr34:
 		case 65:
 			goto st1449
 		case 83:
-			goto tr1938
+			goto tr1939
 		case 95:
 			goto tr64
 		case 97:
 			goto st1449
 		case 115:
-			goto tr1938
+			goto tr1939
 		}
 		switch {
 		case  lex.data[( lex.p)] < 66:
@@ -49710,11 +49716,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 82:
-			goto tr1939
+			goto tr1940
 		case 95:
 			goto tr64
 		case 114:
-			goto tr1939
+			goto tr1940
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49794,11 +49800,11 @@ tr34:
 		case 36:
 			goto tr64
 		case 69:
-			goto tr1942
+			goto tr1943
 		case 95:
 			goto tr64
 		case 101:
-			goto tr1942
+			goto tr1943
 		}
 		switch {
 		case  lex.data[( lex.p)] < 65:
@@ -49813,7 +49819,7 @@ tr34:
 			goto tr64
 		}
 		goto tr83
-tr1943:
+tr1944:
 //line lyx/lexer.rl:106
  lex.te = ( lex.p)+1
 {
@@ -49849,8 +49855,8 @@ tr1943:
 //line NONE:1
  lex.ts = ( lex.p)
 
-//line lyx/lexer.go:49845
-		goto tr1943
+//line lyx/lexer.go:49851
+		goto tr1944
 	st_out:
 	_test_eof8: ( lex.cs) = 8; goto _test_eof
 	_test_eof9: ( lex.cs) = 9; goto _test_eof
@@ -51890,7 +51896,7 @@ tr1943:
 		case 293:
 			goto tr83
 		case 294:
-			goto tr83
+			goto tr436
 		case 295:
 			goto tr83
 		case 296:
@@ -51916,7 +51922,7 @@ tr1943:
 		case 306:
 			goto tr83
 		case 307:
-			goto tr454
+			goto tr455
 		case 308:
 			goto tr83
 		case 309:
@@ -51940,7 +51946,7 @@ tr1943:
 		case 318:
 			goto tr83
 		case 319:
-			goto tr473
+			goto tr474
 		case 320:
 			goto tr83
 		case 321:
@@ -51962,7 +51968,7 @@ tr1943:
 		case 329:
 			goto tr83
 		case 330:
-			goto tr488
+			goto tr489
 		case 331:
 			goto tr83
 		case 332:
@@ -52000,7 +52006,7 @@ tr1943:
 		case 348:
 			goto tr83
 		case 349:
-			goto tr510
+			goto tr511
 		case 350:
 			goto tr83
 		case 351:
@@ -52058,7 +52064,7 @@ tr1943:
 		case 377:
 			goto tr83
 		case 378:
-			goto tr544
+			goto tr545
 		case 379:
 			goto tr83
 		case 380:
@@ -52284,7 +52290,7 @@ tr1943:
 		case 490:
 			goto tr83
 		case 491:
-			goto tr689
+			goto tr690
 		case 492:
 			goto tr83
 		case 493:
@@ -52328,7 +52334,7 @@ tr1943:
 		case 512:
 			goto tr83
 		case 513:
-			goto tr717
+			goto tr718
 		case 514:
 			goto tr83
 		case 515:
@@ -52360,7 +52366,7 @@ tr1943:
 		case 528:
 			goto tr83
 		case 529:
-			goto tr738
+			goto tr739
 		case 530:
 			goto tr83
 		case 531:
@@ -52378,7 +52384,7 @@ tr1943:
 		case 537:
 			goto tr83
 		case 538:
-			goto tr748
+			goto tr749
 		case 539:
 			goto tr83
 		case 540:
@@ -52474,7 +52480,7 @@ tr1943:
 		case 585:
 			goto tr83
 		case 586:
-			goto tr810
+			goto tr811
 		case 587:
 			goto tr83
 		case 588:
@@ -52504,7 +52510,7 @@ tr1943:
 		case 600:
 			goto tr83
 		case 601:
-			goto tr839
+			goto tr840
 		case 602:
 			goto tr83
 		case 603:
@@ -52516,7 +52522,7 @@ tr1943:
 		case 606:
 			goto tr83
 		case 607:
-			goto tr846
+			goto tr847
 		case 608:
 			goto tr83
 		case 609:
@@ -52572,7 +52578,7 @@ tr1943:
 		case 634:
 			goto tr83
 		case 635:
-			goto tr877
+			goto tr878
 		case 636:
 			goto tr83
 		case 637:
@@ -52600,7 +52606,7 @@ tr1943:
 		case 648:
 			goto tr83
 		case 649:
-			goto tr895
+			goto tr896
 		case 650:
 			goto tr83
 		case 651:
@@ -52634,7 +52640,7 @@ tr1943:
 		case 665:
 			goto tr83
 		case 666:
-			goto tr915
+			goto tr916
 		case 667:
 			goto tr83
 		case 668:
@@ -52724,7 +52730,7 @@ tr1943:
 		case 710:
 			goto tr83
 		case 711:
-			goto tr978
+			goto tr979
 		case 712:
 			goto tr83
 		case 713:
@@ -52750,7 +52756,7 @@ tr1943:
 		case 723:
 			goto tr83
 		case 724:
-			goto tr998
+			goto tr999
 		case 725:
 			goto tr83
 		case 726:
@@ -52824,7 +52830,7 @@ tr1943:
 		case 760:
 			goto tr83
 		case 761:
-			goto tr1046
+			goto tr1047
 		case 762:
 			goto tr83
 		case 763:
@@ -52856,7 +52862,7 @@ tr1943:
 		case 776:
 			goto tr83
 		case 777:
-			goto tr1068
+			goto tr1069
 		case 778:
 			goto tr83
 		case 779:
@@ -52872,9 +52878,9 @@ tr1943:
 		case 784:
 			goto tr83
 		case 785:
-			goto tr1080
+			goto tr1081
 		case 786:
-			goto tr1082
+			goto tr1083
 		case 787:
 			goto tr83
 		case 788:
@@ -52902,7 +52908,7 @@ tr1943:
 		case 799:
 			goto tr83
 		case 800:
-			goto tr1100
+			goto tr1101
 		case 801:
 			goto tr83
 		case 802:
@@ -52924,9 +52930,9 @@ tr1943:
 		case 810:
 			goto tr83
 		case 811:
-			goto tr1123
+			goto tr1124
 		case 812:
-			goto tr1125
+			goto tr1126
 		case 813:
 			goto tr83
 		case 814:
@@ -52938,7 +52944,7 @@ tr1943:
 		case 817:
 			goto tr83
 		case 818:
-			goto tr1132
+			goto tr1133
 		case 819:
 			goto tr83
 		case 820:
@@ -52960,9 +52966,9 @@ tr1943:
 		case 828:
 			goto tr83
 		case 829:
-			goto tr1145
+			goto tr1146
 		case 830:
-			goto tr1147
+			goto tr1148
 		case 831:
 			goto tr83
 		case 832:
@@ -52990,7 +52996,7 @@ tr1943:
 		case 843:
 			goto tr83
 		case 844:
-			goto tr1163
+			goto tr1164
 		case 845:
 			goto tr83
 		case 846:
@@ -52998,7 +53004,7 @@ tr1943:
 		case 847:
 			goto tr83
 		case 848:
-			goto tr1168
+			goto tr1169
 		case 849:
 			goto tr83
 		case 850:
@@ -53132,7 +53138,7 @@ tr1943:
 		case 914:
 			goto tr83
 		case 915:
-			goto tr1256
+			goto tr1257
 		case 916:
 			goto tr83
 		case 917:
@@ -53178,7 +53184,7 @@ tr1943:
 		case 937:
 			goto tr83
 		case 938:
-			goto tr1284
+			goto tr1285
 		case 939:
 			goto tr83
 		case 940:
@@ -53250,7 +53256,7 @@ tr1943:
 		case 973:
 			goto tr83
 		case 974:
-			goto tr1337
+			goto tr1338
 		case 975:
 			goto tr83
 		case 976:
@@ -53350,7 +53356,7 @@ tr1943:
 		case 1023:
 			goto tr83
 		case 1024:
-			goto tr1395
+			goto tr1396
 		case 1025:
 			goto tr83
 		case 1026:
@@ -53390,9 +53396,9 @@ tr1943:
 		case 1043:
 			goto tr83
 		case 1044:
-			goto tr1421
+			goto tr1422
 		case 1045:
-			goto tr1423
+			goto tr1424
 		case 1046:
 			goto tr83
 		case 1047:
@@ -53428,7 +53434,7 @@ tr1943:
 		case 1062:
 			goto tr83
 		case 1063:
-			goto tr1456
+			goto tr1457
 		case 1064:
 			goto tr83
 		case 1065:
@@ -53474,7 +53480,7 @@ tr1943:
 		case 1085:
 			goto tr83
 		case 1086:
-			goto tr1487
+			goto tr1488
 		case 1087:
 			goto tr83
 		case 1088:
@@ -53506,7 +53512,7 @@ tr1943:
 		case 1101:
 			goto tr83
 		case 1102:
-			goto tr1505
+			goto tr1506
 		case 1103:
 			goto tr83
 		case 1104:
@@ -53698,9 +53704,9 @@ tr1943:
 		case 1197:
 			goto tr83
 		case 1198:
-			goto tr1625
+			goto tr1626
 		case 1199:
-			goto tr1627
+			goto tr1628
 		case 1200:
 			goto tr83
 		case 1201:
@@ -53720,7 +53726,7 @@ tr1943:
 		case 1208:
 			goto tr83
 		case 1209:
-			goto tr1640
+			goto tr1641
 		case 1210:
 			goto tr83
 		case 1211:
@@ -53748,7 +53754,7 @@ tr1943:
 		case 1222:
 			goto tr83
 		case 1223:
-			goto tr1657
+			goto tr1658
 		case 1224:
 			goto tr83
 		case 1225:
@@ -53822,7 +53828,7 @@ tr1943:
 		case 1259:
 			goto tr83
 		case 1260:
-			goto tr1703
+			goto tr1704
 		case 1261:
 			goto tr83
 		case 1262:
@@ -53950,7 +53956,7 @@ tr1943:
 		case 1323:
 			goto tr83
 		case 1324:
-			goto tr1786
+			goto tr1787
 		case 1325:
 			goto tr83
 		case 1326:
@@ -53960,7 +53966,7 @@ tr1943:
 		case 1328:
 			goto tr83
 		case 1329:
-			goto tr1793
+			goto tr1794
 		case 1330:
 			goto tr83
 		case 1331:
@@ -54004,7 +54010,7 @@ tr1943:
 		case 1350:
 			goto tr83
 		case 1351:
-			goto tr1819
+			goto tr1820
 		case 1352:
 			goto tr83
 		case 1353:
@@ -54050,7 +54056,7 @@ tr1943:
 		case 1373:
 			goto tr83
 		case 1374:
-			goto tr1849
+			goto tr1850
 		case 1375:
 			goto tr83
 		case 1376:
@@ -54080,7 +54086,7 @@ tr1943:
 		case 1388:
 			goto tr83
 		case 1389:
-			goto tr1867
+			goto tr1868
 		case 1390:
 			goto tr83
 		case 1391:
@@ -54213,7 +54219,7 @@ tr1943:
 	_out: {}
 	}
 
-//line lyx/lexer.rl:718
+//line lyx/lexer.rl:719
 
 
     return int(tok);
