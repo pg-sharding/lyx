@@ -585,6 +585,40 @@ SELECT 1;`,
 				lyx.TSEMICOLON,
 			},
 		},
+		{
+			query: `SELECT sum(v) OVER w 
+					FROM t 
+					WINDOW w AS (
+						ORDER BY x RANGE 
+						BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW
+					)`,
+			exp: []int{
+				lyx.SELECT,
+				lyx.IDENT,
+				lyx.TOPENBR,
+				lyx.IDENT,
+				lyx.TCLOSEBR,
+				lyx.OVER,
+				lyx.IDENT,
+				lyx.FROM,
+				lyx.IDENT,
+				lyx.WINDOW,
+				lyx.IDENT,
+				lyx.AS,
+				lyx.TOPENBR,
+				lyx.ORDER,
+				lyx.BY,
+				lyx.IDENT,
+				lyx.RANGE,
+				lyx.BETWEEN,
+				lyx.UNBOUNDED,
+				lyx.PRECEDING,
+				lyx.AND,
+				lyx.CURRENT_P,
+				lyx.ROW,
+				lyx.TCLOSEBR,
+			},
+		},
 	} {
 		t := lyx.NewStringTokenizer(tt.query)
 		var res []int
