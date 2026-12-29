@@ -7578,6 +7578,63 @@ func TestWindowSpecifications(t *testing.T) {
 				},
 			},
 		},
+		{
+			query: `SELECT sum(v) OVER w FROM t WINDOW w AS (ORDER BY x GROUPS CURRENT ROW);`,
+			exp: &lyx.Select{
+				FromClause: []lyx.FromClauseNode{
+					&lyx.RangeVar{
+						RelationName: "t",
+					},
+				},
+				Where: &lyx.AExprEmpty{},
+				TargetList: []lyx.Node{
+					&lyx.FuncApplication{
+						Name: "sum",
+						Args: []lyx.Node{
+							&lyx.ColumnRef{
+								ColName: "v",
+							},
+						},
+						Over: &lyx.WindowDef{
+							Name: "w",
+						},
+					},
+				},
+			},
+		},
+		{
+			query: `SELECT sum(v) OVER w FROM t WINDOW w AS (ORDER BY x ROWS UNBOUNDED PRECEDING EXCLUDE CURRENT ROW);`,
+			exp: &lyx.Select{
+				FromClause: []lyx.FromClauseNode{
+					&lyx.RangeVar{
+						RelationName: "t",
+					},
+				},
+				Where: &lyx.AExprEmpty{},
+				TargetList: []lyx.Node{
+					&lyx.FuncApplication{
+						Name: "sum",
+						Args: []lyx.Node{
+							&lyx.ColumnRef{
+								ColName: "v",
+							},
+						},
+						Over: &lyx.WindowDef{
+							Name: "w",
+						},
+					},
+				},
+			},
+		},
+		{
+			query: `SELECT 1 WINDOW groups AS ();`,
+			exp: &lyx.Select{
+				TargetList: []lyx.Node{
+					&lyx.AExprIConst{Value: 1},
+				},
+				Where: &lyx.AExprEmpty{},
+			},
+		},
 	} {
 		tmp, _, err := lyx.Parse(tt.query)
 
