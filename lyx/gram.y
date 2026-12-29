@@ -6061,7 +6061,7 @@ window_definition_list:
 		;
 
 window_definition:
-			any_id AS window_specification { }
+			ColId AS window_specification { }
 		;
 
 into_clause:

@@ -7626,6 +7626,15 @@ func TestWindowSpecifications(t *testing.T) {
 				},
 			},
 		},
+		{
+			query: `SELECT 1 WINDOW groups AS ();`,
+			exp: &lyx.Select{
+				TargetList: []lyx.Node{
+					&lyx.AExprIConst{Value: 1},
+				},
+				Where: &lyx.AExprEmpty{},
+			},
+		},
 	} {
 		tmp, _, err := lyx.Parse(tt.query)
 
