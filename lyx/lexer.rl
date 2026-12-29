@@ -475,7 +475,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /event/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /excluding/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /exclusive/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /exclude/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /exclude/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = EXCLUDE; fbreak;};
             /expression/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /external/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /family/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
@@ -492,7 +492,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /granted/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /greatest/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /grouping/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /groups/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /groups/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = GROUPS; fbreak;};
             /handler/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /hold/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /identity/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
@@ -555,7 +555,7 @@ func (lex *Lexer) Lex(lval *yySymType) int {
             /old/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /options/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /option/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
-            /others/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
+            /others/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = OTHERS; fbreak;};
             /out/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /overlaps/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
             /overlay/i => { lval.str = string(lex.data[lex.ts:lex.te]); tok = IDENT; fbreak;};
